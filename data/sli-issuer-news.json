@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-11-28T18:27:30.168725Z",
+  "updated_at_utc": "2026-11-28T23:59:29.489702Z",
   "status": "ok",
   "covered_tickers": [
     "MEDC",
@@ -41,6 +41,22 @@
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_e8c2bfeb7f4476e2009483",
+      "title": "BBCA hingga BUMI Topang IHSG, TLKM dan GOTO Paling Membebani - Warta Ekonomi",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUV9zdzdtWmVWb1JtejJMYTFtMUhaYVIxVUF3ZVR6V25NZVZ0NFZyekpVVDdqVlJxdFBrbDVYMFZ1blFMTTI4a0VpRUEwcFFRXzByc1dZMkNTeGdpY3ZrTHZOam03R0NoTnJZV0FGXzRrbHJFNVlfN1lzOFRCOGVwa2tpQ01PbmptdlFIUl9fb3NNWkd0ZjZhaWcySU5LZ9IBowFBVV95cUxQUE82bHF0X1RBUkV5ejNUa2ZPNDlhM1B2QXJEOWFLOWNnMC1tYjc4NGJPSjluQ3dpbVVxb0tZOXlxNEliTjFTU1FMOWp2SmhJQzFVNElNanFFODVCUmRqdk5pVThvNkZ0TDRWRHNLNkZoWl96UUdjc3kydVFHV3d2bGZlNm1MMTZ0dHVqcDlUNGo2MmpOTi01S21ETXZvb1U1VG13?oc=5",
+      "publisher": "Warta Ekonomi",
+      "published_at_utc": "2026-11-28T12:19:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "GOTO"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_11891502f70c9f28566215",
       "title": "IHSG melesat 3,73% ditopang BBCA dan ASII, TLKM jadi beban - IDNFinancials",
@@ -150,6 +166,22 @@
         "MEDC"
       ],
       "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_57405197fe47979ada103e",
+      "title": "United Tractors Tetapkan Dividen Interim Rp430 per Saham - Lensa Hukum",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2QzcXU2QkQ3UjRBdUExYmNuQXFkX3gwSXVvYWZKQ1dVZFBoWnBDSlhjSzVqU0xYYnRZN3RpU3M5WDl4M1JWVU84TElaQ2RFa2JqOWZ6ZVdnZXdNWEdqWi0xZkFUV1FZVDdKcnZ1S09rVEYwTGl4RlQ5Wmd5LW02T0hiSm9qeTJk?oc=5",
+      "publisher": "Lensa Hukum",
+      "published_at_utc": "2026-11-27T17:25:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "UNTR"
+      ],
+      "sector": "manufacturing",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -1376,6 +1408,22 @@
         "AADI"
       ],
       "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_d1cd8e536f9f5264d2dee7",
+      "title": "Jasa Marga (JSMR) Rampungkan Penggabungan PMJ dan TOL, Ini Tujuannya - KabarBursa.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJubjJMbURZY2c0ZWZxamNPeDREOHBjYWQ1NmtJY011ZnVPYm5FS3ctRE1veVlSRzV2VkROejBMTklRamplSmZocG9MSmFLY2NZc3dTdXFiaFIyMlcwNnBMUjBUVzVxS3RwNWFNTTJnTUo0WDdpNmdWRTY2ZXlRREE0ZW96VXFPak5Td08zRk1Tem9wODV1RmVIdHhyY3QwOE1aZGVVVTBDQkl1?oc=5",
+      "publisher": "KabarBursa.com",
+      "published_at_utc": "2026-11-26T07:09:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "JSMR"
+      ],
+      "sector": "infrastructure",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -3130,6 +3178,22 @@
         "ANTM"
       ],
       "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_e7d28d805eab3a4741ca1c",
+      "title": "BEI Hentikan Sementara Perdagangan Saham ADHI - YB Sekuritas",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGVLeU4wdGhucVhYT2U3QXFvY2NmSmQ2U0FQVHEwd0tlMFpLYXRud3FEcUJmUHVheE1DSWEzS0xjWkx5emsxakxtMVFKN2RwSUVhSjZOaHZmLXljYVNwUndXMHd5RjBsdDlDWFc3b3hGZ0RNQ3BsMkQ1TUtWZmpiQ3pONjY?oc=5",
+      "publisher": "YB Sekuritas",
+      "published_at_utc": "2026-11-25T02:39:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADHI"
+      ],
+      "sector": "infrastructure",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -6258,6 +6322,22 @@
         "BREN"
       ],
       "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_1c194c24f907e56001d959",
+      "title": "OJK Denda SMGR Rp550 Juta, Wajib Lepas 2,62% SMCB - https://feedberry.com/",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVmt0QWNUallaU04yQjJwd3RvNTV1eExmWmRkank1b2dObFhwdWd1Vm1WS1VXMmdOYlFza0htbzB2ZjNOelBQV3pLZWR1ZzZqTzVxV28taHo5SDJEbkMwUUpSRUdUMWJCVEE0eWpPX2pkc1V4STRnNXNCUlFtaW45emtn?oc=5",
+      "publisher": "https://feedberry.com/",
+      "published_at_utc": "2026-11-21T07:28:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMGR"
+      ],
+      "sector": "manufacturing",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
