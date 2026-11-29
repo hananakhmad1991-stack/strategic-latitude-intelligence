@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-11-29T07:15:19.939627Z",
+  "updated_at_utc": "2026-11-29T16:30:37.481349Z",
   "status": "ok",
   "covered_tickers": [
     "MEDC",
@@ -42,6 +42,39 @@
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
     {
+      "id": "sli_issuer_453f58047cd7cb9df984d1",
+      "title": "Proyeksi Saham PTBA Sepekan: Sinyal & Level Kunci - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbk41M1VabnVZelYxeHBpYVZNQTQyZ05yZlRGVFlUQjhDeWhDYk5mOF9tc2o1ZHB3WG9fTEEwNG5VOTd1TFZtQnN5cDhoTUhxSzNMRXRDUGlIbmlmVkkzcEpxUGxYTnhNREhDVmdUczdoZEgwX1d5a2FQNDE4QlpmOGV1eFQ4a1BqRXlUR25LNzAwWm1UUGtOSzc5d0ZNNVVsd0hsXzZzRERhNi1IQVh4cmdncEcxemhKaEVJeDRB?oc=5",
+      "publisher": "JournalArta",
+      "published_at_utc": "2026-11-29T12:45:48Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PTBA"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_daa26ad35fe59ea6b10f11",
+      "title": "Analis Rekomendasikan Saham ISAT TLKM dan EXCL - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mYmNsMDFrU2RUMGNMU0k2bGU3UVFkVVA5enZYWjJjT1VCbVBUNUhZMWVJb2JPN1prQnZRNzVreFFRVlZoUzgzYnpfNHZJajQtUTQtYVNHU2p4UlRNMVBTYjR3Q0ROM1NP?oc=5",
+      "publisher": "Demokratis.co.id",
+      "published_at_utc": "2026-11-29T07:13:30Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ISAT",
+        "TLKM"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_999b41e4b3f25bf3ae486b",
       "title": "Analis Rekomendasikan Saham ISAT TLKM dan EXCL dengan Target Harga - شبكة تواصل الإخبارية",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JREphSEFWdFJCQ1JLSm1MTnhVbUJRT1lfczRkRHdKX3Z2MGI5RC0wOTcwbjVMU2RjREhJZ3VPX1FIblhqY3FJTVA2enhFUkZrcFlB?oc=5",
@@ -70,6 +103,23 @@
         "TLKM"
       ],
       "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_b544f21e46cfef0bff6814",
+      "title": "Cobaan BUMI Bakal Lebih Berat Ketimbang AADI dan PTBA - investor.id",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdjFzb3pGdGNVd3E2eFN3RUkwblo5M184Tk1SS0YtOS1PV3RoSTJqMHUxd1ZSdV80ekZvVUpRdWczVzY5VFJEMHJkbzNieWItRTJQbmtva05ZSzZibVJoTzh4SUd2RkVMQlpSNWFZOWdIV3JGb29ScDR0TXU1SjAtdzVnMVZCek9RSWRPaDJGX00?oc=5",
+      "publisher": "investor.id",
+      "published_at_utc": "2026-11-29T06:27:35Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "AADI",
+        "PTBA"
+      ],
+      "sector": "coal",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -201,6 +251,22 @@
         "CPIN"
       ],
       "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_381e45ebbe59e78119e821",
+      "title": "Saham INKP Ditutup Melemah 0,40% ke Level 6.300 - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT0t6TmNBbXZmNFBNVUVLUDZjdTAtS0cwTlMwU2R1RTNDaWFNN3JCMUMxMjFVYzdSY0huOTNjdnNobEFoYXZGWEZpRjVZdDZHa0o2V29PMDVKN1JPQmNtbGVvVUhhclRTUk1KWlJZRUhic3prcThKakJUVk9KZ2FJN0EwZmFja1kzQk43QXN5NA?oc=5",
+      "publisher": "JournalArta",
+      "published_at_utc": "2026-11-28T01:55:09Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INKP"
+      ],
+      "sector": "manufacturing",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -2552,7 +2618,8 @@
       "published_at_utc": "2026-11-25T11:52:06Z",
       "date_type": "rss_pubdate",
       "tickers": [
-        "AMMN"
+        "AMMN",
+        "MDKA"
       ],
       "sector": "minerals",
       "source": "public_google_news_rss",
@@ -2915,6 +2982,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_ef6f912c9155ef036016a4",
+      "title": "Harga Saham SMGR Hari Ini, Rabu 25 November 2026 - Pintu",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBeHRFeTlIVUNhQ2wzdzNsWEJ6SmtVekNmN3MyV2xiTnk4am05V0s4cHZ2R1JhWXVEOHROU0JMNXJkSHVXVFZwcEJGVVdjWno2MlF2LVVNNGY2ZjYtLVp6X080THhfbjBReVRFVUFxUzhMbkFzNUhIV0dWVWFzY2M?oc=5",
+      "publisher": "Pintu",
+      "published_at_utc": "2026-11-25T06:29:49Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMGR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_f5d0e6db161d87eef119d0",
       "title": "Saham AMMN turun 2,42%, berjarak 60,49% dari puncak setahun - JournalArta",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUzBqSGdWQXhYQkt6OE53bHFORTNnZmFGVlFSVVJjTzh2SmxkODVYNy1NSmI0Q2RFUHRQbzBQeHAwZDA4MFNoX2s5MVFPUTlDdHBsQlpyUk9PT0h4dV9yMldSQ3FkeVZNUUNtM0ItVEU4SnpmZF9feTBveGNJQ3NKU0FwdE1VMldTQlRhZDhiclBfWGM4X0FSamFoOA?oc=5",
@@ -3053,6 +3136,22 @@
         "PGAS"
       ],
       "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_a505b19cad7f3baaddb5fd",
+      "title": "RATU, PGUN, ARCI Naik ke Papan Utama, Emiten Karya ADHI hingga PTPP Turun Kelas - Katadata.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQblNzOWJhY3dUT2V1UHJYemVDRjg4azNEUmlGWmhRMkp1QndqMjFnV2JJaHBacGdPWUN5V1VrVGx6dmRuM0h4cHBPd2wxSEFQSWNrS2dxS2hGeHpXQzJYZDdWRjVjcllFRm9wSUdsZzJWMXRkNHBpMU1URTB4RDJheUdkZXBtWUFseVdiLURUSXRfb0FuZkYxUmFCWnVWTVR5SmVaaVcyUURERUNwNVVkamZKWUJZQXI5OVBNZnItQ2lYWmpRNTU0edIBzgFBVV95cUxQa2Q5V0lvcFA2cHUwanR3eE1GWVE3cWFEQVVEYUNtYXhSRXk2WFZYR0lBcFdjR3EyTkp6allrTkdWbFVjUWRaTW9zclozdTQtTGJsdFhic3o3MzJYOHBnOVdoYUFKWnJ0dlJLUURqWUk0bVd4SnVRaXk0amo2Q3VJb2dFNGo4dFZybzJybVhkUktsa3QtWkF6dUFqcEtYVGxsZlFjTWlsLS1rSHNQQ0YtZTVUSnNaS3dXN0NXNzdSaWhuTThST216WDZEVmRUUQ?oc=5",
+      "publisher": "Katadata.co.id",
+      "published_at_utc": "2026-11-25T04:11:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PTPP"
+      ],
+      "sector": "infrastructure",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -6406,118 +6505,6 @@
         "PTBA"
       ],
       "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_f340bdb1202b2f277884e3",
-      "title": "Merdeka Copper Gold (MDKA) Kantongi Laba US$ 157 Juta hingga September 2026 - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaVhPWmJiT3ZEazN5a1FESk9vbXRwZTBKUnZ6WnhNS0hCenRsU2lVU1U1a1FHZk45ZzlYVmcwejRvT1dnVHhubjNMVktIdDM2Ym9ab3d6dFQxcjBSUjlCSlh0bHM1VkZhbDRFaFBhdFZiWnM0d2RwZVhBWVJ3VmU0TTV2NUVmeU9pNzJfSW5Qb042al9uQmFjRThpVmFfSGd0XzVJOVBPTnBQMEl10gGkAUFVX3lxTFBfcGZQRmJDMk1aaktocHlpRjZfWG84UkU2Y3hmNDUyUmZrN0FBSTN6dUhPY1BzWU9rMVUyNHNQX3g2SUpoUXZDNzFYN25wVjVMTlYyYWUyM1J5RS1Eb1NnNndXQ21tWXJpSjUwQ2s3RnNRTGdfVGFHSnh4bVgwRnVrS3l4WTA5a1hZaktyWTRvZENhd202cnZ1Wk9tWHZLSnNwLXVy?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-11-21T11:03:51Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "MDKA"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_1d17ec09d62d19b5ffff91",
-      "title": "Bakal Buyback SMGR Rp250 M, SIG Pede Fundamentalnya Tetap Kuat - Pasardana",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdWUxWTFSX2tNRXFvVFctSmpCYUFNNUwyeFdtTVVqTHR5QVN4aEhtekhLc3RYR3NqOF9LcG1Qd3N5LXExSTVodmVUcWotYkMzZ05lMzRlbUdzSE0wSVRnRzdoaUNmaFFWRjF1UGY3MVRzc1c1d084TTE2V3J3YjV1clFSOWo1NHFQakNWcEpLYVF2YnBfSG8yNHVJWWxUbXc?oc=5",
-      "publisher": "Pasardana",
-      "published_at_utc": "2026-11-21T10:36:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "SMGR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_b0e2aa55a7fd71e58ee249",
-      "title": "Semen Indonesia (SMGR) Siapkan Dana hingga Rp250M untuk Buyback Saham - Emitennews.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWFZDUXQtYXBQb3hDV3JCQ0NYTFd3aWoxTk5KRUlOM3BOa09EbEZwRzBGbFlVQmZYTUMyOEo3MEVfZlJOTF9lbDdBUThlRW9hVzVacDBWQUl1M2dfMG5sYnVWOUlPREFSSnYtNURqeXBkZTlFcGtrN1VtSUVLNGVkc0FVODVtdHFJNWR4SjF1MXE3TjFxVi1ld3FhYw?oc=5",
-      "publisher": "Emitennews.com",
-      "published_at_utc": "2026-11-21T09:01:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "SMGR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_f61717f64d829346e1ef5d",
-      "title": "OJK Ungkap 10 Kasus Perdagangan Saham: Garudafood Hingga SMGR - Market - Bloomberg Technoz",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMUFaMGVuQVJlSDYxYm1Bd2VCS0wyZTdBM1hTY1kzclJna0ctZmlvcUZOcnZiQnFDenFBTUZWaWdXeWVwYlhTSzBzN1hOZzhjT2JLODBNYWVsaE5yc1JfY3JZaWxKTjBKaWptcTJUVTAyN2t3YzB0emtRTXJJTU0tUzhIYzRhV3BXbjlHRFMyeHJzVHJtVXdYRjVpQk9pZlpCUDZVX1FtdGx3NEpwalExZTlhY2k?oc=5",
-      "publisher": "Bloomberg Technoz",
-      "published_at_utc": "2026-11-21T08:45:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "SMGR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_29d9a8f89bebd59f3c1b16",
-      "title": "BREN Angkat Kapitalisasi HSC saat Aktivitas Saham Menyusut - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VS01vSThOcEE5c29oRFRQaTZGel9uRzZ4SG92ZFVYWUFxNVRHaHZiZllYcVV1ZWJacVNYU2lBaXN0OW1FbmZUaWp2c1B5RFdCeDNnaW03V2tfUUJzeklhUGZwelVYb0pjWXdiTTZWRQ?oc=5",
-      "publisher": "Demokratis.co.id",
-      "published_at_utc": "2026-11-21T08:22:48Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "BREN"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_144a4ad2b3139d1e450d76",
-      "title": "Saham HSC Ungguli Non HSC di BEI Berkat Kenaikan BREN - SuaraGarut.ID",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55OGpQVF9kaW0yRUV0VkhMS1lMbVhoTTA0b21NcnFTRW1uZHhodVdqLUo2UWxmZUl1Y010UDdRR2tKd2I5c05tWXlwZFQ1NHlRQTZfSVdqRlFPeWd2TkRXOEFB?oc=5",
-      "publisher": "SuaraGarut.ID",
-      "published_at_utc": "2026-11-21T07:48:49Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "BREN"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_1c194c24f907e56001d959",
-      "title": "OJK Denda SMGR Rp550 Juta, Wajib Lepas 2,62% SMCB - https://feedberry.com/",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVmt0QWNUallaU04yQjJwd3RvNTV1eExmWmRkank1b2dObFhwdWd1Vm1WS1VXMmdOYlFza0htbzB2ZjNOelBQV3pLZWR1ZzZqTzVxV28taHo5SDJEbkMwUUpSRUdUMWJCVEE0eWpPX2pkc1V4STRnNXNCUlFtaW45emtn?oc=5",
-      "publisher": "https://feedberry.com/",
-      "published_at_utc": "2026-11-21T07:28:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "SMGR"
-      ],
-      "sector": "manufacturing",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
