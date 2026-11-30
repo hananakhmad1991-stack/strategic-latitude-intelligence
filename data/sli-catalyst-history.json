@@ -1,18 +1,40 @@
 {
   "schema_version": "sli-catalyst-history-v2",
   "initialized_at_utc": "2026-10-20T06:07:40.191861Z",
-  "published_at_utc": "2026-11-30T00:30:38.807Z",
+  "published_at_utc": "2026-11-30T00:31:14.564Z",
   "provenance_policy": "Shared Git-versioned SLI index deltas. News is publisher-attributed, project/regulation events are changes to the SLI index only. Not independently verified factual changes, firm exposure, or trading alerts.",
   "retention_days": 365,
   "source_snapshots": {
-    "news": "2026-11-30T00:30:38.647822Z",
+    "news": "2026-11-30T00:31:14.486358Z",
     "projects": "2026-10-15",
     "regulations": "2026-10-20",
     "issuers": "2026-10-22",
     "participations": "2026-10-20"
   },
-  "count": 1341,
+  "count": 1342,
   "events": [
+    {
+      "id": "sli-catalyst-f37f5587831a27821c",
+      "kind": "news_indexed",
+      "title": "800 ribu lebih pelanggan alami pemadaman listrik saat Thanksgiving Day di AS - ANTARA News Megapolitan",
+      "detected_at_utc": "2026-11-30T00:31:14.564Z",
+      "source_at_utc": "2026-11-27T06:06:45Z",
+      "date_type": "publisher_publication_date",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbVNtalBGWEk3ZmdnWXRUUC1UQlE1QmE0MjFiZHdfLW5RQWlzY1ZsUHVHbjhqMTdHTmVLT3lpTnJpbnRjUDI0Y2Vac3luT0F2TnVzX3VrSDNUSUVldlVKSFpuVHJoOWpVZy1qVDllVTN4NC1NRDFmUDNBeU1Jak9MX2doUGFVa1NXY3BMQXNRZmhyejNZWEdubTdPdWhKLVFLa0J2OUZHcDJwU1lLaUlDc294QURWNlBfRDE2VFBfQzV6ZGfSAcgBQVVfeXFMUHhtcURxYWU2VWxrQkI3VkhPTFNVckhuY2hUZzZReS1CNlZjTE95U3EtdHZxT2FlMGJBSFpfQlR6VHQxdFJHWEVHaUsybEhhX1NGUy16V0ljM2VpdFd0dEIyanlCTGVRUWJCVmtweGpaalh2ZVNHbEJVdG1MQ2FMVV8wdUpkME1pVEFzSGVKb2huNGFjYy1qZDNWenBnbGVCTS1HY0NjSnZKa1FGT3ZyTnVRWlQtRnIyTXU5dzJDVld0RlB4QjdPb3c?oc=5",
+      "publisher": "ANTARA News Megapolitan",
+      "sector": "energy",
+      "summary": "Publisher/index metadata only; full article and claims not independently verified.",
+      "project_id": null,
+      "regulation_id": null,
+      "previous": null,
+      "current": null,
+      "provinces": [],
+      "region": "",
+      "ticker_links": [],
+      "evidence_status": "index_change_candidate_not_independently_verified",
+      "impact_status": "not_assessed",
+      "source_count": 1
+    },
     {
       "id": "sli-catalyst-bce91f176a944a07c6",
       "kind": "news_indexed",
