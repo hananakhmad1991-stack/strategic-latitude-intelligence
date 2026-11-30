@@ -1,18 +1,40 @@
 {
   "schema_version": "sli-catalyst-history-v2",
   "initialized_at_utc": "2026-10-20T06:07:40.191861Z",
-  "published_at_utc": "2026-11-30T08:52:52.158Z",
+  "published_at_utc": "2026-11-30T09:52:24.804Z",
   "provenance_policy": "Shared Git-versioned SLI index deltas. News is publisher-attributed, project/regulation events are changes to the SLI index only. Not independently verified factual changes, firm exposure, or trading alerts.",
   "retention_days": 365,
   "source_snapshots": {
-    "news": "2026-11-30T08:52:52.044393Z",
+    "news": "2026-11-30T09:52:24.723364Z",
     "projects": "2026-10-15",
     "regulations": "2026-10-20",
     "issuers": "2026-10-22",
     "participations": "2026-10-20"
   },
-  "count": 1352,
+  "count": 1353,
   "events": [
+    {
+      "id": "sli-catalyst-9dd8503cf5cac8225e",
+      "kind": "official_metadata_indexed",
+      "title": "Tata Cara Pemilihan, Pengesahan, Pengangkatan, Pemberhentian Sementara Dan Pemberhentian Kepala Desa Nomor 3 Tahun 1982",
+      "detected_at_utc": "2026-11-30T09:52:24.804Z",
+      "source_at_utc": "2026-11-30T09:49:59Z",
+      "date_type": "first_seen_in_monitor",
+      "source_url": "https://jdih.lampungprov.go.id/product-hukum/provinsi/50/tata-cara-pemilihan,-pengesahan,-pengangkatan,-pemberhentian-sementara-dan-pemberhentian-kepala-desa",
+      "publisher": "JDIH Lampung — produk hukum daerah",
+      "sector": "regional",
+      "summary": "Publisher/index metadata only; full article and claims not independently verified.",
+      "project_id": null,
+      "regulation_id": null,
+      "previous": null,
+      "current": null,
+      "provinces": [],
+      "region": "",
+      "ticker_links": [],
+      "evidence_status": "index_change_candidate_not_independently_verified",
+      "impact_status": "not_assessed",
+      "source_count": 1
+    },
     {
       "id": "sli-catalyst-b809da816638811650",
       "kind": "news_indexed",
