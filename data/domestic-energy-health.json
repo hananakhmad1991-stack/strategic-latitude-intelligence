@@ -1,16 +1,7 @@
 {
-  "checked_at_utc": "2026-11-30T00:30:45.860057+00:00",
-  "found": 33,
-  "errors": [
-    {
-      "topic": "Energy project commissioning",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Energy regulations and permits",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "checked_at_utc": "2026-11-30T14:02:12.568472+00:00",
+  "found": 32,
+  "errors": [],
   "topic_counts": [
     {
       "topic": "Oil & Gas · upstream / SKK Migas",
@@ -50,7 +41,7 @@
     },
     {
       "topic": "Biofuels · B50 & E10",
-      "found": 3
+      "found": 2
     },
     {
       "topic": "Fuel and LPG availability",
@@ -58,7 +49,15 @@
     },
     {
       "topic": "Electricity outages",
-      "found": 3
+      "found": 1
+    },
+    {
+      "topic": "Energy project commissioning",
+      "found": 2
+    },
+    {
+      "topic": "Energy regulations and permits",
+      "found": 0
     },
     {
       "topic": "Floods and infrastructure disruption",
@@ -66,10 +65,10 @@
     }
   ],
   "sector_counts": {
-    "oil_gas": 15,
+    "oil_gas": 14,
     "coal": 3,
     "nre": 12,
-    "electricity": 3,
-    "cross_cutting": 3
+    "electricity": 1,
+    "cross_cutting": 4
   }
 }
