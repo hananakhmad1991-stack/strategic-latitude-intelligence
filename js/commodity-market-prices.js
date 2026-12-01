@@ -3,8 +3,8 @@
    Not a licensed LME feed, not executable real-time trading quotes. */
 (function(){
 "use strict";
-const SOURCE=FALLBACK;
 const FALLBACK="data/commodity-market-prices.json";
+const SOURCE=FALLBACK;
 const POLL=180000;
 const meta={
  minerals:{en:"Critical Minerals · Commodity Price Monitor",id:"Mineral Kritis · Monitor Harga Komoditas"},
