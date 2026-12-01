@@ -39,6 +39,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Run public navigation, architecture and owner-test regression checks
+        run: node --test tests/qa-sli-information-architecture.mjs tests/qa-sli-unified-dashboards.mjs tests/qa-sli-owner-test.mjs
       - name: Verify browser scripts are syntactically valid
         run: |
           node --check js/sli-live-data.js
