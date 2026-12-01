@@ -241,3 +241,15 @@ body.sli-home-active #sliUniversalSecondaryEvidence{display:none}
 .sli-executive-v3 .sli-exec-atlas .sli-atlas-controls select{max-width:100%}
 .sli-executive-v3 .sli-exec-atlas .sli-atlas-layout aside{min-width:0;max-height:190px;overflow:auto;overscroll-behavior:contain}
 @media(max-width:650px){.sli-executive-v3 .sli-exec-atlas .sli-atlas-layout aside{max-height:none}.sli-executive-v3 .sli-exec-atlas .sli-atlas-controls>*{max-width:100%}}
+
+/* 2026-12 business-led homepage hierarchy */
+body.sli-home-active .main>.top{max-width:1180px;margin:0 auto 16px;padding:clamp(18px,3vw,34px) clamp(16px,3vw,30px);background:linear-gradient(115deg,#132d45,#0d2033);border:1px solid #38566e;border-radius:16px}
+body.sli-home-active .main>.top h1{font-size:clamp(27px,3.6vw,43px);line-height:1.12;max-width:850px;letter-spacing:-.025em}
+body.sli-home-active .main>.top #pageDescription{font-size:15px;line-height:1.65;max-width:790px;color:#c3d2df}
+body.sli-home-active #sliDataGuide{margin:10px 0 18px}
+body.sli-home-active .sli-portal-hero h2{max-width:850px;font-size:clamp(30px,4vw,48px);line-height:1.08}
+body.sli-home-active .sli-portal-hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+body.sli-home-active .sli-portal-hero-actions a{min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:8px;font-weight:750;text-decoration:none}
+body.sli-home-active .sli-portal-hero-actions .sli-portal-primary{background:#d7b678;color:#102235;border:1px solid #e6c98f}
+body.sli-home-active .sli-portal-hero-actions .sli-portal-secondary{background:transparent;color:#f1d8a7;border:1px solid #8a7959}
+@media(max-width:650px){body.sli-home-active .main>.top{margin:8px 10px 14px;padding:18px 16px}body.sli-home-active .main>.top h1{font-size:29px}body.sli-home-active .main>.top #pageDescription{font-size:13px}}

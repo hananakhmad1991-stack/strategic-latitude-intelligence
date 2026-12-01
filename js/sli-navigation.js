@@ -17,7 +17,7 @@ const modules={
  home:['Home · Intelligence portal','Beranda · Portal intelijen','index.html#home','Find sectors and source-dated intelligence.','Temukan sektor dan intelijen bersumber bertanggal.'],
  datahub:['SLI Data Library · BPS / IEA / PLN','Perpustakaan Data SLI · BPS / IEA / PLN','sli-sector-data-library.html','Source-linked, dated crime, democracy, socioeconomic, critical mineral and environmental data; no missing figures invented.','Dataset kriminalitas, demokrasi, sosial-ekonomi, mineral IEA dan lingkungan, dengan periode serta status sumber yang jelas.'],
  terminal:['SLI Decision Terminal · Cross-source workspace','SLI Decision Terminal · Workspace lintas sumber','sli-decision-terminal.html','Issuer, attributed-news and policy search with local watchlists and Research AI handoff. Not a live trading terminal.','Pencarian emiten, berita, dan regulasi dengan watchlist lokal serta jalur DERGUBA AI. Bukan terminal perdagangan langsung.'],
- research:['DERGUBA AI · SLI Research Intelligence · Owner Test','DERGUBA AI · Asisten Riset SLI · Uji Pemilik','sli-research-ai.html','Owner-only generative research is in limited testing; subscriber access is not active.','Riset generatif masih uji khusus pemilik dengan sumber terbatas; akses pelanggan belum aktif.'],
+ research:['DERGUBA AI · SLI Research Intelligence','DERGUBA AI · Asisten Riset SLI','sli-research-ai.html','Research assistance with source-linked evidence and transparent limitations.','Asisten riset dengan bukti bersumber dan batasan yang dijelaskan secara transparan.'],
  membership:['Open Access','Akses Terbuka','sli-membership.html','Explore released public intelligence without subscriptions.','Jelajahi intelijen publik tanpa langganan.'],
  guide:['User guide · Start here','Panduan pengguna · Mulai di sini','sli-user-guide.html','Task-based paths, navigation, dates, sources, filters and limitations.','Alur penggunaan, navigasi, tanggal, sumber dan batasan.'],
  entities:['Entity Intelligence · People & Projects','Intelijen Entitas · Tokoh & Proyek','sli-entities.html','Browse source-dated organizations, people and projects across sectors.','Telusuri organisasi, tokoh, dan proyek lintas sektor bersumber bertanggal.'],
@@ -176,32 +176,11 @@ function renderPlatformMast(){
  }
  explorer.append(sectors);
  primary.append(explorer);
- // Customer-facing product navigation; details work with mouse, touch and keyboard.
- const menus=[
-  [text('Products','Produk'),[
-   [text('Intelligence Dashboard','Dashboard Intelijen'),'./sli-products.html#dashboard'],
-   [text('DERGUBA Research AI','DERGUBA Research AI'),'./sli-research-ai.html'],
-   [text('Weekly Intelligence Brief','Laporan Intelijen Mingguan'),'./sli-products.html#brief'],
-   [text('Monitoring & Alerts','Pemantauan & Peringatan'),'./sli-products.html#monitoring'],
-   [text('Analytical Tools & Data Inventory','Perangkat Analisis & Inventaris Data'),'./sli-data-inventory.html']]],
-  [text('Solutions','Layanan'),[
-   [text('Custom Research & Advisory','Riset Khusus & Konsultasi'),'./sli-custom-research.html'],
-   [text('Expert Sourcing & Consultation','Pencarian & Konsultasi Pakar'),'./sli-expert-sourcing.html'],
-   [text('Corporate & Institutional Intelligence','Intelijen Korporasi & Institusi'),'./sli-institutional-intelligence.html']]],
- ];
- const menuWrap=node('div','sli-header-menu-set');
- for(const [caption,entries] of menus){
-  const detail=node('details','sli-header-dropdown');
-  const trigger=node('summary','',caption);trigger.setAttribute('aria-label',caption);
-  detail.append(trigger);
-  const panel=node('div','sli-header-dropdown-panel');
-  for(const [name,url] of entries){const a=node('a','',name);a.href=url;panel.append(a)}
-  detail.append(panel);menuWrap.append(detail);
-  detail.addEventListener('toggle',()=>{if(detail.open){for(const other of menuWrap.querySelectorAll('details'))if(other!==detail)other.open=false;explorer.open=false}});
- }
- primary.append(menuWrap);
-
- primary.append(mastLink('/about-us',text('About Us','Tentang Kami'),(path==='about-us'||path==='sli-about-us.html')));
+ // Keep the primary navigation focused; detailed dashboards remain in Explore Data.
+ const customResearch=mastLink('./sli-expert-connect.html',text('Custom Research','Riset Khusus'),false);
+ customResearch.classList.add('sli-primary-cta');
+ primary.append(customResearch);
+ primary.append(mastLink('./sli-about-us.html',text('About','Tentang'),path==='sli-about-us.html'||path==='about-us'));
 
  // Keep the two client-facing research services visible together above the scrollable sector menu.
  const tools=node('div','sli-platform-tools');

@@ -6,7 +6,7 @@
 <script>/* SLI chrome prepaint: prevent flash of legacy layout */try{var pref=localStorage.getItem('sli-ui-language');if(pref==='en'||pref==='id')document.documentElement.lang=pref}catch(_){ }document.documentElement.classList.add('sli-chrome-pending');window.addEventListener('load',function(){setTimeout(function(){document.documentElement.classList.remove('sli-chrome-pending')},1400)},{once:true});</script>
 <meta name="color-scheme" content="dark">
 <title>SLI Expert Connect | Research & Expert Desk</title>
-<meta name="description" content="Request expert sourcing or custom research on Indonesia. SLI searches case by case after reviewing each brief; no pre-enrolled expert panel or availability guarantee.">
+<meta name="description" content="Request expert sourcing or custom research on Indonesia. SLI reviews each brief and confirms scope, availability and fees before any commitment.">
 <link rel="stylesheet" href="./css/sli-site-ux.css">
 <link rel="stylesheet" href="./css/sli-navigation.css?v=20261018-menu-flash2">
 <link rel="stylesheet" href="./css/sli-expert-connect.css?v=20261023-mobile-clean2">
@@ -77,7 +77,7 @@
    <label for="expertBudget" data-en="Budget guidance (optional)" data-id="Kisaran anggaran (opsional)">Budget guidance (optional)</label>
    <select id="expertBudget" name="budget"><option value="not_provided" data-en="Prefer a quotation" data-id="Minta penawaran">Prefer a quotation</option><option value="under500" data-en="Under USD 500" data-id="Di bawah USD 500">Under USD 500</option><option value="500-2000">USD 500–2,000</option><option value="2000-5000">USD 2,000–5,000</option><option value="above5000" data-en="Above USD 5,000" data-id="Di atas USD 5.000">Above USD 5,000</option><option value="discuss" data-en="Discuss privately" data-id="Diskusi pribadi">Discuss privately</option></select>
    <label class="sli-expert-consent"><input type="checkbox" id="expertAcknowledgement" required> <span data-en="I understand that preparing this brief does not submit a request, book an expert, or create a contract. I will review the draft before sending and will not include restricted information." data-id="Saya memahami bahwa membuat ringkasan ini tidak mengirim permintaan, memesan pakar, atau membentuk kontrak. Saya akan memeriksa draf sebelum mengirim dan tidak memasukkan informasi terbatas.">I understand that preparing this brief does not submit a request, book an expert, or create a contract. I will review the draft before sending and will not include restricted information.</span></label>
-   <button type="submit" class="sli-expert-submit" data-en="Prepare my request ↗" data-id="Siapkan permintaan saya ↗">Prepare my request ↗</button>
+   <button type="submit" class="sli-expert-submit" data-en="Prepare my brief ↗" data-id="Siapkan ringkasan kebutuhan ↗">Prepare my request ↗</button>
   </form>
   <section id="sliExpertResult" class="sli-expert-result" hidden aria-live="polite" aria-labelledby="sliExpertResultTitle">
    <h3 id="sliExpertResultTitle" data-en="Your request draft is ready" data-id="Draf permintaan Anda siap">Your request draft is ready</h3>

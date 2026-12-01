@@ -246,3 +246,9 @@ body.sli-dashboard-unified .sli-platform-sector-menu{
 .sli-secondary-universal :is(a,input,select,summary):focus-visible{outline:2px solid #e0bf80;outline-offset:3px}
 @media(max-width:1000px){.sli-news-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sli-news-search{grid-column:1/-1;grid-row:1}.sli-news-policy{grid-column:1/-1}}
 @media(max-width:550px){.sli-news-body{padding:10px}.sli-news-results{grid-template-columns:1fr}.sli-news-controls select,.sli-news-controls input{font-size:16px;min-height:44px}.sli-news-item-head .sli-news-link{font-size:14px}.sli-news-meta{font-size:11px}}
+
+/* Focused customer-facing navigation and responsive primary CTA */
+.sli-platform-links{gap:clamp(8px,1.5vw,18px)}
+.sli-platform-links .sli-primary-cta{background:#d7b678!important;color:#102235!important;border:1px solid #e7ca91!important;border-radius:8px;padding:9px 13px!important;font-weight:800}
+.sli-platform-links .sli-primary-cta:hover{background:#f0d39b!important;color:#0b1d2d!important}
+@media(max-width:760px){.sli-platform-mast-inner{gap:9px}.sli-platform-links .sli-primary-cta{padding:8px 10px!important}}
