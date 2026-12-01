@@ -4,7 +4,7 @@
 (function(){
 "use strict";
 const FEED="data/research-signal-radar.json";
-const RAW_FEED="https://raw.githubusercontent.com/hananakhmad1991-stack/strategic-latitude-intelligence/main/data/research-signal-radar.json";
+const RAW_FEED=FEED;
 const FIVE_MIN=300000;
 const MAX_AGE=14*86400000;
 const channels={
@@ -121,7 +121,7 @@ async function load(slot,which,force){
  status.textContent=tr("Syncing published snapshot…","Menyinkronkan snapshot terbitan…");
  try{
   // Read branch data directly where possible: GitHub Pages deploy queues can lag.
-  // Fall back to the deployed same-origin snapshot if raw.githubusercontent.com fails.
+  // Load the published same-origin snapshot.
   let data=null,lastError=null;
   const query="?v="+(force?Date.now():Math.floor(Date.now()/FIVE_MIN));
   for(const target of [RAW_FEED,FEED]){
