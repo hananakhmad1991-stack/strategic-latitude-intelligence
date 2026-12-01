@@ -49,17 +49,19 @@ test('unique overview evidence is owned by sector, macroeconomy and automation d
  // Strategic Pulse and automation evidence are opt-in on Home, not eager duplicate dashboards.
  assert.match(main,/<details class="sli-exec-expand" id="sliHomeEvidenceDetails">/);
  assert.match(main,/<div id="sliPulse"[^>]*>/);
- assert.match(main,/<div id="sliAutomationHealthRoot"[^>]*>/);
+ assert.doesNotMatch(main,/sliAutomationHealthRoot|initSLIAutomationHealth|sli-data-automation-center/);
  assert.match(main,/evidenceDetails\.open/);
  assert.match(main,/window\.initSLIPulse\(\)/);
- assert.match(main,/window\.initSLIAutomationHealth\(\)/);
  assert.equal((main.match(/id="sliPulse"/g)||[]).length,1,'Exactly one lazily mounted Pulse');
  assert.doesNotMatch(main,/function overview\(\)\{return/);
  assert.doesNotMatch(main,/data-page="overview"/);
  assert.match(main,/id="sliPortalMetrics"/);
  assert.match(main,/id="sliHomeIHSG"/);
  assert.match(main,/initDailyEnergyAssessment/);
- assert.match(read('sli-data-automation-center.html'),/id="sliAutomationCenterRoot"/);
+ const automation=read('sli-data-automation-center.html');
+ assert.match(automation,/noindex,nofollow,noarchive/);
+ assert.match(automation,/location\.replace\("\.\/sli-glossary-methodology\.html"\)/);
+ assert.doesNotMatch(automation,/sliAutomationCenterRoot|github\.com|workers\.dev/);
  assert.match(read('indonesia-macroeconomic-intelligence.html'),/World Bank|BPS|JISDOR/i);
  assert.match(main,/sli-user-guide\.html/);
  assert.match(main,/Expenditure Inequality · Gini Ratio \(BPS\)/);
@@ -87,13 +89,13 @@ test('all source terms are unique, bilingual, reference-linked and self-consiste
  assert.ok(gloss.items.length>=317,'New canonical bilingual terms should be retained');
 });
 test('all public static HTML pages have a topical navigation owner (dynamic/private tools excepted)',()=>{
- const dynamicOrPrivate=new Set(['sli-issuer.html','sli-user-intelligence-qa.html']);
+ const dynamicOrPrivate=new Set(['sli-issuer.html','sli-user-intelligence-qa.html','sli-data-automation-center.html']);
  for(const name of files){
   if(dynamicOrPrivate.has(name))continue;
   assert.ok(js.includes(name),'Public HTML page not discoverable in canonical taxonomy: '+name);
  }
  const unowned=files.filter(name=>!js.includes(name));
- assert.deepEqual(unowned,['sli-user-intelligence-qa.html'],'Every other published route must be referenced in the shared architecture');
+ assert.deepEqual(unowned,['sli-data-automation-center.html','sli-user-intelligence-qa.html'],'Only private/redirect routes may remain outside the public architecture');
  assert.match(js,/path==='sli-issuer\.html'/,'Ticker dossier must inherit active Entities navigation without becoming a top-level generic module');
  const issuer=read('sli-issuer.html');
  assert.match(issuer,/sliIssuerDossier/);
