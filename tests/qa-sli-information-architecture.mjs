@@ -21,10 +21,13 @@ test('all published HTML pages share common reader navigation, glossary and reli
  for(const name of files){
   if(name==="sli-user-intelligence-qa.html")continue; // CSP-isolated private test, not a public dashboard
   const s=read(name);
-  for(const asset of ['js/sli-navigation.js','css/sli-navigation.css','js/sli-live-data.js']){
+  for(const asset of ['js/sli-navigation.js','css/sli-navigation.css']){
    assert.equal(s.split(asset).length-1,1,name+': expected exactly one '+asset);
   }
-  if(name!=='sli-about-us.html')assert.equal(s.split('js/sli-shared-appendix.js').length-1,1,name+': expected exactly one shared appendix');
+  if(name!=='sli-about-us.html'){
+   assert.equal(s.split('js/sli-live-data.js').length-1,1,name+': expected exactly one same-origin data transport');
+   assert.equal(s.split('js/sli-shared-appendix.js').length-1,1,name+': expected exactly one shared appendix');
+  }
   assert.match(s,/<\/head>/i,name+': missing head');
  }
 });
@@ -90,13 +93,13 @@ test('all source terms are unique, bilingual, reference-linked and self-consiste
  assert.ok(gloss.items.length>=317,'New canonical bilingual terms should be retained');
 });
 test('all public static HTML pages have a topical navigation owner (dynamic/private tools excepted)',()=>{
- const dynamicOrPrivate=new Set(['sli-issuer.html','sli-user-intelligence-qa.html','sli-data-automation-center.html']);
+ const dynamicOrPrivate=new Set(['sli-issuer.html','sli-user-intelligence-qa.html','sli-data-automation-center.html','sli-expert-discovery-owner.html']);
  for(const name of files){
   if(dynamicOrPrivate.has(name))continue;
   assert.ok(js.includes(name),'Public HTML page not discoverable in canonical taxonomy: '+name);
  }
  const unowned=files.filter(name=>!js.includes(name));
- assert.deepEqual(unowned,['sli-data-automation-center.html','sli-user-intelligence-qa.html'],'Only private/redirect routes may remain outside the public architecture');
+ assert.deepEqual(unowned,['sli-data-automation-center.html','sli-expert-discovery-owner.html','sli-user-intelligence-qa.html'],'Only private/redirect routes may remain outside the public architecture');
  assert.match(js,/path==='sli-issuer\.html'/,'Ticker dossier must inherit active Entities navigation without becoming a top-level generic module');
  const issuer=read('sli-issuer.html');
  assert.match(issuer,/sliIssuerDossier/);
