@@ -1,7 +1,24 @@
 {
-  "checked_at_utc": "2026-12-01T02:01:09.172238+00:00",
+  "checked_at_utc": "2026-12-01T19:15:33.923191+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
+    {
+      "topic": "Middle East energy infrastructure",
+      "topic_id": "oil_supply",
+      "type": "Infrastructure",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "general",
+      "title": "BPCL in talks to sell 20% stake in new Southern India refinery to Saudi Aramco, source says - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGJCenhxcDhKVnFQY3N3dGt3RDVOdEgxTUNIa29welBVOXlsMmNrdDd3OWNQbWRXdExVM0RDRG8zV05iMnhydlVYU3RuRXFxVFJRaUFoaEZhREtGOGVVVEplbVBxeXFGZEx0UWhEWGtqV3lYQ25pUjdNWlg0ZlpoNllYNGk4bEt1WTI0bEVwM19ULXF6UnYycnZRczdKdUdhUUpWR2ZKMngwSy1OVTVYOExZX0FvZGFkNjVhdU1pVV9xQmUzaGVlSg?oc=5",
+      "indexed_at_utc": "2026-12-01T12:13:12+00:00",
+      "impact_pathway": "Verified production/export outage -> supply balances -> global crude and ICP exposure",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
     {
       "topic": "Middle East energy infrastructure",
       "topic_id": "oil_supply",
@@ -20,19 +37,19 @@
       "status": "Unverified aggregated news lead"
     },
     {
-      "topic": "Middle East energy infrastructure",
-      "topic_id": "oil_supply",
-      "type": "Infrastructure",
-      "sector": "oil_gas",
+      "topic": "Global coal and energy policy",
+      "topic_id": "coal_markets",
+      "type": "Coal markets",
+      "sector": "coal",
       "sector_tags": [
-        "oil_gas"
+        "coal"
       ],
       "subsector": "general",
-      "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - CNBC",
-      "publisher": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRNmo4b09tR1BBYlZOdndId29BSkxSd1BVcUxjeGxKRl9tbXFBVE94WXp1QjBKSEZib1JGUndiUnZTMVN4Rk41d3J2TURETHkwQTUxMUxzSjNiSmdNN1RMVmVDSTlQZ2txLTNuN3d30gFzQVVfeXFMUHpzWTAyYWxNZXVqeWI0cDhuUDR2RVRPRjUzSU5GNU55WEtSOGt2RFNOMGdwaFNWVjlzU3ZJanZTbFIya21UTzlQdzFqdUNNb2tEU3VGSnpNa2hDOGJrdG5IdmNYZWZCR041NlZRdnpUelpuWQ?oc=5",
-      "indexed_at_utc": "2026-11-29T12:01:42+00:00",
-      "impact_pathway": "Verified production/export outage -> supply balances -> global crude and ICP exposure",
+      "title": "South Africa’s Exxaro forecasts 11% jump in 2026 coal exports - CNBC Africa",
+      "publisher": "CNBC Africa",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUEUtZkVpTlJ4WTIwRjhhbVJvRWtpQ09PblNDdWxSSHktQnRPU1dsbXZvQTlQLTUwVE9lTGVFRzVjZzgwQWFNT0VQYnFDQV9uenVpQ3Qzbi1TZVNGVDMwYV9Wcy1XaE5wMFNjYTFaTXlKbmJWMGY5UkRpdWFycDFaQ09VODlWMXI0VHgtRFdiSEt1aExSUnc?oc=5",
+      "indexed_at_utc": "2026-12-01T15:51:43+00:00",
+      "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -62,28 +79,28 @@
         "oil_gas"
       ],
       "subsector": "general",
-      "title": "US crude output, oil demand rose in September, EIA says - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZFpUeHlRY18ybWY2aWlGX2RZMEhZYzNPUDZIa1pjVzR0UkxSR2J3SkRWOXZtakZFSUl6SEl5VnVXX1dabW5WaGxidlAzeEM4OEh1QTE1VGRmQTQ3QUVqZUItQ0Y5OXFYYWpWbmRvQnNfdHEzT3FUU0ZtNW5EaHJ1el90Rkt4aUQzblBMLWRfN3hPZXc1LUh1S2NQUFFlQlRkc283aA?oc=5",
-      "indexed_at_utc": "2026-11-30T18:27:02+00:00",
+      "title": "Iraq Signals to Oil Majors It Wants Output Boost Amid OPEC Spat - Bloomberg",
+      "publisher": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQajE3dGlnRlJfYWcxd3YxcjdEc2NPWHJpM2FKdHloSWQ3YmVWanR2ak1qaFJCS18yZWl1dzd3VmxoQmJKb2Y3cUVXY1h6RDhwNld3YnpjOURPVklSdVpwNHZWVFRhNHVDZmlXZjZadHYyWk5Sc2tvSGJYX2hiVkE1bE1selB1WjU5SVV6M3BQVWQ4a2Q3R1JwejBqbUdENGhWNWYyczNnVGx6T1BWQWdLdndNSDA?oc=5",
+      "indexed_at_utc": "2026-12-01T17:12:09+00:00",
       "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
     {
-      "topic": "Geothermal and renewable financing",
-      "topic_id": "nre_geothermal",
-      "type": "NRE investment",
+      "topic": "Global solar PV and wind supply chains",
+      "topic_id": "nre_solar_wind",
+      "type": "Renewable equipment",
       "sector": "nre",
       "sector_tags": [
         "nre"
       ],
-      "subsector": "general",
-      "title": "Tegbe seeks private investment to expand renewable energy access - The Guardian Nigeria News",
-      "publisher": "The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUjlmRXNxV05Ob1lFWG1YQ1BJeWpSQWg1M2tmd2RaRUJTTlVueEIxeTFmaml6dUo1cXFDc2pJZE5qb0R4T2huV2VDWktwTC1SbkhNQWZmeTQ1djdsU01KMGYtb3kwejNZZ1BKVHhqWjJueG5ONVNRc3hVZVQwU1ZnT0xZYk0tRG4tQk1saHYyeE82bXZ1?oc=5",
-      "indexed_at_utc": "2026-11-28T03:27:42+00:00",
-      "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
+      "subsector": "solar_wind",
+      "title": "Rest of the world plays catch-up with China’s solar power dominance - Financial Times",
+      "publisher": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRFlVWEhsU1BRSl85NE9zaDNMMWtkS2VKX0lqRVNva1MycWZRRnBQTDM1LXh1QURBdjc2MnlBWW00bWlzX3Bmb3l6bmE3SUJuZ2pNbmZNekgzTm5EeG9uV2JCazNUSGRSa2w2RE9FeUhaSnd3eHBsdm8zTjdla1pfQU5MeWU?oc=5",
+      "indexed_at_utc": "2026-11-27T05:00:04+00:00",
+      "impact_pathway": "International PV/wind equipment prices, trade barriers and FDI -> Indonesian project economics",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -107,7 +124,7 @@
   ],
   "sector_counts": {
     "oil_gas": 4,
-    "coal": 0,
+    "coal": 1,
     "nre": 2,
     "electricity": 0,
     "cross_cutting": 0
@@ -116,18 +133,6 @@
   "errors": [
     {
       "topic": "Hormuz and Gulf energy",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Coal exports and Asian import demand RSS",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Global solar PV and wind supply chains RSS",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Battery storage and clean-energy grids RSS",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
