@@ -15,7 +15,8 @@ on:
       - 'tests/qa-sli-unified-dashboards.mjs'
       - 'tests/qa-sli-owner-test.mjs'
       - 'tests/qa-sli-public-hardening.mjs'
-      - 'tests/qa-sli-ruptl-full-official-annex-index.mjs'
+      - 'tests/qa-sli-ruptl-full-official-annex-index.mjs tests/qa-sli-ruptl-34-annex-monitoring-timeline.mjs'
+      - 'tests/qa-sli-ruptl-34-annex-monitoring-timeline.mjs'
       - '.github/workflows/sli-live-delivery-qa.yml'
   push:
     paths:
