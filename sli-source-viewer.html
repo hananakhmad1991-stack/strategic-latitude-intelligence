@@ -2,7 +2,7 @@
 "use strict";
 const $=id=>document.getElementById(id);
 const name=new URLSearchParams(location.search).get("dataset")||"";
-const correct=/^[a-z0-9][a-z0-9._-]*\.json$/i.test(name)&&!name.includes("..");
+const correct=/^[a-z0-9][a-z0-9._-]*\.json$/i.test(name)&&!name.includes("..")&&!/(automation|workflow|health|inventory|internal|config|registry|audit)/i.test(name);
 const D={
 "pln-ruptl-uploaded-excerpt-2025-2034.json":["RUPTL 2025–2034 · digitalisasi cuplikan 100 halaman","PT PLN / ESDM","2025–2034",null,"https://www.pln.co.id/hubungan-investor-id/informasi-perusahaan-id/ruptl-id-1","Cuplikan sumber asli 100 halaman belum menjadi dokumen PDF publik SLI; lampiran provinsi tidak tersedia dalam cuplikan."],
 "ruplt-2025-2034-partial-source-intelligence.json":["RUPTL 2025–2034 · data pilihan SLI","PT PLN / ESDM","2025–2034",null,"https://www.pln.co.id/hubungan-investor-id/informasi-perusahaan-id/ruptl-id-1","Dataset adalah ekstraksi parsial, bukan PDF RUPTL lengkap."],
@@ -15,7 +15,7 @@ const D={
 "esdm-2025-mineral-performance.json":["Kinerja Minerba / ESDM 2025 · digitalisasi","Kementerian ESDM","2025","https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-kementerian-esdm-tahun-2025.pdf","https://www.esdm.go.id/","Data yang dipilih dari laporan kinerja kementerian."],
 "usgs-indonesia-minerals-2026.json":["USGS Mineral Commodity Summaries · Indonesia","US Geological Survey","2026","https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf","https://www.usgs.gov/centers/national-minerals-information-center","Data mineral dengan satuan dan tahun observasi yang berbeda-beda."]
 };
-const safely=url=>typeof url==="string"&&/^https:\/\//.test(url)&&!/\.(json|csv)(?:[?#]|$)/i.test(url);
+const safely=url=>{if(typeof url!=="string"||!/^https:\/\//.test(url)||/\.(json|csv)(?:[?#]|$)/i.test(url))return false;try{const h=new URL(url).hostname.toLowerCase();return !/(^|\.)(github\.com|githubusercontent\.com|gitlab\.com|workers\.dev|pages\.dev|cloudflare\.com|localhost)$/i.test(h)}catch{return false}};
 const collectReferences=data=>{
  const out=[],seen=new Set();
  const visit=(x,depth)=>{
@@ -39,12 +39,12 @@ try{
  $("title").textContent=record[0];$("publisher").textContent=record[1];$("period").textContent=record[2];$("description").textContent=record[5];
  if(record[3]&&/\.pdf(?:[?#]|$)/i.test(record[3]))external("Buka PDF asli dari penerbit ↗",record[3],"primary","actions");
  if(record[4])external("Buka halaman dokumen resmi ↗",record[4],"secondary","actions");
- const references=collectReferences(data).filter(url=>url!==record[3]&&url!==record[4]);
+ const references=collectReferences(data).filter(url=>url!==record[3]&&url!==record[4]&&safely(url));
  for(const url of references){const host=new URL(url).hostname;external((/\.pdf(?:[?#]|$)/i.test(url)?"PDF dirujuk di metadata: ":"Referensi dari metadata: ")+host+" ↗",url,"secondary","actions")}
- if(references.length){const label=document.createElement("p");label.textContent="Tautan dari metadata sumber: versi, cakupan dan aksesibilitas perlu dicek di penerbit; bukan pengesahan verifikasi independen.";label.className="notice";$("actions").append(label)}
+ if(references.length){const label=document.createElement("p");label.textContent="Tautan penerbit tambahan ditampilkan bila tersedia. Ketersediaan tautan bukan pengesahan verifikasi independen.";label.className="notice";$("actions").append(label)}
  if(!$("actions").children.length)$("actions").textContent="Belum ada PDF asli/halaman penerbit yang dapat diidentifikasi dari sumber ini.";
- const fields=Array.isArray(data)?["Array: "+data.length+" record",...Object.keys(data[0]||{}).slice(0,15)]:Object.keys(data||{}).slice(0,18);
- for(const v of fields){const li=document.createElement("li");li.textContent=v;$("fields").append(li)}
+ // Internal JSON keys and record structure are intentionally not displayed in the public interface.
+ $("fields").textContent="Informasi cakupan, penerbit, periode, dan batasan penggunaan ditampilkan tanpa membuka struktur teknis dataset.";
  // Raw source records remain available to the application internally; no user-facing JSON download is offered.
  $("status").textContent="Keterangan sumber SLI tersedia. Tinjau penerbit dan periode sebelum menggunakan data.";
  $("report").hidden=false;
