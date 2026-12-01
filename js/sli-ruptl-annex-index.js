@@ -12,8 +12,7 @@ fetch("./data/sli-ruptl-full-official-annex-index.json",{cache:"no-store"}).then
   const count=mk("p");const scroll=mk("div");scroll.className="sli-ruptl-annex-scroll";scroll.tabIndex=0;
   const note=mk("p",d.index_limits);note.className="sli-ruptl-annex-warning";
   const proof=mk("p");const pdf=mk("a","Buka PDF resmi Gatrik ↗");pdf.href=d.source_url;pdf.target="_blank";pdf.rel="noopener noreferrer";
-  const audit=mk("a","Lihat audit integritas PDF ↗");audit.href=d.source_audit_run;audit.target="_blank";audit.rel="noopener noreferrer";
-  proof.append(pdf," · ",audit," · SHA-256: "+d.source_sha256.slice(0,20)+"…");
+  proof.append(pdf," · SHA-256: "+d.source_sha256.slice(0,20)+"…");
   root.classList.add("sli-ruptl-annex-index");root.setAttribute("data-sli-visual","official-ruptl-annex-page-index");root.replaceChildren(h,intro,ctl,count,scroll,note,proof);
   let visible=d.headings;
   function render(){
