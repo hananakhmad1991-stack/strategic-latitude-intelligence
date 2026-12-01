@@ -6,7 +6,7 @@ const nav=rd("js/sli-navigation.js"),css=rd("css/sli-navigation.css"),home=rd("i
 test("Shared SLI header preserves original monogram, live pages and grouped module discovery",()=>{
  assert.match(nav,/function renderPlatformMast\(\)/);
  assert.match(nav,/sli-platform-monogram','SLI'/);
- for(const url of ["./index.html#home","provincial-intelligence.html","./sli-research-ai.html"])assert.ok(nav.includes(url),url);
+ for(const url of ["./index.html#home","./provincial-intelligence.html","./sli-research-ai.html"])assert.ok(nav.includes(url),url);
  assert.match(nav,/sli-platform-sector-menu/);
  assert.match(nav,/for\(const \[i,group\] of groups\.entries\(\)\)/);
  assert.match(nav,/sli-platform-sector-heading/);
