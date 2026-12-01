@@ -29,7 +29,7 @@ test("Annex source index available from RUPTL sector and library; renderer links
  assert.match(script,/verified_individual_project_records!==0/);
  assert.match(script,/#page=/);
  assert.match(script,/SLIVisualExport\.register/);
- assert.match(script,/source_audit_run/);
+ assert.doesNotMatch(script,/source_audit_run/);
  assert.doesNotMatch(script,/innerHTML/);
 });
 
