@@ -3,7 +3,7 @@
    Not a licensed LME feed, not executable real-time trading quotes. */
 (function(){
 "use strict";
-const SOURCE="https://raw.githubusercontent.com/hananakhmad1991-stack/strategic-latitude-intelligence/main/data/commodity-market-prices.json";
+const SOURCE=FALLBACK;
 const FALLBACK="data/commodity-market-prices.json";
 const POLL=180000;
 const meta={
