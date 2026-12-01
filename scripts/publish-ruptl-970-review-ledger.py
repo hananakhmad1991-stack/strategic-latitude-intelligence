@@ -56,7 +56,7 @@ def main():
       "source":"PT PLN (Persero) RUPTL 2025–2034 original PDF 1,253 pages",
       "source_pdf_sha256":EXPECTED_SHA,
       "source_url":source["source_url"],
-      "extraction_artifact":"https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/39554648991/artifacts/12325505947",
+      "extraction_artifact":None,
       "review_status":"machine_extracted_source_cells_not_editor_verified_or_distinct_assets",
       "approved_as_distinct_project_records":0,
       "actual_project_cod_confirmed_from_this_dataset":0,
