@@ -20,7 +20,7 @@
 </main><script>
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),fmt=(n,d=2)=>Number(n).toLocaleString('en-US',{maximumFractionDigits:d});
 let snap,history,selectedDataset='national',selectedId='',chartType='line',range='all';
-const WDI_URL="https://raw.githubusercontent.com/hananakhmad1991-stack/strategic-latitude-intelligence/main/data/sli-macro-worldbank-history.json";
+const WDI_URL="./data/sli-macro-worldbank-history.json";
 async function getJson(url){let r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
 function observations(){return selectedDataset==='national'?snap.manual_series: Object.values(history?.series||{}).filter(x=>x.points?.length)}
 function latestMetric(m){if(m.value!==null)return {display:m.display??fmt(m.value),period:m.period,status:m.status};let id={gdp_per_capita:'annual_gdp_per_capita_usd',debt_gdp:'annual_gov_debt'}[m.id];let ser=id&&history?.series?.[id];let last=ser?.points?.at(-1);return last&&last.year>=2023?{display:fmt(last.value,2),period:String(last.year)+' · WDI',status:'annual_wdi'}:{display:'Not verified as recent',period:m.period,status:'missing'}}
