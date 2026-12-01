@@ -46,3 +46,15 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,su
 .sli-dashboard-loading:before{content:"";width:14px;height:14px;border:2px solid #6e89a2;border-top-color:#e6c78d;border-radius:50%;animation:sli-chapter-spin .9s linear infinite;flex:none}
 @keyframes sli-chapter-spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.sli-dashboard-loading:before{animation:none}}
+
+/* 2026-12 Intelligence Dashboards: readability, chart framing, freshness & source attribution */
+body.sli-dashboard-unified .sli-data-guide{border:1px solid #2b4964;border-left:3px solid #dc2626;background:#0e2236;border-radius:8px;padding:10px 14px}
+body.sli-dashboard-unified .sli-data-guide summary{color:#f8fafc;font-weight:700}
+.sli-table-scroll{border:1px solid rgba(148,163,184,.22)}
+.sli-table-scroll table{font-variant-numeric:tabular-nums;border-collapse:collapse}
+.sli-table-scroll th{position:sticky;top:0;z-index:1;font-weight:700;letter-spacing:.02em}
+.sli-table-scroll tbody tr:hover{background:rgba(255,255,255,.04)}
+#content :is(.panel,.card) h3,#content :is(.panel,.card) h4{letter-spacing:-.01em}
+#content :is(.panel,.card) svg,#content :is(.panel,.card) canvas{border-radius:6px}
+.sli-data-note,.sli-external-note,.sli-scroll-hint{font-variant-numeric:tabular-nums;letter-spacing:.01em}
+

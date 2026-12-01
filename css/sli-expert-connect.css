@@ -108,9 +108,29 @@
  }
  .sli-expert-page .sli-expert-services{margin-top:12px}
 }
-@media(max-width:370px){
+ @media(max-width:370px){
  .sli-expert-page .sli-expert-header{column-gap:4px}
  .sli-expert-page .sli-expert-header nav{gap:8px}
  .sli-expert-page .sli-expert-header nav a{font-size:11px}
  .sli-expert-page .sli-expert-languages button{min-width:34px;padding:5px 7px}
 }
+
+/* 2026-12 Navy & White + Subtle Red Accent Expert Connect Terminal Styling */
+.sli-expert-page{background:#f4f6f9;color:#0f172a}
+.sli-expert-page .sli-expert-header{background:#0b1d33;border-bottom:2px solid #b91c1c}
+.sli-expert-page .sli-expert-header a{color:#e2e8f0}
+.sli-expert-page .sli-expert-header a:hover{color:#ffffff}
+.sli-expert-page .sli-expert-languages{background:#122b49;border-color:#29496e}
+.sli-expert-page .sli-expert-languages button{color:#cbd5e1}
+.sli-expert-page .sli-expert-languages button.active,.sli-expert-page .sli-expert-languages button[aria-pressed=true]{background:#ffffff;color:#0b1d33}
+.sli-expert-hero{max-width:900px}
+.sli-expert-hero h1{max-width:760px;text-wrap:balance;color:#0b1d33}
+.sli-expert-hero p,.sli-expert-note,.sli-expert-card p{color:#475569}
+.sli-expert-card,.sli-expert-form,.sli-expert-result{background:#ffffff;border:1px solid #d5dfe9;border-top:2px solid #0b1d33;color:#0f172a;box-shadow:0 1px 4px rgba(15,23,42,.05)}
+.sli-expert-card h2,.sli-expert-form h2,.sli-expert-result h3,.sli-expert-form label{color:#0b1d33}
+.sli-expert-form input,.sli-expert-form select,.sli-expert-form textarea{background:#ffffff;border:1px solid #cbd5e1;color:#0f172a}
+.sli-expert-submit{background:#b91c1c;color:#ffffff;border:1px solid #dc2626;font-weight:800;letter-spacing:.01em}
+.sli-expert-submit:hover{background:#991b1b}
+.sli-expert-footer{background:#0b1d33;color:#cbd5e1}
+.sli-expert-footer a{color:#e2e8f0}
+

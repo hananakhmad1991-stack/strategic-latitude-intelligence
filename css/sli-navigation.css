@@ -246,3 +246,27 @@ body.sli-dashboard-unified .sli-platform-sector-menu{
 .sli-secondary-universal :is(a,input,select,summary):focus-visible{outline:2px solid #e0bf80;outline-offset:3px}
 @media(max-width:1000px){.sli-news-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sli-news-search{grid-column:1/-1;grid-row:1}.sli-news-policy{grid-column:1/-1}}
 @media(max-width:550px){.sli-news-body{padding:10px}.sli-news-results{grid-template-columns:1fr}.sli-news-controls select,.sli-news-controls input{font-size:16px;min-height:44px}.sli-news-item-head .sli-news-link{font-size:14px}.sli-news-meta{font-size:11px}}
+
+/* 2026-12 Unified Navy & White + Subtle Red Accent Masthead & Mega-Menu */
+header.sli-platform-mast{background:#0b1d33!important;border-bottom:2px solid #b91c1c!important;min-height:66px}
+.sli-platform-mast-inner{min-height:66px;gap:18px}
+.sli-platform-monogram{color:#ffffff!important;border-right-color:rgba(255,255,255,.24)!important;font-size:28px}
+.sli-platform-brand-name strong{color:#ffffff!important}
+.sli-platform-brand-name small{color:#cbd5e1!important}
+.sli-platform-link,.sli-platform-explorer>summary{color:#e2e8f0!important}
+.sli-platform-link:hover,.sli-platform-link:focus-visible,.sli-platform-explorer>summary:hover,.sli-platform-explorer>summary:focus-visible,.sli-platform-link[aria-current=page],.sli-platform-explorer[open]>summary{color:#ffffff!important;border-bottom-color:#dc2626!important}
+.sli-platform-links{gap:clamp(8px,1.4vw,18px)}
+.sli-platform-links .sli-primary-cta{background:#b91c1c!important;color:#ffffff!important;border:1px solid #dc2626!important;border-radius:6px!important;padding:8px 13px!important;min-height:36px;font-weight:700!important}
+.sli-platform-links .sli-primary-cta:hover,.sli-platform-links .sli-primary-cta:focus-visible{background:#991b1b!important;color:#ffffff!important;border-bottom-color:#dc2626!important}
+.sli-platform-language{background:#122b49!important;border-color:#29496e!important}
+.sli-platform-language button{color:#cbd5e1!important}
+.sli-platform-language button.active,.sli-platform-language button[aria-pressed=true]{background:#ffffff!important;color:#0b1d33!important}
+.sli-platform-sector-menu{background:#ffffff!important;border:1px solid #cbd5e1!important;border-top:3px solid #b91c1c!important;color:#0f172a!important;box-shadow:0 20px 50px rgba(11,29,51,.25)!important}
+.sli-platform-sector-heading{color:#0b1d33!important;border-bottom:1px solid #e2e8f0;padding-bottom:6px;font-weight:750}
+.sli-platform-sector-heading small{color:#b91c1c!important;font-weight:700}
+.sli-platform-sector-group a,.sli-platform-group-links a{color:#1e3a5f!important}
+.sli-platform-sector-group a:hover,.sli-platform-sector-group a:focus-visible,.sli-platform-group-links a:hover,.sli-platform-group-links a:focus-visible,.sli-platform-group-links a[aria-current=page]{color:#b91c1c!important;text-decoration:underline!important}
+.sli-platform-subheading{color:#64748b!important}
+.sli-platform-quicklinks .sli-platform-link[href="./sli-expert-connect.html"]{color:#fca5a5!important}
+@media(max-width:760px){.sli-platform-mast-inner{gap:9px}.sli-platform-links .sli-primary-cta{padding:7px 10px!important;font-size:11px!important}}
+
