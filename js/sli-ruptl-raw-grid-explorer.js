@@ -34,7 +34,7 @@ function render(root,data){
  ["Kelompok wilayah","No sumber","Isi sel asli hasil ekstraksi (belum dibetulkan)","Referensi PDF"].forEach(x=>tr.append(el("th",x)));
  thead.append(tr);const tbody=el("tbody");table.append(thead,tbody);scroller.append(table);
  buttons.append(prev,count,next);
- const foot=el("p");foot.append("Jejak ekstraksi: ",source(data.extraction_artifact,"audit GitHub asli ↗")," · ",source(data.source_url,"dokumen resmi 1.253 halaman ↗"),". Untuk proyek yang sudah diperiksa, gunakan tabel 92 baris sampel pada bagian bawah.");
+ const foot=el("p");foot.append("Jejak ekstraksi internal dikelola SLI; dokumen primer: ",source(data.source_url,"dokumen resmi 1.253 halaman ↗"),". Untuk proyek yang sudah diperiksa, gunakan tabel 92 baris sampel pada bagian bawah.");
  container.append(warn,metrics,filters,scroller,buttons,foot);
  root.replaceChildren(frame);
  let page=0,filtered=rows;

@@ -33,7 +33,12 @@ test("public navigation, data inventory and static routes conceal the automation
  assert.match(inventory,/data=obj\.datasets\.filter/);
  assert.match(redirects,/\/data\/sli-automation-health\.json \/sli-glossary-methodology\.html 404!/);
  const owner=read("sli-research-ai.html");
+ const bnpb=read("js/sli-bnpb-gis-2025-gate.js"),figures=read("js/sli-ai-figure-audit-status.js"),ruptl=read("js/sli-ruptl-annex-index.js"),grid=read("js/sli-ruptl-raw-grid-explorer.js");
+ for(const source of [bnpb,figures,ruptl,grid])assert.doesNotMatch(source,/github\\.com|evidence_run|audit_run|extraction_artifact/);
  assert.doesNotMatch(owner,/github\.com|raw\.githubusercontent\.com|OWNER_TEST_SETUP\.md/);
+ for(const path of ["data/sli-ai-figure-source-audit.json","data/sli-bnpb-gis-2025-methodology-gate.json","data/pln-statistics-source-register.json","data/sli-ruptl-full-official-annex-index.json","data/sli-ruptl-provincial-source-projects-2025.json","data/sli-ruptl-970-raw-grid-candidates-review.json","data/pln-statistics-regional-baseline-2024.json"]){
+  assert.ok(!read(path).includes("github.com/hananakhmad1991-stack/"),"Internal workflow URL remains in "+path);
+ }
  const macro=read("indonesia-macroeconomic-intelligence.html");
  assert.doesNotMatch(macro,/github\.com|raw\.githubusercontent\.com/);
 });

@@ -27,7 +27,7 @@ test("All original 34 geographic annex project table headings cite PDF page and 
  assert.equal(scan.subsections_scanned,34);
  assert.equal(scan.raw_numbered_grid_row_candidates,970);
  assert.equal(scan.approved_project_records_from_this_scan,0);
- assert.ok(scan.artifact.includes("12325505947"));
+ assert.equal(scan.artifact,null,"Internal GitHub workflow artifacts must not be published");
  assert.equal(a.geographic_appendix_coverage.subsections.reduce((n,x)=>n+x.machine_candidate_numbered_grid_rows,0),970);
  assert.ok(a.geographic_appendix_coverage.subsections.every(x=>x.machine_row_audit_status==="raw_pdf_grid_candidate_not_editor_approved_project"));
  assert.equal(a.record_count,35);

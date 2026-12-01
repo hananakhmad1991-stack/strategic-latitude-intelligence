@@ -15,10 +15,7 @@ fetch("./data/sli-ai-figure-source-audit.json",{cache:"no-store"})
     ", World Bank "+d.publisher_reports[1].text_figure_label_candidates+
     "). Bukan "+num+" grafik terverifikasi. Hanya "+done+
     " panel grafik yang telah memiliki dataset numerik dari label asli ("+d.distinct_digitized_figure_numbers+" nomor gambar berbeda); sisanya masih kandidat yang memerlukan pemeriksaan visual, angka, periode, lisensi dan definisi.";
-   const link=document.createElement("a");
-   link.textContent="Lihat log audit ↗";link.href=d.publisher_reports[0].evidence_run;
-   link.target="_blank";link.rel="noopener noreferrer";
-   box.append(" ",link);root.replaceChildren(box);
+   root.replaceChildren(box);
   }
  }).catch(()=>hosts.forEach(x=>x.textContent="Status katalog grafik sumber sementara tidak tersedia."));
 })();

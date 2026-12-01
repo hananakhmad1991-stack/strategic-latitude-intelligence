@@ -12,8 +12,7 @@ fetch("./data/sli-bnpb-gis-2025-methodology-gate.json",{cache:"no-store"})
   " geometri kabupaten/kota berkode; "+d.unmapped_blank_district_code_features+
   " objek tidak memiliki kode wilayah yang dapat digunakan. Hasil agregasi angka GIS berbeda jauh dari kompilasi BNPB provinsi 2025. Karena definisi belum direkonsiliasi, SLI tidak menggunakan atribut GIS ini sebagai jumlah kejadian kabupaten/kota atau tren 2024–2025.");
   const source=el("a","Lihat layer GIS BNPB ↗");source.href=d.source_endpoint;source.target="_blank";source.rel="noopener noreferrer";
-  const audit=el("a","Log audit sumber ↗");audit.href=d.review_evidence_run;audit.target="_blank";audit.rel="noopener noreferrer";
-  root.classList.add("sli-bnpb-gis-review-gate");root.replaceChildren(heading,text,source," · ",audit);
+  root.classList.add("sli-bnpb-gis-review-gate");root.replaceChildren(heading,text,source);
  }
 }).catch(()=>roots.forEach(root=>{root.textContent="Status verifikasi GIS BNPB 2025 belum bisa dimuat; data tetap ditahan."}));
 })();
