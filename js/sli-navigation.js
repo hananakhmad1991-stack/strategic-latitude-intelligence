@@ -50,6 +50,7 @@ const modules={
  glossary:['Glossary & Methodology · Reference','Glosarium & Metodologi · Referensi','sli-glossary-methodology.html','Single canonical definitions, methods, units, sources and caveats.','Satu sumber definisi, metodologi, satuan dan batasan.'],
  inventory:['SLI Data Inventory · Dataset Counts','Inventaris Data SLI · Jumlah Dataset','sli-data-inventory.html','Auditable structural counts of public JSON; not certified unique observations.','Hitungan struktural JSON publik, bukan observasi unik tervalidasi.'],
  methodology:['Research Methods · Main Site','Metodologi · Situs Utama','index.html#methodology','Concise research principles and links to detailed methodology.','Prinsip riset ringkas dan tautan metodologi lengkap.'],
+ freshness:['Sources & Methods','Sumber & Metodologi','sli-glossary-methodology.html','Public source descriptions, methodology and definitions.','Deskripsi sumber publik, metodologi dan definisi.'],
  about:['About SLI','Tentang SLI','index.html#about','Editorial purpose, independence and research contact.','Tujuan editorial, independensi dan kontak riset.']
 };
 const related={
