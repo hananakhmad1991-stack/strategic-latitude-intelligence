@@ -1,7 +1,24 @@
 {
-  "checked_at_utc": "2026-11-30T11:33:59.832799+00:00",
+  "checked_at_utc": "2026-12-01T02:01:09.172238+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
+    {
+      "topic": "Middle East energy infrastructure",
+      "topic_id": "oil_supply",
+      "type": "Infrastructure",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "general",
+      "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
+      "indexed_at_utc": "2026-11-30T23:06:40+00:00",
+      "impact_pathway": "Verified production/export outage -> supply balances -> global crude and ICP exposure",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
     {
       "topic": "Middle East energy infrastructure",
       "topic_id": "oil_supply",
@@ -28,7 +45,7 @@
         "oil_gas"
       ],
       "subsector": "general",
-      "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting - CNBC",
+      "title": "U.S. crude oil posts biggest monthly loss since March 2020 - CNBC",
       "publisher": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed0lSVFh4Q21ZQ2xQVW5KWkdYcGVPaFNCSkdySWRHZk04SGNJY1V2VFhOMjh3LXVZREJmQjNZRVh4ZnZDd0w1OEpnUVkwUnNMaG8yS082THpWSjZEcm00Mk5WU3lDaUV0YUxhVlVZZVZHY0Q4aWk0M3d0Y9IBgAFBVV95cUxNYnFuOUJRYmQ0SWYyc0NydlN6S0NsUGt1ZmVoNUdOc2FtQzRzSWFfYjM1SDc2cTk2U2tFUC0yYi1HTm5IUnB3YWoyUDlzdGNfVGZnWGJIRXRUUW9RM1hJdkxza3M4bEdESnlGdzM5eS01anJRVWdqMWROZTdIUU9TZA?oc=5",
       "indexed_at_utc": "2026-11-30T09:24:57+00:00",
@@ -45,62 +62,11 @@
         "oil_gas"
       ],
       "subsector": "general",
-      "title": "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist - Reuters",
+      "title": "US crude output, oil demand rose in September, EIA says - Reuters",
       "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFRZSGEyS00tRF9OcEhxMlJnM3p0WUJudnRPM2NteExfTDd5ZnU4cjg5RDM4UGZKVE5vTzR3RlJiMnZhTkZwaDNlbFRPdW1JS25KdWxvN0k3WDlZOXl4emRYR3J3QnVLdzMzNW8wM3lzOHJra0NLdnpRdEtTaWduRi1ucXV3OEF0SFpIZU9rYVNycW42MTZNQlhJWWN0VG5JNEZmUTJody03WFBPSFlPX2hyeW0zYWhnaEpDQUM1Y044Y1J5eXY0?oc=5",
-      "indexed_at_utc": "2026-11-29T23:27:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZFpUeHlRY18ybWY2aWlGX2RZMEhZYzNPUDZIa1pjVzR0UkxSR2J3SkRWOXZtakZFSUl6SEl5VnVXX1dabW5WaGxidlAzeEM4OEh1QTE1VGRmQTQ3QUVqZUItQ0Y5OXFYYWpWbmRvQnNfdHEzT3FUU0ZtNW5EaHJ1el90Rkt4aUQzblBMLWRfN3hPZXc1LUh1S2NQUFFlQlRkc283aA?oc=5",
+      "indexed_at_utc": "2026-11-30T18:27:02+00:00",
       "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Global solar PV and wind supply chains",
-      "topic_id": "nre_solar_wind",
-      "type": "Renewable equipment",
-      "sector": "nre",
-      "sector_tags": [
-        "nre"
-      ],
-      "subsector": "solar_wind",
-      "title": "Rest of the world plays catch-up with China’s solar power dominance - Financial Times",
-      "publisher": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRFlVWEhsU1BRSl85NE9zaDNMMWtkS2VKX0lqRVNva1MycWZRRnBQTDM1LXh1QURBdjc2MnlBWW00bWlzX3Bmb3l6bmE3SUJuZ2pNbmZNekgzTm5EeG9uV2JCazNUSGRSa2w2RE9FeUhaSnd3eHBsdm8zTjdla1pfQU5MeWU?oc=5",
-      "indexed_at_utc": "2026-11-27T05:01:14+00:00",
-      "impact_pathway": "International PV/wind equipment prices, trade barriers and FDI -> Indonesian project economics",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Global solar PV and wind supply chains",
-      "topic_id": "nre_solar_wind",
-      "type": "Renewable equipment",
-      "sector": "nre",
-      "sector_tags": [
-        "nre"
-      ],
-      "subsector": "general",
-      "title": "Charting clean energy partnership opportunities for Indonesia, S Korea - ANTARA News",
-      "publisher": "ANTARA News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVEtFT3I3MEc3Y3VINXlFaWE1ckxTUFZZSm5BOEQ0a0RUREVKUzR6QXhPN05vVEdpRXlTb1ljblB4S0RGcVVoQ0NXZUlaTzJlejdyOFlMeXVUeGRvVzdJMmxHSzVjZVNDT3NGMzduZzZ6MXZ2b3VMWDR3Rm1OXzhueUx2UlRSZVZiSEZ5Wmk2QUMtVkg4UUZyYVpka3h2TlFYcW9MZEZrMllaaHdaWHczWNIBsAFBVV95cUxNVEtFT3I3MEc3Y3VINXlFaWE1ckxTUFZZSm5BOEQ0a0RUREVKUzR6QXhPN05vVEdpRXlTb1ljblB4S0RGcVVoQ0NXZUlaTzJlejdyOFlMeXVUeGRvVzdJMmxHSzVjZVNDT3NGMzduZzZ6MXZ2b3VMWDR3Rm1OXzhueUx2UlRSZVZiSEZ5Wmk2QUMtVkg4UUZyYVpka3h2TlFYcW9MZEZrMllaaHdaWHczWA?oc=5",
-      "indexed_at_utc": "2026-11-28T17:21:46+00:00",
-      "impact_pathway": "International PV/wind equipment prices, trade barriers and FDI -> Indonesian project economics",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Battery storage and clean-energy grids",
-      "topic_id": "nre_grid_storage",
-      "type": "Renewable grid",
-      "sector": "nre",
-      "sector_tags": [
-        "nre"
-      ],
-      "subsector": "storage_grid",
-      "title": "Longer battery storage durations reshape US power markets - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEpMYkJwLXVfeTlRZFB4SlI3LXBRb2RUMFhtTm9TSGRtODVzT2RjUXJBODVXdDVhalRWU1I5T3d2YjlNWFNiM2h2OFZOcl9JUWROb19HQ0dlQi1Vcy1QOVV1WF9QZ3FvUUNFR05TeUtSWENfVFdtamlIZGdUcmY4Y3dScUJ6ak0ybkwzczZuMVdlQ3lkX0ZXejNiN0RCRG5OQ0hlbUtES0JNdzNOMHdMVHJEakMyU00?oc=5",
-      "indexed_at_utc": "2026-11-24T17:08:50+00:00",
-      "impact_pathway": "Battery and grid procurement policy -> Indonesia renewable integration and investment costs",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -140,9 +106,9 @@
     }
   ],
   "sector_counts": {
-    "oil_gas": 3,
+    "oil_gas": 4,
     "coal": 0,
-    "nre": 5,
+    "nre": 2,
     "electricity": 0,
     "cross_cutting": 0
   },
@@ -150,6 +116,18 @@
   "errors": [
     {
       "topic": "Hormuz and Gulf energy",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "Coal exports and Asian import demand RSS",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "Global solar PV and wind supply chains RSS",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "Battery storage and clean-energy grids RSS",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
