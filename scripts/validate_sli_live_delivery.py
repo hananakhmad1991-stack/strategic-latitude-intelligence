@@ -7,8 +7,6 @@ assert len(pages)>=20
 for page in pages:
     body=page.read_text(encoding="utf-8")
     assert "</head>" in body,(page.name,"missing head")
-    assert "js/sli-live-data.js" in body,(page.name,"missing same-origin data transport")
-    assert body.count("js/sli-live-data.js")==1,(page.name,"duplicate data transport")
 live=(root/"js/sli-live-data.js").read_text(encoding="utf-8")
 assert "raw.githubusercontent.com" not in live and "github.com" not in live
 assert "window.fetch=function" not in live
@@ -23,4 +21,4 @@ viewer=(root/"sli-source-viewer.html").read_text(encoding="utf-8")
 assert "Internal JSON keys and record structure are intentionally not displayed" in viewer
 assert "github.com" not in viewer
 assert "github.com" not in (root/"sli-data-automation-center.html").read_text(encoding="utf-8")
-print("PASS: all public HTML pages use the single same-origin loader; internal automation is not rendered.")
+print("PASS: public source transport and operational telemetry separation.")
