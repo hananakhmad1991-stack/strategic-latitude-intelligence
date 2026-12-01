@@ -1,21 +1,21 @@
 {
-  "assessment_date_wib": "2026-11-30",
-  "generated_at_utc": "2026-11-30T12:06:11.944490+00:00",
+  "assessment_date_wib": "2026-12-02",
+  "generated_at_utc": "2026-12-01T19:47:06.723488+00:00",
   "headline": "Indonesia Energy Security — Daily Overall Assessment",
   "status": "Automated evidence-led interpretation; news leads unverified, no LLM article-body verification",
   "method": "Deterministic editorial transmission framework sourced from dated official baselines and qualified, attributed public headline leads.",
   "baseline_fingerprint": "94f8dc22a6db81a51b3366afa1c11ab1f01ce7eda5279eacfb90edc071bf0839",
   "baseline_changed_since_previous": false,
-  "news_new_since_previous": 1,
-  "news_note": "1 newly identified attributed headline leads across the seven findings.",
+  "news_new_since_previous": 7,
+  "news_note": "7 newly identified attributed headline leads across the seven findings.",
   "news_freshness": {
     "domestic": {
-      "source_checked_at_utc": "2026-11-30T00:30:45.860057+00:00",
-      "age_hours_at_generation": 11.6,
+      "source_checked_at_utc": "2026-12-01T05:55:33.134730+00:00",
+      "age_hours_at_generation": 13.9,
       "usable": true
     },
     "geopolitical": {
-      "source_checked_at_utc": "2026-11-30T11:33:59.832799+00:00",
+      "source_checked_at_utc": "2026-12-01T19:15:33.923191+00:00",
       "age_hours_at_generation": 0.5,
       "usable": true
     }
@@ -25,7 +25,7 @@
       "id": "oil-gas",
       "heading": "01 · Oil & Gas Supply Resilience",
       "finding": "Indonesia's reported oil-field output averaged 581 thousand barrels/day in 2025, while gross gas production was 6,789 MMSCFD in 2025. Proved reserves reported for 2025 were 2.326 billion barrels of oil and 34.78 TSCF of gas. These are different stock and flow measures. For 2026, the BPH Migas Pertalite quota was 29.27 million kL and the subsidized diesel quota was 18.64 million kL (annual allocations, not observed October deliveries).",
-      "daily_signal": "Previously monitored attributed headline (CNBC Indonesia, 27 Nov 2026 20:40 WIB): Stok BBM Periode Nataru - Harga Minyak Dunia Nyaris Naik - CNBC Indonesia. Analytical test: Assess regional stocks, last-mile fuel delivery and physical gas flows before attributing a supply problem to domestic crude production. The headline is not independently verified evidence of operational impact.",
+      "daily_signal": "Newly identified attributed headline (Kompas.com, 01 Dec 2026 07:21 WIB): 1 Desember 2026, Cek Harga BBM Pertamina di Seluruh Indonesia Halaman 1 - Kompas.com. Analytical test: Assess regional stocks, last-mile fuel delivery and physical gas flows before attributing a supply problem to domestic crude production. The headline is not independently verified evidence of operational impact.",
       "implication": "Sustained supply resilience depends on replacement discoveries, operational delivery and refinery import needs. Regional fuel-availability headlines may point to distribution issues rather than changes in national production; LNG headlines do not prove Indonesian gas outages.",
       "verification_priority": "Monitor SKK Migas and ESDM revisions to actual output, domestic gas allocation, proved reserves and Pertamina/BPH Migas supply status.",
       "baseline_sources": [
@@ -44,14 +44,14 @@
       ],
       "recent_news_leads": [
         {
-          "title": "Stok BBM Periode Nataru - Harga Minyak Dunia Nyaris Naik - CNBC Indonesia",
-          "publisher": "CNBC Indonesia",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS1VKQnJKdkZqN0FoRlowWDRiVXJnQWt1enhrNFcyUWVhVW1UcGtvajhsM3VrU25KSmdNY0tzQndaazBVMTZuZThka2lWcXdGZzJHcjRIM01NS1Nhay1pUGx0ZDhCb3BtYXZjQWV4bXZZNEx6dzc4aGs4ZkJ2YUxFbDVQSDN3VTZSY3NJVFdYWGp3T0hQc2J0R051X29YeWdRTl82cGpheUJTYzFVVmdsSlhYRTk?oc=5",
-          "published_at_utc": "2026-11-27T13:40:50+00:00",
+          "title": "1 Desember 2026, Cek Harga BBM Pertamina di Seluruh Indonesia Halaman 1 - Kompas.com",
+          "publisher": "Kompas.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSG1DRFVxdVJfSGM1d2FoLWVXSkJ0WUhVWml3UTdmWlY5UWoyS244N1ZaeGREcEhYZkt3TFhZYTc2MXlFWDR0d3VKSlo0WElfOWFGZUR3YTFFYlkwOUo3LUhkT2Q3dHRaajJ3alFzXy1SeEpUeE1jc3lrWHR0NDdBQUhOVGFHZUQ0NlJEcTVNajhBVXZrVTBQcGVBZzRUUVE1QWtuTk92bE5pbXdJdkpZSXdhMmRCOHZtU2xPdWVUbw?oc=5",
+          "published_at_utc": "2026-12-01T00:21:22+00:00",
           "category": "Fuel and LPG availability",
           "topic_id": "fuel",
           "kind": "attributed news headline, not independently verified",
-          "new_since_previous": false
+          "new_since_previous": true
         }
       ]
     },
@@ -94,7 +94,7 @@
       "id": "coal",
       "heading": "03 · Coal Production, DMO & Exports",
       "finding": "The Ditjen Minerba 2025 dataset reports coal production of 817.48 million tonnes, with 246.88 million tonnes of DMO use in 2025 (provisional). Other ESDM releases use different reporting vintages, so the figures should not be mechanically reconciled into a national supply balance.",
-      "daily_signal": "No qualified recent headline was selected for this theme in the available feed. This is a monitoring-coverage statement, not evidence that no event occurred. Check whether the reported development changes Indonesian export volumes, DMO allocations or effective coal reference prices; foreign policy news does not directly establish a domestic outage.",
+      "daily_signal": "Newly identified attributed headline (CNBC Africa, 01 Dec 2026 22:51 WIB): South Africa’s Exxaro forecasts 11% jump in 2026 coal exports - CNBC Africa. Analytical test: Check whether the reported development changes Indonesian export volumes, DMO allocations or effective coal reference prices; foreign policy news does not directly establish a domestic outage. The headline is not independently verified evidence of operational impact.",
       "implication": "The strategic tension is maintaining reliable domestic coal supply while assessing changes in export demand, regulated reference prices, and longer-run coal transition pressure.",
       "verification_priority": "Reconcile Minerba, HEESI, PLN deliveries and customs exports for identical reporting periods; confirm effective dates of any new coal rule.",
       "baseline_sources": [
@@ -111,13 +111,24 @@
           "published_at_utc": null
         }
       ],
-      "recent_news_leads": []
+      "recent_news_leads": [
+        {
+          "title": "South Africa’s Exxaro forecasts 11% jump in 2026 coal exports - CNBC Africa",
+          "publisher": "CNBC Africa",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUEUtZkVpTlJ4WTIwRjhhbVJvRWtpQ09PblNDdWxSSHktQnRPU1dsbXZvQTlQLTUwVE9lTGVFRzVjZzgwQWFNT0VQYnFDQV9uenVpQ3Qzbi1TZVNGVDMwYV9Wcy1XaE5wMFNjYTFaTXlKbmJWMGY5UkRpdWFycDFaQ09VODlWMXI0VHgtRFdiSEt1aExSUnc?oc=5",
+          "published_at_utc": "2026-12-01T15:51:43+00:00",
+          "category": "Global coal and energy policy",
+          "topic_id": "coal_markets",
+          "kind": "attributed news headline, not independently verified",
+          "new_since_previous": true
+        }
+      ]
     },
     {
       "id": "power",
       "heading": "04 · Grid Reliability & Industrial Demand",
       "finding": "Electricity security must be evaluated through grid availability and restoration times, not installed capacity alone. Smelters, industrial estates and data centres are particularly dependent on reliable regional supply.",
-      "daily_signal": "No qualified recent headline was selected for this theme in the available feed. This is a monitoring-coverage statement, not evidence that no event occurred. Verify outage location, utility-confirmed cause, restoration time and affected industrial load, rather than extrapolating one regional event nationally.",
+      "daily_signal": "Newly identified attributed headline (detikcom, 01 Dec 2026 09:11 WIB): Ada Pemeliharaan Jaringan, Cek Jadwal Listrik Padam di Bali 1 Desember 2026 - detikcom. Analytical test: Verify outage location, utility-confirmed cause, restoration time and affected industrial load, rather than extrapolating one regional event nationally. The headline is not independently verified evidence of operational impact.",
       "implication": "Reported local blackouts can disrupt industry and data-centre operations. Their economic scale cannot be inferred without operator-confirmed duration, affected substations, customers and industrial load.",
       "verification_priority": "Verify each outage with the regional PLN operator; track interruption duration, cause, recovery, transmission constraints and the commissioning of firm supply.",
       "baseline_sources": [
@@ -128,13 +139,34 @@
           "published_at_utc": null
         }
       ],
-      "recent_news_leads": []
+      "recent_news_leads": [
+        {
+          "title": "Ada Pemeliharaan Jaringan, Cek Jadwal Listrik Padam di Bali 1 Desember 2026 - detikcom",
+          "publisher": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVjVMeTFmendiMnB3RldJLW9aVVBSN0dMejVmQllDYWZYbmpENWZKTS1jLTZYcHhMM19mTGVka2lrMk9TajhmOTYzQ0kwUVlnLW90eXlRVkdFOTItYURGWWRfYTYtNGEydFVUQkxxZUVnbDB5eFRfVFVsM25JN3Q0cnlWbWljM0hSTE9jcWVtX2FKMVNPTlJfaDgyNzJyT3RvaGp3T1NfUUZjUkVwZjNFQXZVYm1QR2E0aTJnM1l0ONIBvwFBVV95cUxQVjVMeTFmendiMnB3RldJLW9aVVBSN0dMejVmQllDYWZYbmpENWZKTS1jLTZYcHhMM19mTGVka2lrMk9TajhmOTYzQ0kwUVlnLW90eXlRVkdFOTItYURGWWRfYTYtNGEydFVUQkxxZUVnbDB5eFRfVFVsM25JN3Q0cnlWbWljM0hSTE9jcWVtX2FKMVNPTlJfaDgyNzJyT3RvaGp3T1NfUUZjUkVwZjNFQXZVYm1QR2E0aTJnM1l0OA?oc=5",
+          "published_at_utc": "2026-12-01T02:11:10+00:00",
+          "category": "Electricity outages",
+          "topic_id": "power",
+          "kind": "attributed news headline, not independently verified",
+          "new_since_previous": true
+        },
+        {
+          "title": "Cuaca Ekstrem Berpotensi Picu Gangguan Listrik di Bali, PLN Perkuat Antisipasi - Bisnis Bali",
+          "publisher": "Bisnis Bali",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV19ZRVdNTE52SFJhMC1zMzViVjMyTzF6S2hVaWdac052UEJERV84V0wyTlowQ2pXMWJfUWxPV3ptMi1SVlhMandMUHd6cHgyWFFCM3RJNUpab0lhV3RTR1JQbVJpdG1DWUlaUlA1SVZyOFRpNHByTlhxVDBIVFItdmp4UG1DWUgzV0E0a3pjemhKTmRMRmJ0WG5EaWtqNmFxb1l1VnZHYlpNV1pia3JZWndmQVd2dTluT3IwaG5xVWQzNXhW?oc=5",
+          "published_at_utc": "2026-12-01T00:35:00+00:00",
+          "category": "Electricity outages",
+          "topic_id": "power",
+          "kind": "attributed news headline, not independently verified",
+          "new_since_previous": true
+        }
+      ]
     },
     {
       "id": "transition",
       "heading": "05 · Energy Transition & Project Delivery",
       "finding": "Indonesia's reported EBT share was 15.75% in 2025 versus the revised KEN 2025 reference range of 17–20%. The 2025–2034 RUPTL plans 42.6 GW of renewable additions and 10.3 GW of storage, but these are planned, not commissioned. ESDM's realized 2025 investment was US$18.02bn in Migas versus US$2.31bn in EBTKE, which includes conservation and is not only renewable power-plant capex.",
-      "daily_signal": "No qualified recent headline was selected for this theme in the available feed. This is a monitoring-coverage statement, not evidence that no event occurred. Determine whether the development is an investment proposal, construction milestone, grid energization or commissioned generation, since those represent different levels of delivery.",
+      "daily_signal": "Newly identified attributed headline (CNBC Indonesia, 01 Dec 2026 10:00 WIB): Norwegia Minat Ambil Kredit Karbon dari PLTS Apung RI Sampai US$40/Ton - CNBC Indonesia. Analytical test: Determine whether the development is an investment proposal, construction milestone, grid energization or commissioned generation, since those represent different levels of delivery. The headline is not independently verified evidence of operational impact.",
       "implication": "The transition implementation gap remains an important strategic variable: grid connection, dispatch, financing and provincial RUED progress determine whether planned additions translate into generation and lower emissions.",
       "verification_priority": "Check COD, installed and dispatched capacity, regional RUED actuals and project operating data; do not treat announcements or personnel appointments as project completion.",
       "baseline_sources": [
@@ -157,13 +189,24 @@
           "published_at_utc": null
         }
       ],
-      "recent_news_leads": []
+      "recent_news_leads": [
+        {
+          "title": "Norwegia Minat Ambil Kredit Karbon dari PLTS Apung RI Sampai US$40/Ton - CNBC Indonesia",
+          "publisher": "CNBC Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLS11RDRrRlZvaTh1ejRWRmVqMnl6Q2RHOEJ4ZTIwLVZiRUNuSFRMb1VGQkJXdld6OHQxRGdtTEN5eDEzVlE3OFZsOGVPUWtKbVFqQ3U1ZHdySWVDSEZMa2FPR1YwU3diUDFNUVR3SEwwcXhRdk9YVGhDYlFmekxZOXVkY2RrRVNDR1RqOTlGNV9teVQ3bUNkWk5QMkN0X1BnZTdnNi1fVFlvOU5oVjMwakNHRnFXWHhmazBTSkpScnlOT25WamZpOWhDTjAxUdIBzgFBVV95cUxNLS11RDRrRlZvaTh1ejRWRmVqMnl6Q2RHOEJ4ZTIwLVZiRUNuSFRMb1VGQkJXdld6OHQxRGdtTEN5eDEzVlE3OFZsOGVPUWtKbVFqQ3U1ZHdySWVDSEZMa2FPR1YwU3diUDFNUVR3SEwwcXhRdk9YVGhDYlFmekxZOXVkY2RrRVNDR1RqOTlGNV9teVQ3bUNkWk5QMkN0X1BnZTdnNi1fVFlvOU5oVjMwakNHRnFXWHhmazBTSkpScnlOT25WamZpOWhDTjAxUQ?oc=5",
+          "published_at_utc": "2026-12-01T03:00:01+00:00",
+          "category": "Energy project commissioning",
+          "topic_id": "projects",
+          "kind": "attributed news headline, not independently verified",
+          "new_since_previous": true
+        }
+      ]
     },
     {
       "id": "carbon",
       "heading": "06 · Carbon Outcomes & Environmental Risk",
       "finding": "The BPS/KLHK inventory shown here ends in 2023; energy-sector emissions were 752.28 MtCO₂e and national emissions 1,360.35 MtCO₂e. These are emitted greenhouse gases, not reported avoided-emission achievements.",
-      "daily_signal": "Newly identified attributed headline (Tribratanews Polda Sumsel, 29 Nov 2026 15:44 WIB): Polres Ogan Ilir melalui Polsek Tanjung Raja Bersama Tiga Pilar dan BPBD Gelar Patroli Gabungan Cegah Karhutla di Sungai Pinang Nibung - Tribratanews Polda Sumsel. Analytical test: Verify observed fire area, duration, smoke dispersion and infrastructure proximity before inferring either an emissions increase or energy-system loss. The headline is not independently verified evidence of operational impact.",
+      "daily_signal": "Newly identified attributed headline (Kompasiana.com, 30 Nov 2026 17:00 WIB): Ketika Hutan Bernapas Lewat Asap: Kisah di Balik Kabut Asap Kalimantan - Kompasiana.com. Analytical test: Verify observed fire area, duration, smoke dispersion and infrastructure proximity before inferring either an emissions increase or energy-system loss. The headline is not independently verified evidence of operational impact.",
       "implication": "Peatland and forest-fire conditions can affect land-use emissions, haze and infrastructure access; local fire reports do not on their own confirm damage to electricity or fuel assets. National net-zero progress should use updated inventories rather than assuming daily changes.",
       "verification_priority": "Review BNPB/BPBD and KLHK fire measurements, proximity to critical infrastructure, restoration work, and the next verified GHG inventory.",
       "baseline_sources": [
@@ -176,24 +219,24 @@
       ],
       "recent_news_leads": [
         {
-          "title": "Polres Ogan Ilir melalui Polsek Tanjung Raja Bersama Tiga Pilar dan BPBD Gelar Patroli Gabungan Cegah Karhutla di Sungai Pinang Nibung - Tribratanews Polda Sumsel",
-          "publisher": "Tribratanews Polda Sumsel",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPc3JQYUxZWnZwX3NIWVhKY0Y0SGxFLVZ2bXVOVU1fTG9vNkhRXzdYbEs4UE5KdFhEeUFIbUEtb0VYeXVTY3ptZHE3eGEtMUpfQzJCeWpYZWRKZ3N0Q0I4SXEzUEQ5RW5mTGpEZUttaEJ0cGkxeU5QaGJuM2lBdEwtTzI4NEdZVVZUcFZvTnp6djBLc2Rja2lTVm9xakNSTmlQVVhVMDRtOVcyOHF4b0Fia0FoOGt1S2d2MG5CVlN0d2Jkb2RITXZWbUpUdy1aUjZ0QmZDMmVnb2FDanA4OFN0bG9qMlFLbkp5ZUYzX0Fka1Y4MWlfQjJkcnNaY0hHYy1NZlFqRVNhSldJUThMVWc?oc=5",
-          "published_at_utc": "2026-11-29T08:44:00+00:00",
+          "title": "Ketika Hutan Bernapas Lewat Asap: Kisah di Balik Kabut Asap Kalimantan - Kompasiana.com",
+          "publisher": "Kompasiana.com",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNm9DLTNibm1xT2tkWnBSM1hxcXVmLTA3ZzJnc2pWaGtQX1dEazFSWVEtV2hBUEt4N0ZQVnpjTDlaUmdzU3d6dThIQXdrdHc1amFwaEtfMG1OZlR1UjhWeFF5WEMzVHNJeldISndaaVBwR1Z6OVAxT0VIN1pqMGV5QTdRTVI1WTF4cmhwV2dneW41TU5DVEtONjNXanFpek5DMzY1Zjd0eFgzVVh1cmZ6VDE2VHJQaEpKMWxtNzBIOHBUbUprSlUxSHowQlVYNVNYX3Q2TEtJUElJUQ?oc=5",
+          "published_at_utc": "2026-11-30T10:00:42+00:00",
           "category": "Forest fires and haze",
           "topic_id": "forest_fire",
           "kind": "attributed news headline, not independently verified",
           "new_since_previous": true
         },
         {
-          "title": "Prabowo sebut ratusan korporasi diperiksa terkait karhutla - ANTARA News Sumbar",
-          "publisher": "ANTARA News Sumbar",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTDhfZHRJSmxGVW1mVkhBdDJ2emtaX3JCTXJocEpHdHRJd0w3RVdITDBHek03cS1Hb3U1NVRDRU9ydTFqamM4QVUtMS1sOFlFejBHeUdTaC1aclBaTTNmVzVxUExsMHV4N0ktYXg4NTNsOGgwV3Q3cU1PdmJpaGhNU1RKLWtiR3M0c013anBfc25XVVZxejhZbHItV1RpSlU2Qi1KYg?oc=5",
-          "published_at_utc": "2026-11-27T22:15:24+00:00",
+          "title": "BPBD Kalsel Akhiri Poskomando Karhutla, Kesiapsiagaan Bencana Banjir Jadi Fokus Berikutnya - Media Center Provinsi Kalimantan Selatan",
+          "publisher": "Media Center Provinsi Kalimantan Selatan",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcmc1N1VVMnQtT0lsRjJxRjY4WWJOY1M4bTVQY1lvekNJbFhjbFB0ajZEYXpyMlZndnpYS2ZEQ0N5WFc0WGFiVVdJOUNfaVl2RW1YQ1JCamlNeHVJWnlWWDRNSjh6V2hpcTItUHVZeWYwQkFfN2hhMTRNZVdlYk55RE1WVWlWNlo4RDF6UTRvSkY3SlJ3cjRwRmlNSFVnWkhDNjJMWGRFWThUVVFQSWJfcG1XRHhoZVlqalFoRUFWcnlCTzF0U1hNVTRPM3ZBR2JJYy1vMGV3?oc=5",
+          "published_at_utc": "2026-11-30T05:37:11+00:00",
           "category": "Forest fires and haze",
           "topic_id": "forest_fire",
           "kind": "attributed news headline, not independently verified",
-          "new_since_previous": false
+          "new_since_previous": true
         }
       ]
     },
