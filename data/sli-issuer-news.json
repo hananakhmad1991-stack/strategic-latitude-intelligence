@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-11-30T16:09:23.649885Z",
+  "updated_at_utc": "2026-12-01T07:16:44.767993Z",
   "status": "ok",
   "covered_tickers": [
     "MEDC",
@@ -41,6 +41,806 @@
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_64d9b5e2b362b713b3a8af",
+      "title": "IHSG Sesi I Naik 0,82% ke Level 5.438,791 Berkat 400 Saham Menguat, Ada BUMI, DEWA dan AMMN - Berita Moneter",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOE5yU2RBYXk1cUR1cmlDcmVma2FGWkdWQTNway1zNDc4UUx4Rkdfc2ltdFZaNk1Pd2dTMlZTOURjOV9kOGlqOWNFT3l1T3I5a0lrMzVJbGMxTUxqYXE5Vk8tNlp3aU94LVNnVUZPT1VQWmVJS1oyUXhEQjVoR0tVTS1hMFVKWGNIbGpocjhwQ21pNHM1c3I4cXJyUDJLcEYtWno3VVotSC1xWHd3NDhXOWpXYw?oc=5",
+      "publisher": "Berita Moneter",
+      "published_at_utc": "2026-12-01T05:56:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "AMMN"
+      ],
+      "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_1570786cd47cfaf8133393",
+      "title": "Harga Saham INDF Hari Ini, Selasa 1 Desember 2026 - Pintu",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HMmxIeE5UM3UxVnRMLXFibVB6S0ZDd1BESUFsVUU3QnRHSXhKSElLdnB4VHZfSlhidFF6Q2NacmxPM25pYV8yTzlTV0IydGstRXAtcjBKQkhqQ0ZSVTk0U1FhcWdJMUFpRFIzaExORExrUWJoOVN1RHhVd3ozdw?oc=5",
+      "publisher": "Pintu",
+      "published_at_utc": "2026-12-01T05:11:51Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INDF"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_a36637ee45cb813504cb5a",
+      "title": "Harga Saham JSMR Hari Ini, Selasa 1 Desember 2026 - Pintu",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yYWxGdTRzdllVaWFSZ2RfMFYwRXg4Q1p1WG9SQ0ZmY2hjWXRya2V1aHJySXdibW1YT1FDTjJrSklGcGw0ck1HaVNFcVRwc0wzbnBWdDBSWHduSmoyTGxuc1hkNVlsX05pMEN4Z1hSSGxQUmoxOVd2ZnFneHZtUQ?oc=5",
+      "publisher": "Pintu",
+      "published_at_utc": "2026-12-01T05:11:51Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "JSMR"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_3da2728083e0b1515167cd",
+      "title": "Harga Saham ITMG Hari Ini, Selasa 1 Desember 2026 - Pintu",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZLWV6djlVY3FWRUZxT3ctWnFsZVdwb2pIQ1IwSzRLbGh5Tl8wWWdwU2ZkWF9qemozSEVsOWc3Z2dMNmJSdi1Ta25lVU1SZ2VjUDNucFpQeWMxcHdJdnhRRElNb05XVzN0cVhveTdyQUhJSENKdGVkMFNCRnRjdw?oc=5",
+      "publisher": "Pintu",
+      "published_at_utc": "2026-12-01T05:11:50Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ITMG"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_b157c259ae7dbd79abbc3d",
+      "title": "Harga Saham SMGR Hari Ini, Selasa 1 Desember 2026 - Pintu",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aeUE1MU05Q0VJZGd0OGttbjBick1LU3RIUnBCNTNZdGcxZmhiaG5LdUN1blMxTnhrLTBrdUR4X1JfUVc5T3RNcnJQbGxleTc1elJlRjgxS3FmRWFBcThEYmFBak1NZTd3MjR2OHVPQzlSczExdnR5MXlrNTV2Zw?oc=5",
+      "publisher": "Pintu",
+      "published_at_utc": "2026-12-01T05:11:50Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMGR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_cd29b39d143eabba3a6dea",
+      "title": "Harga Saham GOTO Hari Ini, Selasa 1 Desember 2026 - Pintu",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIMG9NYzYtUWR2aFctT3FadTlUSEtzVWs4YkdyNWkzWmlKNV9Kd1ZQZXVMWmVNdEhmNURyTno4T3JaTnN5OF9UZjVZcG94Ym5OLWFMX3o5dGZFazk0bDhMUlJKWGlRQWZ6VDRnbzRDSkl3NFA1SzFKUTJGR0Y2UQ?oc=5",
+      "publisher": "Pintu",
+      "published_at_utc": "2026-12-01T05:11:48Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "GOTO"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_5db1267dc1122e1043271a",
+      "title": "Harga Saham ISAT Hari Ini, Selasa 1 Desember 2026 - Pintu",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94LVNxeXg0NnZPaDZOc1J5b2p5ZnFUb25DX2VCSDRjWURKaGFXeFRxTkNFLTA5LWMxcGNTalFIVm1VazRqTUhlamlDOVp6MTJyMUhVLWNxSHExNF85bXBhbnhma0RGbXgzdWllaEI1djlTYUItUEtzVEROMjRBZw?oc=5",
+      "publisher": "Pintu",
+      "published_at_utc": "2026-12-01T05:11:48Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ISAT"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_4769a83cd0eef717f18c0e",
+      "title": "Harga Saham ADRO Hari Ini, Selasa 1 Desember 2026 - Pintu",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ldVo0V05NdjVkQnBZUFgtRFl1eFdnbUxOdGRwd0ktVUtaU2RHN1hkbzBCMERZclFEZ3hRSjhmVE9KODcwSWlfclFXdExXa3pZbXgyS2xjRExVVm9Mc0Jsa2NURG5pN1Njb2JGVlBoSHlzRTNUMjBndnpwR2lDZw?oc=5",
+      "publisher": "Pintu",
+      "published_at_utc": "2026-12-01T05:11:47Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_5b35c30761132fc4f056da",
+      "title": "Harga Saham CPIN Hari Ini, Selasa 1 Desember 2026 - Pintu",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45NXpDWk9xNkJ5VlRVUVljVFVFYjJxOFE5U25DS2o2V1hwSTlLeGtfd0lCdktJaWxQSFlfeVViMlIzbThSTnpaUjJ5RjhJQlF2TUhJZ0ZWWlZ6QzU1MC1FWHFFYW9FYTc1QUdtZE1Vei1JN25iTkNiRVlSbVFMZw?oc=5",
+      "publisher": "Pintu",
+      "published_at_utc": "2026-12-01T05:11:47Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "CPIN"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_bf241cfde61a21e51d5bd5",
+      "title": "Harga Saham PTBA Hari Ini, Selasa 1 Desember 2026 - Pintu",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UbjhrN0k0Mk5pdFdESUJaNzVTOEpTQWZoRHc3TXlQcXhVUnNFVUtodF93OTVSSlBxYWkzTHMySnp2bnV1cnVoclhfVjJzdzY3UUJFYmNUdDd6STV2SS13S0xsdENWWTRtRUo1cE9TUXIzTUdwdmtteGN0ZDBmQQ?oc=5",
+      "publisher": "Pintu",
+      "published_at_utc": "2026-12-01T05:11:46Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PTBA"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_2fc4a774e465d18533b17f",
+      "title": "Harga Saham TLKM Hari Ini, Selasa 1 Desember 2026 - Pintu",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56ZWs4NWs1LVBjTnVrQTFPSnM4aTZtYmF0RDkzZ2RxMVZ0cVcwNktJQmRaU3U5M3RtdmdxUk9ZamZVUHJ6NWhfMzJLajVUZDVUa2VBRnowS0dKWVFYX3BjRnVvRTdqTENIYm8wSWdyd3djZXltY05lZUwtYm5Sdw?oc=5",
+      "publisher": "Pintu",
+      "published_at_utc": "2026-12-01T05:11:46Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "TLKM"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_2c6dfd8ffe3c359c3ff4b4",
+      "title": "Harga Saham ICBP Hari Ini, Selasa 1 Desember 2026 - Pintu",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LZ0sxekZfc05SOUxMbDAtNGxObEdUYTVjam1qLTMxMzBlT3ZMYl9aTktfcnoxaFVZM3BPS2NrSWNsZTRtM0ROZGNfeFJaV2Q2TzdnS1k3T1d0ZDFuZ1lhbHdMSGdvNUxFcjRhN1kwSVNmTkJIamxaWVd5OWtSdw?oc=5",
+      "publisher": "Pintu",
+      "published_at_utc": "2026-12-01T05:11:45Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ICBP"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_a5b4b8a68f65dc8ca421ea",
+      "title": "Saham ADRO Menguat 2,83% Menjelang Pembagian Dividen Interim - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zY0NndFNtSGYtYWEtMTk1TlI1MlFvZnBRZnpYTnN3YllwckRIb1V1ZVVYVVp1ZHNmRFpYX0tWZElZZEs4Zld4a0lOSDBRVmFXaEhV?oc=5",
+      "publisher": "شبكة تواصل الإخبارية",
+      "published_at_utc": "2026-12-01T04:52:55Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_582ab57d18a244bfc84cca",
+      "title": "Saham INKP hari ini naik 1,22% ke Rp6.225, ini agenda surat utangnya - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOenZLWXFBbUJldFpBWFQxZXFVSU9hZXdTSk44d0xmLVRjX1hlWkxXYVZKMldzOERxNGRPeE1CRTl0NnJxakRUZmtDMFF1UEgtTUJZOGFXZmtLOUtKdEl1VlN5clRZUm1BWTljSmJrWjlVVW1wMnExSHQtUFIxMC1UYURHZGpHMUpjQWlZYVpfOWdNbHNySzVlVXJWVWJMNHlSbnJ6UkVCXzBwQQ?oc=5",
+      "publisher": "JournalArta",
+      "published_at_utc": "2026-12-01T04:45:41Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INKP"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_1271dd54df169b7d234a58",
+      "title": "Emiten Boy Thohir (ADRO) Akan Bagi Dividen Interim US$350 Juta - Market - Bloomberg Technoz",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmctU3g1MHNETXYxZk04MFlhMHdYV2NRZlh6QWh4MDA0SUtRV3FVZ3BwQXhhTU1fUlVVWWFWM1dKaE5ZX0pWM2Fta3NFRjRZYnE3YkxkWlNfd2JIXzI0YXVPeExZOFRIUkFuTHMybzNCRXJhNzFYOW9nZnhENy1DdnJJS2ZXbkgzcDRhRHFsZWxFa1Q0UzNRdW03Rkt4eUlTNVctSk1zUGlJaHc5OC1ONnpn?oc=5",
+      "publisher": "Bloomberg Technoz",
+      "published_at_utc": "2026-12-01T04:30:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_ade643449db471c15a16fd",
+      "title": "Saham INCO hari ini naik 2,43% ke Rp3.790 - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcUNmYVg3YXgtSEN0dElMR1NoWFNuSExpamJfU3ZiaFA2WHhsLS1xRk9GZ2pSQnZCRlRvWHNJbjVDT1RZTkVSY2FScUZNRF9QZWZ3eEdXVmxJTU01cmJGOWY2MXl6RzRDX3B5ay1nSVljLVhuQUl4d0pvdkNINW0wMTBOaGVPTTBVT2s0cWhnaFRHT19yLXlRMGlKNTJXV28?oc=5",
+      "publisher": "JournalArta",
+      "published_at_utc": "2026-12-01T04:13:16Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INCO"
+      ],
+      "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_73ebb3da69fc0c26078765",
+      "title": "UNTR Catat Penurunan Penjualan Alat Berat, Batubara, Emas dan Nikel per Oktober 2026 - Berita Moneter",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1ZuTWdXajdWRVRXWkRaNkNhWWR6OS1VMXBJT3AyTW50NGJNbmtQTFEwT0JYaS1wNTNzbk1sY0hLRXlPdE1FWm5vdURlMWtaWHBJOXZBOE14M0VUeDJ2S3hyYk5fX0lDbkVvS3dseS15ZmpNdS1CTXY4a2lfZUlHNWJ0YW9PUVJDeUI0RThWY2ZGQnRJV2s4NFpWVVpkaV9ZQWhIQjBpVXZOTC1kX3c?oc=5",
+      "publisher": "Berita Moneter",
+      "published_at_utc": "2026-12-01T04:11:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "UNTR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_e9c6ef111885c071eca3f5",
+      "title": "Harga saham UNTR hari ini naik 2,54% ke Rp24.225 - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY210OHhKZEl6OHZIWWMzdnVmWVl3aXhEWHVoaG8telJWS3UxVDdUekRLVDNiMC1zNjRXMjJuUjJQZi1ZbGhSVkx1OUJrNnNWV3o2OFBsWmJvV0VPaHl0QkxRQmVSQTJVMVVUZXpGcW5yWllSVzAtNF9uaVo4eU9ld0hBdGFndjZDb2Z5Mmt3VVNFMGdZTFlFSEdMVU9uWUdCSnoxM3Exa3EzRnlFRzk4?oc=5",
+      "publisher": "JournalArta",
+      "published_at_utc": "2026-12-01T04:10:02Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "UNTR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_8ed39aac1d7cc3c146b18b",
+      "title": "Alamtri Resources (ADRO) Bagi Dividen Interim US$ 350 Juta, Catat Jadwalnya - kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUNXdHBBbFNHMkJyZ3FvX2NoN3ZNM3lMWlpmdEs0eU9iMVNDZlNLaU5VQkhHeFpQZmptLWE2YS1oTjc0Q1MwNmdXbXlVZlNRcUVSUTJUbWZMNE12aEl3SU1yZDVjVUFqRnY1cm04dFAtMm96LTBnQ0s2dkxzV3M1eDVqZFkweVZGTkpNbmNZWDI1cjVyTEhoVU8yTmpTVXprdnlzZzRfY3pGV3owZXNn0gGnAUFVX3lxTE1mUklQVjgxdUU5d1hLVGg0cmxpZDc3djVIbGJQd2hUcnFfSU1qaGN5YWNmc25aOEV2SmRUM0xhWW5UeGl1emRIcjRHQzdveFR6RXRtWEtrSDBFcml3aXlDQ2Vkb2ROV3hjdDhBcUxTb0ZJckpzV1FuT0pZMU9zSTY3M19YSWE5NXhYNGp3ZjRBTHJNb1dwR3g0R0ZDNmVFRXFxbW8wbVdj?oc=5",
+      "publisher": "kontan.co.id",
+      "published_at_utc": "2026-12-01T04:08:12Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_d493346c7a093f3bb3f538",
+      "title": "Rebalancing Indeks Syariah Dorong Perhatian ke AUTO dan INCO - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzX3NTcW1IS29LMEhzS1V6NVVVTklMZ2tqZW9BcGpLRnFZWXAyUDBZSTM1T0pGTE1zTnBHUzdhc0E3dWFQRjE4NG1kMUpjdGEyell5NEpzTVRjLV9rcWR4RGl4Q1hGazNp?oc=5",
+      "publisher": "Demokratis.co.id",
+      "published_at_utc": "2026-12-01T04:07:43Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INCO"
+      ],
+      "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_96e4ab0d5757e00224e5bd",
+      "title": "Danantara Kuasai 50,49 Persen Saham PTPP - www.suaralandak.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xSHFpT3pqYVRicXI5bm1TQ21XQllGdlhkaDR2WlJhMlo0UDJwbWl6cEhvU3lCd3ZkcmJYeVRvMDR0WGxzeGtoY2NacFlBODNWbXl0RXhnOVJROHVBRnRhVjNHZzhQejhI?oc=5",
+      "publisher": "www.suaralandak.co.id",
+      "published_at_utc": "2026-12-01T04:03:43Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PTPP"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_40ff9a9cd41e4622876b09",
+      "title": "Rebalancing Indeks Syariah Ubah Peta, AUTO hingga INCO Dilirik - investor.id",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRXlOVFh6eVYyNGcwOE1MbE5EZ1U5ZHBvanlpNjlMYXBnRTZ4QkFiNGRJTHhuWVFEOXFlUm5mSFl0RW96ZnFzcE5RTjZNa2RoaThlZk11T0lZMjlhX3pYUFV4QkxheWJZSzdfZE5sekV1endpTmxGNGRyY0J1bWJMbXZBMkpVa2RzVUQ5YUlGV2NYbkRsSENfaFhtNA?oc=5",
+      "publisher": "investor.id",
+      "published_at_utc": "2026-12-01T04:02:29Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INCO"
+      ],
+      "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_a0219fe04eafba3e769634",
+      "title": "Kepemilikan Saham Publik PTPP Menyusut hingga Jumlah Pemegang Saham Turun - Suara.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSEg2eVE1TUxPWF81elFPV0R5RTV5bWpzMUpKMUczTTB0Yi04X3dvb0VremMzMGNNMHpxNVBKV0VmYWl2UXVTUmhSS012RW5sRkVVQklhekd2S3hZSktGOFF4VkwzdW9HekpQeTBOWDRzZXJZa3hDOHdJRlFZaUdVYUFlcGQ5Y2U1RU5QbUJ0V1V5blp1MmtfTXNSQ0dfbmRrTHJ4TWxqTVV4S1ZYUjAyenFnc0JSTTJVMDRaQw?oc=5",
+      "publisher": "Suara.com",
+      "published_at_utc": "2026-12-01T03:59:48Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PTPP"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_518bc22598a0560ec99afd",
+      "title": "Bareskrim Belum Terima Berkas Kasus BREN-CUAN - Bloomberg Technoz",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQTNna1BPZGRnZkxxMDFYaFpONnhOcTVMTTVSZW5HWmVoMUV5b2MzVktqVjhFZVBadnVKUzFfalBWSVlQa1E3WVNYSHNXa0RxRVZHa0ozaWZCemZzUEhkblJVTnNBMEUtOHVlMnZ0eW9yc05LSkhkOU1TZlM1THdzeWV0TlB2YW42YVlpTGRNMlhjQlNBeVlOVWlLUExTQQ?oc=5",
+      "publisher": "Bloomberg Technoz",
+      "published_at_utc": "2026-12-01T03:50:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "BREN"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_cad7b0a4893b9a8895bc5b",
+      "title": "Harga saham PGAS hari ini naik 1,31% ke Rp1.550 - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlFpdjFmd29tNTJLLTlsUmtDWkQxSk9LbXBrVVdwR3FMb1RUSnpTYkdkMDBWSnVrcVJGMEFMUzJWVWFaMGpvdG15N3Bqb2RhaXMzZzRTVXRabWNWU3BESy1vVkhVSS1zV1hBSFhVZEZUeTlMN0RLZFBTZ1VObVUtWllyT0l5eGg2YmR0SEFWeXN2UEZISklPRWg3RzhyMERyc25vOE8yalRuUQ?oc=5",
+      "publisher": "JournalArta",
+      "published_at_utc": "2026-12-01T03:42:40Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PGAS"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_38dcf0e3208eb980e9dd28",
+      "title": "Laba Melejit 393,53 Persen, Saham MEDC Siap Rebound - Lotus Andalan Sekuritas",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYlNtQVd2WmJ0WURrN0s4OUUzekt2TDhIa1YyZ1Jjdmg3VW1KZUtlaEhCYnk1Tk1XNEtLLU0tWk9QZVdqTS1IZUdmQ09kR2N4cUllU29VTllRSHphbE9GWUlZN1NuUHBpeWtwMTg2LXFnejhmWFhRa3JWN293ME5uZC1uTkx3UzF5b1A4MlRLWGt2MUpi?oc=5",
+      "publisher": "Lotus Andalan Sekuritas",
+      "published_at_utc": "2026-12-01T03:36:23Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "MEDC"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_e949d853271289ef62d328",
+      "title": "Jadwal Dividen Interim Alamtri (ADRO) US$350 Juta, Catat Tanggalnya - Ajaib",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80cVpRZnI3LWptYm1jZjRJT2p5c1BVMnVzVzZaTThLSWtOYUw1WWNHWjJGTUNXaE5UcHp0VFJ2MS14bU5JREdBVXgxYVliWDdleHMwMGd3cnFnMkpGNG5mZWZQN0ExY05MUjlxM3VXM0VxTUtMZF9EM29NY3Z6blE?oc=5",
+      "publisher": "Ajaib",
+      "published_at_utc": "2026-12-01T03:28:23Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_867e2dc26b136a391a3e50",
+      "title": "Harga saham BREN hari ini naik ke Rp2.680 pada 1 Desember 2026 - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOGlQTFNudFNwU0xVVURDeDhTRHV0cmhUN2tSMlhUQ0ItaUhVaHdIR2piU2V0OXhPRW1MZFpFc2ptbzZpZnA5WE5CbWJxS2U1SzlTWDZhNm5VNVAxbWVDMEQzTnhBRjlreVVrRGRDRmZ1Y19sWGtlM25wenl0OVZYWDUzTi1PNTJycVJfajJyU1pXQkJSb3BTck1va0JSWjc5dDJpMUlycUp0QQ?oc=5",
+      "publisher": "JournalArta",
+      "published_at_utc": "2026-12-01T03:27:22Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "BREN"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_30e1313cf4e63e904a2fe2",
+      "title": "MEDC Dibuka dengan Gap Naik di 1.245 setelah Rilis Laporan Keuangan | - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPRFF4aWxnSGc3VWluSWNTeDFIVWJwX1FhWktYRUE4RzlzOHd5ancxSmxXa0hxT1VmUTV2YmJCTWQ3eENjNnRsY0tnZTByU19peldn?oc=5",
+      "publisher": "شبكة تواصل الإخبارية",
+      "published_at_utc": "2026-12-01T03:09:08Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "MEDC"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_2eca7ec39f41f474df4671",
+      "title": "MEDC Dibuka dengan Gap Naik di 1.245 setelah Rilis Laporan Keuangan - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOElPd2cwUHVTSmdOX2ZwRlVzNTlXREYwTnp5NzBVUkxwaEtQTloxNG5ud00wbDNucUlkOUFMVExyRlo5WXBfdWpMaGpVSlJWZS1vY01KUU5LbFVJY1JPNXMwOTExZkFfSEtwQTdLMzZsZ3dmSXVRWHdBT0MtWlFlVXQ0cE85YW4zTkZpaTVBbXl2N3hUSFBTa3ktWXFJSEhXTXVIWGpvOUJ2blJqMTdad1hR?oc=5",
+      "publisher": "FXStreet",
+      "published_at_utc": "2026-12-01T03:08:01Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "MEDC"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_d7db43359ab8f393f44cdb",
+      "title": "Kisi-Kisi untuk Para Pemegang Saham MEDC Jelang Dividen Cair - Bisnis Indonesia Premium",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdUFtVl9TbzVYbURLMW9xcFcxRjhwV3VKMGNHYXRuVlFEbkdqWTlVM0xOQk1lVjdvODNTLXVaWkI1QTYycEFFZVJ1RzJ4RDRVN1Rqc0VxYlFfZXRXUzVUekMzMFhQLWFIdG1aWVdnRmtNNDVtWVBFZk9QZjRzYTlxSUg5RjZNOWh0NzJ0U2R0X0VtSklxakN1YWh2VGZ1ckxRY1BaeDVlUjQ1S2FTeXp1MGxTVQ?oc=5",
+      "publisher": "Bisnis Indonesia Premium",
+      "published_at_utc": "2026-12-01T02:52:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "MEDC"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_237597c390d2be90410a26",
+      "title": "Rekomendasi Saham Tim Analis Bareksa: PWON, UNVR & INTP - Bareksa.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2Q2RHQ1ZHZ6VWpDd0syV2pLZUd5NTh5Tk9NWTlJYUEtck9RY3pzeGxQUGtJaEtsclU5MlVUUDNCMHdiM2YxS0FqWEZjU2RqdFpjLUFLbFMyV2ZzQnR2MWhLU0MzYWxMQi13ZFlHQkktQm9uRVZNUUlHWXBkYzBUdGl3Nks1amJfNVRoeW9lVU43bjhaOExOTlgyNDBzTmJi?oc=5",
+      "publisher": "Bareksa.com",
+      "published_at_utc": "2026-12-01T02:41:33Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INTP"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_6797983ff65a83ac6398fc",
+      "title": "Deretan Emiten Tebar Dividen Awal Desember, AADI Paling Besar - Rmol.id",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRkVZRnVkLTEwYms2dWphRUw4aUxNZ214Wk4tVFg2bU1sTkJmSmxyY3RicnBheXNaRlZlTTJJS0Q5Zkw5M0tpSjhDUC14c1JHLVBEeklPR0xDRTlna01DVmJfUDFqejlXbG16eFVybHFoTW9paDRtVFhsT0VGMl9va0tSdVYwcVZWbU9za292RlV0YzFQY3N3eDdoWVp5RmhE?oc=5",
+      "publisher": "Rmol.id",
+      "published_at_utc": "2026-12-01T02:26:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "AADI"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_0ac30edf612974f78b91f1",
+      "title": "ADRO Bagikan Dividen Interim Rp6,43 Triliun Desember 2026 - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4S05pLU1hakZ6dFRITEtRS1J5S1ZMTHBXTFY0LUFLUjBhT1FYcmVhTUJrMkxBbE9GR00xb1kyRDNvMjZMSVJibnNnT3cwS3VzTWw1ZmoxQkpmTzdhN3lPc2c2cnN0UGJFaklz?oc=5",
+      "publisher": "Demokratis.co.id",
+      "published_at_utc": "2026-12-01T02:23:48Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_dbcb14112e63a3dab72ffb",
+      "title": "Saham INDF Ditutup Stagnan di Rp7.200, Volume Perdagangan di Atas Rata-Rata - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHBiZ3RXOEZHRC0wT2l6ZWRGaUhKWVMtTGlKLTRWSjNibXBlUnplVGV3T2xOVkpuVTRZNEJsZ253OGNkT2JGNnNtZVRlbU0yNGlEdWlRNHNlQk5icWdUZzB6SUpQczhtQnpzaWJ3YUxkNTVXMU9xYXRVNjdLR2JBRXh4clBHS1FJeHM2ZEF4Rnpxekc5azFYeUloaWM0a1BIeUNFX3RHWHhMR3RnMkljSmRSR0JxQQ?oc=5",
+      "publisher": "JournalArta",
+      "published_at_utc": "2026-12-01T01:59:02Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INDF"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_5a41f0ccc7a15c3f0513de",
+      "title": "ADRO Tetapkan Dividen Interim USD350 Juta untuk Desember 2026 - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PVUQ3VXkxdWI3X3RodkdoLTd4TTZLaVctUENOS1RxVFJsWWRXNW9ZdkdTbjlqTWtwaldZZTNDRmsxbU9JWkZyMGpZa01PbEdfZ1NNdVU3cW5RbFJ2LUFnRTU2ZDI?oc=5",
+      "publisher": "cwibc.co.id",
+      "published_at_utc": "2026-12-01T01:57:23Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_609c58fef784d901f3f069",
+      "title": "ADRO Bagikan Dividen Interim Rp6,43 Triliun pada Desember 2026 - Peradaban.id",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0ZGV4NDNBcDJZWTAwQ1RUYnlKdHUyaC1lQmlBaFJIbFM1VjJDaWNlUGRrdEZfaFl4MkNjbWRSUlM4bFdkUzdZdU16MTFLdm16OGthN2xxSkkyWjgteE54WjlDQWlRUQ?oc=5",
+      "publisher": "Peradaban.id",
+      "published_at_utc": "2026-12-01T01:57:04Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_507c2b20f1f3c1748018c2",
+      "title": "BBNI, AADI hingga MDKA Masuk Radar Tiga Sekuritas Hari Ini - investor.id",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOamdQOF84azdhazNhTHY4a0doS0V1RW5hR1BwajIzSU1QRE1LcDBhR0hMS3FQa2JXdVAxNldxT29KLWJ6RnRhLXZOQnQyenpJRnBLdDFIV2VrX0ozOTR2OVdTWk9WMDBrbURPYmZmY3I1WFc5RnYycDQ1RTJETHFJclJJU3NHYjdmdnV4U19RXzQtMWtVX1E?oc=5",
+      "publisher": "investor.id",
+      "published_at_utc": "2026-12-01T01:55:10Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "AADI"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_d22a8d0b061339624cf99f",
+      "title": "ADRO Bagikan Dividen Interim USD350 Juta pada Desember 2026 - INFOTODAY.ID",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9keWl4NzFwT0JQVzJNX2FSRVBhRkZSNi11M05JN0htclNQN3dxTlJvQWJTTVVrbEphekxiUGdSc3ZKMG5vTW1XV3hvbnh5cGFpdWU3NU9qaEZwQnVOX0RJNzBadk85MDRxUXVJ?oc=5",
+      "publisher": "INFOTODAY.ID",
+      "published_at_utc": "2026-12-01T01:48:51Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_96815e4984334b46e12f4f",
+      "title": "Prediksi Pergerakan IHSG dan Rekomendasi Saham Hari Ini Selasa 1 Desember 2026: BREN, AMMN, MDKA, dan WIFI Melonjak Kemarin - digtara.com",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdU5UUFlYZXV2aE8yeTZyenQ4UWIxd01HNzNUM29MbEZFWlROMkhoOFVyV2JYUTNfcVF1bWNyYUxDclFaWlUzMGx6VXA1OUJkUEZJbmdqaFRISllsMXBwQkk2OXNhUmFmREV5RHNiRHlMOWc4dGhmNnpVUVgzOTFYb0x3YzV1VlFUMVp5czZvWThoYW5ZVzZOeGVWNU1ueTk4dUhOQ3Q1Ql9NTHQ2bmE4bTB6VlNreTlUUTBFMV81NUhwTk0xVnFTajZFTmRZSER5WGxVcUVINkF1SkVfZ0JTb2VkMmNLRTRCYlZ2X0ozUVHSAfABQVVfeXFMT3pDVkVicU52THhESTBwRjZPd2JUVmFialkyTWlCQktuR0Uwc3JNNmpsTWFqQWhvU3A0UzJER1pNZjczMGtpdGhyUDBZZFhCVWxpbkV3MWZhREdHT3puaDRUOVk3bkR4UHNZV0F1MGFhZ3FJbHpReHh0alUxSG4tb2dpbnJURW1KWmFNZ3RwczhxSFFqU0JIWVFZNlh4azU1Y3B2Sng4cmdBT2hLT0VxaXdMTHpVUWNNRnp2eGhya3dCdVVjenlBeW1rcTFKa2RqbVc1LWtCSjdPTXhtS0YxbW10VW53cjIyZmhWcnYzb2Fv?oc=5",
+      "publisher": "digtara.com",
+      "published_at_utc": "2026-12-01T01:35:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "BREN"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_1e03bad0975c7e87c3ce69",
+      "title": "IHSG Siap Mendaki Lagi, BREN hingga INDF Layak Jadi Incaran - investor.id",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQUVxYm1DUk1Wd09vcG4tVDRLNmdUa3UzZ3F4NlIwUmRpaWdGZVA3ejhxZVVvRlltTXR4UWttOWFLQmpCTTREQ1ZWUUFiNGRsa0o0V3J1TWQ4czFVeW95T2ZFVWlwWU5uVTVhU2Qwem1ITWxIYVVqLWxxcE9TcUhnV3RuTzIzVnpzUkdfRWtyeFRyRkF0MkJR?oc=5",
+      "publisher": "investor.id",
+      "published_at_utc": "2026-12-01T00:45:54Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "BREN"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_357a929758bc94bbc44226",
+      "title": "Laba Medco (MEDC) Naik 371% per Kuartal III-2026, Entitas Asosiasi Jadi Penopang Utama - InvestorTrust",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONFhIZVlEZGZvVjBDY3BnbENyMlVKdFc1R1A1YkZ1SkZhWW53VHo0QkRDUzVyZFk3OG44cmpkUkhkbDlBRjBQclBGendfNEtjaU9VS0pReExLX0h5UzM3alZmejdqOXdhTFNHUVFieE1PQ3J5Q2RSMzRYa2dvS0kwN1dicTZ0bEZoa0FPSHBteGhTZGlZQk5VR3c1anNjeFU2UUViaW83OGdtUERjM1c4N0pQUDBhUE5mUTVrV1hR?oc=5",
+      "publisher": "InvestorTrust",
+      "published_at_utc": "2026-11-30T23:52:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "MEDC"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_359b14fc76ad0fe6d89d84",
+      "title": "Saham MDKA Melonjak 10,22 Persen Saat Asing Jual Bersih - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wWTg3MTNOMFNQcXluNlEtbF9pMWMwX3pqNUZmdlFCbTcydzl4WDNST1QwS1d5dnVCbTRaZl96ZDM2X3gzaFYyMmlVMFprUGhaSnV2MkVRbEY2Si1HaFN5TFo2X3dRNEpIdHlBb3VOcw?oc=5",
+      "publisher": "Demokratis.co.id",
+      "published_at_utc": "2026-11-30T23:09:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "MDKA"
+      ],
+      "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_6298991cebd4a090015175",
+      "title": "MDKA Melonjak dan SMGR Turun pada 30 November 2026 - SuaraGarut.ID",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oc3hKaXFId0dTQ3RVNHgtSkIzSXlQUllOMkM4a1Jwd3VYTjBzbHZiQ1hGUEt6b3FSOHVBZzlTVXNuVmJKUHY0bGhtWTBzWVNqRnBvaUtRVDUyamFacFdHSU1xaw?oc=5",
+      "publisher": "SuaraGarut.ID",
+      "published_at_utc": "2026-11-30T23:06:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMGR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_81b7e8ee611e6c77918854",
+      "title": "Daftar Saham LQ45 PER Terendah Tertinggi (30 Nov 2026), MDKA dan GGRM Menanjak - kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN3pzNDEwUkxLdmlJUlEwbkRlOHlvZlFudENndnlLRWZlcEtjVXRnWS1IT1hIdDRJbF9Cb1VQNFFLYlpGZGMzcVFoUU55c2FXdGVITDM4VmFXMjkwbTFZWTVNZkp6bWRFWk5NNGdveG5TeUs2ZE80UzdXbWxEZWhHNmJMYm1nT2lTR0xteGI0TF9SWG1PLVV2V2tRRFdid2FFMzdCLTNwNmxqazdNZmMyVtIBqAFBVV95cUxQRFZOQmxmZzhOTkExbW1xc3ZJV3UteTYyUVBIOHBxZHBvWGU0UVdNblNrdFUwLU84MElUUFRoOFRUdHZJMnlqcGRjWHBMdmhBN3MtandOMzR4QWprdkp1SUNuWWpfUFpPREhmazVqTmw2Nmx5YzEwRDhQaFZGeHhTMHV6X1FkMTVFQ2pyRS1JM2xFcE1Kd0xWWGdBOTN2VGQ5cEJfZEVZU0c?oc=5",
+      "publisher": "kontan.co.id",
+      "published_at_utc": "2026-11-30T23:04:42Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "MDKA"
+      ],
+      "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_c7873eb4a7f627ed15ba1d",
+      "title": "ADRO Bagikan Dividen Interim USD350 Juta kepada Pemegang Saham - Limapagi",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xY2hDczMzM1RWcURZcmxYeHdneUpUUkMwaGhpclVlZ0REbzduOEVfNVBwQ2lhUDJhZ2Z4OWs2bFh4YW1Ud2xWXzk4U3owTU5RTjVZblZIYmo2N2xlMWY3UFdR?oc=5",
+      "publisher": "Limapagi",
+      "published_at_utc": "2026-11-30T22:34:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_229a5e1d062352eee08435",
+      "title": "ADRO Tebar Dividen Rp6,4 Triliun, Kapan Cairnya? - Ibukotakini",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTHRQU1JLUWNGTDc5UjhuUFVoQXpwRnNuUzlCTm5oaHkxM0RKZHhZM2h5MWxDbVlmbkVKVU9nQnJodVJUN3F0Z3RhU0RvTFI5R29odDZ2UEFXWU1FWlBPVTZZQkt1U095TlcwVVVfZjI4VUE0eXcydWZnNS1VMWlrU9IBgAFBVV95cUxPTHRQU1JLUWNGTDc5UjhuUFVoQXpwRnNuUzlCTm5oaHkxM0RKZHhZM2h5MWxDbVlmbkVKVU9nQnJodVJUN3F0Z3RhU0RvTFI5R29odDZ2UEFXWU1FWlBPVTZZQkt1U095TlcwVVVfZjI4VUE0eXcydWZnNS1VMWlrUw?oc=5",
+      "publisher": "Ibukotakini",
+      "published_at_utc": "2026-11-30T22:17:04Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_07ba78b82273dd94b46ac3",
+      "title": "Turun 14,4% dalam Sebulan, Saham JPFA Menguat 2,41% pada Senin - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV3hpUEpjeENNaE8ycUIzaVFEMzBoOFVVZ2RPak91cTBVeTctenJ0QkpJOTBXRUc3eFEzVFdMaEFDUUdELS1uaWZJYTc0QlpRQ1psalNYSDYyX2xsUVh2UzMwYldUNU9xbnlZdlJNa1FVeHMyLW5wNmt4VlZEUTd5dXRQUnczWWR0clRGWUh0RTQ0QWFEZjU3SkZvMFhQeGc?oc=5",
+      "publisher": "JournalArta",
+      "published_at_utc": "2026-11-30T21:46:44Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "JPFA"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_bfa3334d0fad0155bba411",
+      "title": "Naik 11,1% dalam Sebulan, Saham INCO Menguat 5,71% pada Senin - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSHE5VHZvT0lnd0hGM2xwUThTN0dpWDhESnZ4SEkwRDJMR3dPOEZDTHlPSVpzZDM0MjBzaVBFZW80VWcyLXgyTzRSbTlxVWpnQ3F5RE40ZG9qSHdXaVVtRldwbWJielQ4QjFMVmFaaG5KM28wZmk4bHBUTXk1MU40cG1vUkk3SUY0Ukx6ZTB6LXFtbkc4Sm43cXlEamY5QQ?oc=5",
+      "publisher": "JournalArta",
+      "published_at_utc": "2026-11-30T21:38:37Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INCO"
+      ],
+      "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_33b6629801294ddf54e535",
+      "title": "Saham CPIN Menguat 3,88% pada Senin, Volume 2,9 Kali Rata-rata - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVjhIRjhOcWJ2UHJjSXNJU0tMMXk3Z0ZabC1CU2Y4Wl9EcUoweGhKbGJBcUlEUUdqNjllY3dybEp6YWN5Z2pIcnoteGJVLWQxV3FrOU9DU1B3VjNuaUFJMS1ZXzVjRGdOS2dnbjFjS3NGSTgwcW16bHJBTVVwdHpJWnRLQXRyZ3VVc2phSUpTY3RHNFZtSXR6bTdlWi1SVmxz?oc=5",
+      "publisher": "JournalArta",
+      "published_at_utc": "2026-11-30T21:35:09Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "CPIN"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_aabf293b309628b40e6a51",
       "title": "ADRO Tebar Dividen Interim 2026 Rp 6,43 Triliun - شبكة تواصل الإخبارية",
@@ -97,9 +897,26 @@
       "published_at_utc": "2026-11-30T11:43:26Z",
       "date_type": "rss_pubdate",
       "tickers": [
+        "AMMN",
         "ANTM"
       ],
       "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_d82f0898c279bf54dfd1a2",
+      "title": "Jurang Utang Korporasi Melebar, ADHI Tunda Kupon - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSnVyNWdKNlVuYU00QmZYTVlGSDl2bkZNOVFNRFEtODJMRTc2cjBhUlJBaWd0RFhuVVkxeGhwb2x3N2ZVVHBSc3BQNFp1TkNDcTY5bXZfby0zRm12ZzF3bWY4S2xfNzB5eVhwd19sOEtJc1lDSTlMS1FtMmxWa0gzbEU4Nlc1cWlremdiQlp1MFUxZUVEM0pSWUR0ZGVfUFF1R0M1OXBqV2RmRW5lS0tNX0xzdw?oc=5",
+      "publisher": "JournalArta",
+      "published_at_utc": "2026-11-30T10:15:40Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADHI"
+      ],
+      "sector": "infrastructure",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -143,6 +960,22 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6V2hsWGptLVVIS0RGMk9RM29CTXlLTUJkMjJxLUFONkdPTVB5dTNtaGhiLXFCZzdMQU9odlR3eFIxQWc2bDFXa0xIV3ZfcExqVU9V?oc=5",
       "publisher": "شبكة تواصل الإخبارية",
       "published_at_utc": "2026-11-30T09:54:50Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "BREN"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_166b15583b6aca434577d8",
+      "title": "Bareskrim Buka Peluang Periksa BREN dan CUAN Usai DSSA - CentralBatam",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsVHRNenhzYmV0SWZVY0VxOXJfOFFLUW5YcE1RSVIySUpHMm10MVhJcG5xai1tY19mSFplNkNvZERDeGlsNndWbzhVQUFGVGpZNFp6c2YtRjZSU0lFdXduVk1zWFBzdkdVLWZZZ1QzdUZHNDgw?oc=5",
+      "publisher": "CentralBatam",
+      "published_at_utc": "2026-11-30T09:50:32Z",
       "date_type": "rss_pubdate",
       "tickers": [
         "BREN"
@@ -241,6 +1074,7 @@
       "published_at_utc": "2026-11-30T09:10:15Z",
       "date_type": "rss_pubdate",
       "tickers": [
+        "BREN",
         "MDKA"
       ],
       "sector": "minerals",
@@ -490,6 +1324,38 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_99f4eba45428feb9283b65",
+      "title": "IPOT Pilih JPFA ENRG dan SSIA untuk Pekan Ini - ChatNews.id",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRM29vWDE1bnlHVlFlQjFZSlNOWWpFRlNhNmJTYlJuR01OdmlSb21BUi0yZngzZEsxNDkyQm52MzUtRnZIMVBheDhGRlJ2aWlWNTRDVEtGZE9GaDQ4dEVqUQ?oc=5",
+      "publisher": "ChatNews.id",
+      "published_at_utc": "2026-11-30T07:01:43Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "JPFA"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_7de023ba30aa52f78cd351",
+      "title": "Daftar Saham Sepekan, JPFA Teratas - investor.id",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fRm5KQjNMYUtGZUhpSXFHXzRfLWFnZ3ZhdHZJUWVwM1VYWWlzbXNMamljTVdTOHA1U3V4YzNKM25UeWxaT3JIcl9TWXRKVXNROXJrN0tIVzdzUWMybkhkMTBBOGhYM3M2M0ZWNGpaS2hXYmktRlE?oc=5",
+      "publisher": "investor.id",
+      "published_at_utc": "2026-11-30T07:00:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "JPFA"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_4637ba67c8af6cc018a4e7",
       "title": "Harga saham ANTM hari ini naik ke Rp2.750, bagaimana posisinya? - JournalArta",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVZYZURmTjRjRDl0c0xkR0N0dnpQei1hMlhrQ0dwbWdVaDM3dllxeEI3YXhUSGl6dzY1czFfdVp0Z3JIdGVQTGpfQTlSRGF2cmd6M1hnRUJ3WnZGeFlEanRXaUpzTlpoZHFFbUs1cE1XLW5xRTJWMGEtMm9LaVU2dlUxZ18yWXNVVE9wMGlzLXBCR2M1Q2I4ZjlSQjFYRGd1QTdR?oc=5",
@@ -596,6 +1462,22 @@
         "TLKM"
       ],
       "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_b13765fa566472a900972d",
+      "title": "Foto : IHSG Ditutup Hijau di Sesi I, Ditopang Saham MDKA, TLKM, Hingga AMMN Halaman 1 - Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOTNHY2xYOGhUWDJFOU0wdTZHUklRUjZMb19CWW12czlDbG9nSThMbzRERDQwalowUU1ib01hOVZWQ3VuZXhaQzNIMi04NHh6a2JLRzg3ZEo3RTN3cy02ZHQ1eFpzVi1EM2xXaDJhNlhwVkRKdlJya1hNczlPejFIV3IwZ18ycXItTUxTdERIRmM4ZVJuaGlRTEpxT1B3TEUtT0JEclNPT25tUUpWczllaThhbHFKNFVMd1FOYXZ6eW1TUQ?oc=5",
+      "publisher": "Kompas.com",
+      "published_at_utc": "2026-11-30T06:11:28Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "MDKA"
+      ],
+      "sector": "minerals",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -797,6 +1679,54 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_4151ad6bc2df8fff4874eb",
+      "title": "Saham Vale Indonesia naik 4,86% ke Rp3.670 pada perdagangan pagi - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc1VsS2oyR252emQydENKeC1oYVBSSGFVTHhyQlR5NmN4RmYzTGFmSlNDWlUwT0wtQ2pvNUhlMTNOelBJVHo5NDIzT2QxeTJjM3VUSDVMVHdmbGdlSzQ1NHBlNFZYZGlia2sxZllkTURfNk9uQzlzZHZTcG1McjdWZmpmSGlBczhZcDVTT1F4cVMtNzI4SVBERHBUQzB2d1c5NjliNmdR?oc=5",
+      "publisher": "JournalArta",
+      "published_at_utc": "2026-11-30T03:00:34Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INCO"
+      ],
+      "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_a8e24c77abcee8f2477869",
+      "title": "IHSG Menguat 3,73 Persen, IPOT Rekomendasikan JPFA, ENRG, dan SSIA Pekan Ini - beritajatim.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZk0yX0VzZFBLRmFGVUhKa0NqNUhMRjZ0b3Ayd1EwMFd5S2FUT0N3aXpXMm16VmpFSWdLSXpfVjl0elJDaUJHa0lwX2dydmd1WlRDNlJUNEh4UW82aTByYkNwLWY3NENhaEQ4cmdHOEU0cjhIM0FWTVZBblJBSlc4cWNmVEhDcVZITm5YZjJFUDNhUmJkQ0ZRSkNVcmc?oc=5",
+      "publisher": "beritajatim.com",
+      "published_at_utc": "2026-11-30T02:57:28Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "JPFA"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_35c5041055db5912407eaf",
+      "title": "IPOT Soroti JPFA ENRG dan SSIA pada Pekan Ini - Lensa Hukum",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SNFdfTjhfVndlRmtDN0JvbGl6NlpxdzRyd3J6OTlXSlpQOHVMUFlDNEdUN0hoMUxJeVc1U2NMYWtDUjVSVmdoZXBOSXFnbXZRUGhLaFpHRHZ3MWdGM0hZTnVwNnNGczlh?oc=5",
+      "publisher": "Lensa Hukum",
+      "published_at_utc": "2026-11-30T02:53:53Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "JPFA"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_6717005d7371c8b73209c7",
       "title": "Harga Saham PT Aneka Tambang Tbk (ANTM) Hari Ini, 30 November 2026 - FORTUNE Indonesia",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGJUUG9YYjRRZzVJcVZJVmFiQ2s3T3BSWDkxanMwNWd6T2EwNE50VjEzTGpuWEowbTVRMEJhTzliWV9NT3g5V3NFTUJCZlM0aGYyZ3N5UU84bVJVZEpLZmlEdUphalFYeWczMWJDS1p0NU9jNUs5RlcwbFZNQlBsTnVJS3NRdEc0ZDJaQTNmMjJhMTRueWljY1hOdmYtWEJtSlQ4VXFxVlBadVBxYmFLYm1lUdIBuAFBVV95cUxNc2ZjMVZvajNra2hKMER6Ykk4cnlNR0xnM3dWbzYwcXhpVGptRC1WZTI2T3AzT0o0WGQ2ZW9JZ1BoZVRtUVZmSE1CbEFuREEyekItMTJLLUIzZUJNR2tORklzQXRveGJ5c1B5X29FamVJM3dvSF9XeXV6Um9pa2xIdDZ6emNPZkxHRjBpbHo4dXNXZWVySEhpYzU3dFpWR25JNU8zMTlqRnA3MHBRakZweG9QaEJZNGNI?oc=5",
@@ -845,6 +1775,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_37feac202ffd79e71c1f52",
+      "title": "IPOT Bidik JPFA, ENRG, SSIA Pekan ini, Simak Level Harga yang Wajib Dicermati - KabarBursa.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM2h0RWVTbkp3SUY0TDJQWUtSVEJEWWt4VXpSdHlxa09tMmlRZFFWa0VfQm9nUDhoWDFCZUY1Q25CbmVub0gyeUlWSTNLdFdqOEUyVnVIemFxS1lreDdScnM5RVE4am91ZWdrMXpkd3VZN0pBU2xYUnIxMFRNNG45aTAtOEtFRms1ZzE0UGlxZW5pTVphYnFrZlhIaE9fN1lNYVZUTENQSFlxeEJFemprYW5Yc1JLN0Uw?oc=5",
+      "publisher": "KabarBursa.com",
+      "published_at_utc": "2026-11-30T02:42:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "JPFA"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_b486fd661ef7f843512593",
       "title": "Harga saham PTBA hari ini naik 1,33% ke Rp3.040 - JournalArta",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbnVkM3Zuc1pVNGMzT2tSd2Y2S2xPMkFkbV8zc01pRGF4Mk9ya3d1aWtDZmU0Z2lIZEJwM0MtSmdQY0NvQXNPT3RxeXExRzJ2TjJqWFMwTHN0ZDdWbkNQUEZyaHJaYWpzb3BzdXVleXNyLWtXOUppM04zY3NEWFZralE4RnFYd0ZfbkNOSHZXMTgxd21uVEdJWQ?oc=5",
@@ -887,6 +1833,22 @@
         "BREN"
       ],
       "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_743c30fa0af1b30cf0708d",
+      "title": "Indeks Bisnis-27 Dibuka Menguat Ditopang Saham INCO, TINS, ENRG & ISAT - Bisnis.com - Market",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnk5alp5MU8ydE1PRlBkVFhRSWd0dTlOZlEzOXJMZ3otRndJLUtpYzVsYnVvY09jRTA2NHJyNUFZZEQ1R052Q0NSTU1TSnQ4cXZVU21GRjRsOUZXSGtoWFNNRG5GOWZQazFTT1N6NDJtdWZtSUtfa1dPZkoxMjhDZnF5N1g1emxVTjcwN2RwZV9TSkZHOTJUQTJjNVpfMlQ5R2N5WjczRVhtbkh2X3RYZjFnX3FVWjg?oc=5",
+      "publisher": "Bisnis.com - Market",
+      "published_at_utc": "2026-11-30T02:25:32Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INCO"
+      ],
+      "sector": "minerals",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -1002,6 +1964,22 @@
         "MEDC"
       ],
       "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_817d7ed41461117c6df4d1",
+      "title": "Menilik Peluang Cuan Senin, 30 November 2026: Saham MEDC, BUMI, AMMN - investor.id",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVGFRTTE3TGRlaEREcG1JVFhrZHFuNEVGZE1tQnQ5WGtjN3BKZHRRVXJQNHNVeFplTGI2Q1BFSVlNWXN5ejZ1dmg1Z19QazR2c0s3TTJ0d2lTdG9hMVJyS3hPNGN1enhCU0MwaG90bVVDS3JXdzhkNzNSdUJaekVvMXA2c2F1c3pfelRjTnFsNkI1NGZUNXZuSnlNRDJEb2c?oc=5",
+      "publisher": "investor.id",
+      "published_at_utc": "2026-11-30T00:41:18Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "AMMN"
+      ],
+      "sector": "minerals",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -1200,6 +2178,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_ea69d4d5d1ab3cef9ccf0c",
+      "title": "Proyeksi Saham SMGR Sepekan: Sinyal & Level Kunci - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTDRHOXZLZmlNR3I2MTk3dDdPRU4yWXQ0UDMyTmd1Q1JuMUJiOV9INTk4bkFhTWtIV0hMZDlRdjdibXZfT1MxYm9uMm5fcXlhdVZad3d4d1FVMFBpVXIyeHQ5ak9tYkMyRkhkVXF2aFFaQ0w1TlZENktNbUoxbXZrS0Y1MEJoandXV2ZCOXNWZ092dm5JU0VEYmJxV2JaNkcyUDR4OVpJT2QzVnlZRzREQ01jR0liaHdNQ3BUXzZB?oc=5",
+      "publisher": "JournalArta",
+      "published_at_utc": "2026-11-29T11:34:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMGR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_004e46c4c5f358a56eedc5",
       "title": "Proyeksi Saham INDF Sepekan: Cek Level Kuncinya - JournalArta",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV2duRFVIWFU5WC1mLXc4cUd1RDFaMDVRcXdGSUZ6M1U5ZUY1MDdOV3NRbkFxbm83dWxlZGZuMlJyZUZSbF9zT3lBcFZCU1ozdzEtOVNlMzJSdnNadU90M0gwRUdzWVZqMHRXMmpCS24zV2N1RG9aUUJPTElxQ1NreGJITWZMaTRVaVhnY1p0dmlqeWRIYVN3MGtwWWprMjBneDBqWURjWVdOamtHSFdr?oc=5",
@@ -1340,7 +2334,8 @@
       "published_at_utc": "2026-11-29T04:16:29Z",
       "date_type": "rss_pubdate",
       "tickers": [
-        "ISAT"
+        "ISAT",
+        "TLKM"
       ],
       "sector": "technology",
       "source": "public_google_news_rss",
@@ -1391,6 +2386,22 @@
         "TLKM"
       ],
       "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_55990698e3ed401f91f74a",
+      "title": "Cermati Saham Ini Pekan Depan; ANTM, INCO hingga BBCA - Emitennews.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWV9mWVlCZW9wcHl1QUNWUEVWbkkwTmU0X2lZdXY2SmtsQ0lSUlNlaTdVNFRZSDl4eWRyTk9YaDVVXzdpMDYtUkpDMGpndkhLb0FkMnZfR0U5T3ZxTzZsRmpnWFo5bHB6bWlRc0pDbzVZSzdYTG5MY012MWlpWXRGakx5SE9mdw?oc=5",
+      "publisher": "Emitennews.com",
+      "published_at_utc": "2026-11-28T08:00:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ANTM"
+      ],
+      "sector": "minerals",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -1841,6 +2852,22 @@
         "PGAS"
       ],
       "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_05156e3d7990242bf330a1",
+      "title": "Daftar Saham Paling Banyak Diperdagangkan, GOTO Teratas (23-27 November 2026) - Databoks",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUEV2YzFPTHZ6eUpoeC1nVGEyM0RfRk8yVVdXXzlJRXJXMVBqQWd2OV9NY29NdmFLMnBQU21jS3FmbHVYMmJ2ZTFXSnRGUzItbFlUbEFxWWY2aktPcUtkWGFVMkVDMHlSYWJpMlhURjR2QmREZDZrS1BXMHFTVDVpYlFpbkZCOE05LTBsZXNOempzd200aFlreTVYX2EwLVMtalJPMjE3b2ZYQmJQT3F5dm15RHlNS0F5eTFkS0VPcFNlXzVRUU1FTElOSzhienVnWmc?oc=5",
+      "publisher": "Databoks",
+      "published_at_utc": "2026-11-27T08:00:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "GOTO"
+      ],
+      "sector": "technology",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -2469,6 +3496,7 @@
       "published_at_utc": "2026-11-26T22:15:01Z",
       "date_type": "rss_pubdate",
       "tickers": [
+        "GOTO",
         "ISAT"
       ],
       "sector": "technology",
@@ -2757,6 +3785,22 @@
       "id": "sli_issuer_7f4e7c6fc2e3ffccff0776",
       "title": "Restrukturisasi WIKA & WSKT Molor ke 2027 - Bloomberg Technoz",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMUlGRlIwRjVmQUVhOFhIVWJObDdWY0lMdDNVRGMwZkdFVVdKWDdyOS1MYlM5UnFJTlFsclRfTmZtYVlKZ0l5bE1LZVpEVmpoN2VhZmN5MHhXWDd2d0xEZlUzS01WMXhzTVd4ZVJSRDU0Q1FQUXRiNnd3b1hiZU90TnJVRXJNV2lZZ2VWTllTRnhNYXU2elE?oc=5",
+      "publisher": "Bloomberg Technoz",
+      "published_at_utc": "2026-11-26T08:00:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "WIKA"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_392ed2f7bb659fb39882a2",
+      "title": "Restrukturisasi WIKA & WSKT Molor ke 2027 - Market - Bloomberg Technoz",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLWNBMDhMdHVRa3BJazRrbnRuZlU0T3VsT3FaVWJPQ1QzVXNabXZmdkNBSGNHX1lkZTVSZExiMHFtWlY0amNTbmpyY1IxLUhJSXNXaGFwODlQZUk5Zm11bTBfUlQxbDFvd0UwS3hRQ25objg4a01mT1owd1kzM0JjVmpBQlN6eFVnQnA3NnZLdW1NY1huazlmTA?oc=5",
       "publisher": "Bloomberg Technoz",
       "published_at_utc": "2026-11-26T08:00:00Z",
       "date_type": "rss_pubdate",
@@ -6682,842 +7726,6 @@
         "JPFA"
       ],
       "sector": "food",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_43b7f36a870e03af496ea2",
-      "title": "Saham TLKM Paling Banyak Dilepas Asing Pekan Ini, Net Sell Tembus Rp411 Miliar - Ajaib",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObktTYlZDYkh4b3JuS1dKZlFLTURmekNCN1EtT2JRQ3Z4eGRleWFCQklydWJnc1hpX3NGQUxnczk1TDBGTGR4cmxZQmh4cWhsV2VjWjFuM2RBTkd6YjI1Q2xmUGltMUdGWVdOUG1WbjRTQjcycGJUZ3JDekc3SWx2YVE2ZWRnNEs1SG9hZkYxNWsybVYxTUp4M3JDS2M3dmdvSVJTQmcxWEJqSGwtY29vQkpyM21QVzdoTVdyWi03Mk9sTUx5X1d2WkI0UQ?oc=5",
-      "publisher": "Ajaib",
-      "published_at_utc": "2026-11-23T07:01:46Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "TLKM"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_cee916b6a9f07bc4429641",
-      "title": "Buyback Saham, Semen Indonesia (SMGR) Siapkan Rp250 Miliar - CNBC Indonesia",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMWU5YTBsXzF0SUZHQXI4Z29aX0VDRE9QcloyOThjdnAwUF9aVDlxMm5raXJNTUVBejBRSmlINGMwby1ONGIzTkhhZkNHcW5BaW5XWFJJVGJWOWh3cHlKZUxTS1E4WFBqTG01WnEzdTJDb094cU55djNjei10elR2T0c5dUtLTDViMHI1QW80NDZ1R3RmZzE2c0k0OG5kc3BNZGJ2QTBoQmhYcU9NZXFuNEtFaUpXN3BXcFpZ0gHAAUFVX3lxTE4yeHgyTUJGcEQxQzE4eVo1SzQ1TDZPMHJxWFk5aG1ENHdvREF5TWo4ek5qOW9uWmQyZkxTUkFfR2JkMjlUYkhyeGp5dGwwNVBrZ2NoQzFoUEJyZVJKRlNiLTkxbTQyWXFydTU3MXRPQ1BuT3ZoWThEMHR6S2NyT3AwWmRodEZqaHN4SUNCcjZKRGxSWmF6T0dzSWtlN2VzTTRqVTJYekRMWHNxcE5XbUJHOGFtejdWVHRhY3l2TFNPUg?oc=5",
-      "publisher": "CNBC Indonesia",
-      "published_at_utc": "2026-11-23T06:57:58Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "SMGR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_ce641ece0f909cc7f0cbab",
-      "title": "Harga Saham ITMG Hari Ini, Senin 23 November 2026 - Pintu",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtMG9RYWVQMXR2Ul9XbFdObDZETk1SZWpSQ3JzVjExYUoydXVOS2I0ME1KTTZNdkM5MFEwWjV5SVlkazdRbnYzdU1PWEZWdnM1UXBuRjh4N256YkU3NmUzVjA0MWE4cUlsOXBzY0dIeWlIbGgtV180V0NFSGdWNTQ?oc=5",
-      "publisher": "Pintu",
-      "published_at_utc": "2026-11-23T06:50:53Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ITMG"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_e2912f90ea359a92e45e22",
-      "title": "Harga Saham ICBP Hari Ini, Senin 23 November 2026 - Pintu",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoSy16eTh1YUx1WmJuX1Y1SGkxWUt1SFVJb3NnRnlkN0NQN3FHZnRpczIySjZMaHotd2h6SUEzVktaM0ZqS3RnNWtJMWRBMVUyWnJDLXVsZzFUN2d4NnViYzlvdDBpaWthN0E2Tjd6WUpiOS1CMUdPYmNaQUJnUms?oc=5",
-      "publisher": "Pintu",
-      "published_at_utc": "2026-11-23T06:50:53Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ICBP"
-      ],
-      "sector": "food",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_c5e20400949c3766f308bd",
-      "title": "Harga Saham JSMR Hari Ini, Senin 23 November 2026 - Pintu",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fbGE5V1liV0VtMzNtUldOd1lwYzExc1ZrVnBGVkxtUElhN19QVm83Wm81UVNWd3lvT0oxR2J6aGplQjVZZ3l1encxdzNmUU1wYkJHZzdaYktDcjhWY2lpVXVrNGNCWWlrQmlWOHo4TVJtQ3dELXlYMnFLMENlQTg?oc=5",
-      "publisher": "Pintu",
-      "published_at_utc": "2026-11-23T06:50:53Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "JSMR"
-      ],
-      "sector": "infrastructure",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_ba83ea3a2de2170402cee2",
-      "title": "Harga Saham SMGR Hari Ini, Senin 23 November 2026 - Pintu",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HUmNRUUxIT0gtbnVTc0xQM1dOSDhJb19qWWJYYmlyX1FvNFhrSzBsbnlUNUlYVC16R0ZUUnBPakxGeWxhMlZwOUJ5TmtncTk3UDJDZTRmUGxRd3NFMk85ZGJhbldRS2NXbGctMlFrNDdBRXFhVWJIcUI1RmVlQjA?oc=5",
-      "publisher": "Pintu",
-      "published_at_utc": "2026-11-23T06:50:51Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "SMGR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_369fcd75f23d0593986122",
-      "title": "Harga Saham PTBA Hari Ini, Senin 23 November 2026 - Pintu",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41X0VuMUVMR2xScUlkQnhJTWNSeUhLNHlmaVl4S2VhWVRBVVcySzVIaHNlYmxEaXR4RTM3T19UY09vWXFBNVgwNDVUOFd4bGlGdXVZRHJjaldyYTNYVW5CUTZWNFQ5TFVTYlQwR3Q5WGRpT0dJczJ5T29CNUw5c3c?oc=5",
-      "publisher": "Pintu",
-      "published_at_utc": "2026-11-23T06:50:49Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "PTBA"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_987a053ea527ed9bd57b1c",
-      "title": "Harga Saham ADRO Hari Ini, Senin 23 November 2026 - Pintu",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wLXdmT29FbGx5TmRwY1hDNVRxUl9hdHZtcnpYeGhmVzQ1T1UzZjV5WmpUNXBoeHdrUE5Vc19pZTR6aDZ3bElLTDBYVXVzQXRWbDdaR3RaLW5oYnl2QnpYVVl6NmVvTmZIT2FLWFN3QzFYM3BVSEJ3aVE5U3dmNjQ?oc=5",
-      "publisher": "Pintu",
-      "published_at_utc": "2026-11-23T06:50:48Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADRO"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_6c3ef96338909f3f0b84a9",
-      "title": "Harga Saham GOTO Hari Ini, Senin 23 November 2026 - Pintu",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhUzlGUE1MZWRtN0JFdndxTlpJT25CNWZ5TFQxa2JrWk5aUjlmanljV2RQUy1uUzBucVNqaFdyMzhJNk1mTDNXWkYzZGhoWGZEQ0tudUNhWW9ZeG82amlqVjd5emNZdVlJMUxXYW94cHFheEtkMVRaNlJyenZGdzQ?oc=5",
-      "publisher": "Pintu",
-      "published_at_utc": "2026-11-23T06:50:48Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_113c2e30ff849bb016f607",
-      "title": "Harga Saham INDF Hari Ini, Senin 23 November 2026 - Pintu",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92MWZ5QTc5VEk2VGdnUHQxbk9mVmdmMXE1SWtSMk1UTVFRZUxRTEJVSWdRa3FqSkwtR1BUbXZ1LUxkM0d0Y0FiVjNTN3J3NTh3SkVYMFJuRnVaRy1ZcFAySmdnMjlFUE1JUWhadl9UdlN5X1UwRDFZZWJTaDBralU?oc=5",
-      "publisher": "Pintu",
-      "published_at_utc": "2026-11-23T06:50:47Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "INDF"
-      ],
-      "sector": "food",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_779ce7418f1184c25738b0",
-      "title": "Harga Saham ISAT Hari Ini, Senin 23 November 2026 - Pintu",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UZXd1RVI3eHVYeHdWM3l3ckV2VXBBRHl6YmRLWUUtY0FodTQ2bVRwNWJnTTNRcUtqbEFYUm5rREYtWXIteVA1VjZmVjBkRDE0MWNNTkVLeEZPblh1NEZWcnZuODFGZHY5NWU3R1JrWE5vU0duOWVsRGVUcm9xOUU?oc=5",
-      "publisher": "Pintu",
-      "published_at_utc": "2026-11-23T06:50:47Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ISAT"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_50402836f47a25f8cc9af1",
-      "title": "Harga Saham CPIN Hari Ini, Senin 23 November 2026 - Pintu",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sLXl1Y3JuNnlHVHd5eHZMSGt0TE9JazllU1FoU3ZYQTFBSS1LYkV2SzZwTmthaTZXZkFSdGFoUE1xc3lwTV85Sk1zZWtYVG1KTGl3bDNhNkdlS3JJWlpsbEk4YkJUMTNHaEd6d25rcEdDbEc3eHJIZGpQdFk4Nm8?oc=5",
-      "publisher": "Pintu",
-      "published_at_utc": "2026-11-23T06:50:46Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "CPIN"
-      ],
-      "sector": "food",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_2b914d17388a6d40331f5b",
-      "title": "Harga Saham TLKM Hari Ini, Senin 23 November 2026 - Pintu",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85VWp5elVhc1hfcHUyZHZkNGtCNnpNdjh5Q1BCWkFfeTRnUVF2YnNOS29hRXJsOElFSGtqM2JoMHRRdVJpTUlVVEw4ODhzWlV3bS1vTWROMm5iWGV2Mkl6Z3FUQmctRDN0UlgwQ1pqNkxncnA0TGgxVFZqOGxQYnM?oc=5",
-      "publisher": "Pintu",
-      "published_at_utc": "2026-11-23T06:50:46Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "TLKM"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_605af36d4241dec1866279",
-      "title": "OJK Jatuhkan Sanksi 10 Kasus Pasar Modal, Ada HOMI hingga SMGR - Bareksa.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2FkUEpNOE5pOWVYWVJtcWFmRzUtNm1kN21LRWNZWkJuSjJlV2tvaXpuUXFHV29JMkVaV3dNSjRnZjhfLTFJYmMyWFpSSHNicVlfYXFEcEt2Wnp1ZmhjUzYwdzNySHlkRVVUaFQyNDZINzdRVnI1QUx2ZGRFcXlqUUVXZDFNUjV1VWh0VlFCRlRsTGhRb2FYajFGQkk2NmxDLTJqVDVLYk14YV9VcWc?oc=5",
-      "publisher": "Bareksa.com",
-      "published_at_utc": "2026-11-23T06:40:56Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "SMGR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_78e8169fccf59513b40b47",
-      "title": "Investor Asing Lepas Saham BBRI BMRI dan GOTO Rp512,2 Miliar - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtcGhpNXJJalpiZ050aTV5dDNiNm1vX1FIbzdsMTh6dk9qTnhqM0FkUGRBcnVsM0hubE1xLTJQa011UDd0VnZuRHBGOER0elQ3Um1meGpfQjA1SnpJUDBNS3lpNkZJQzQ?oc=5",
-      "publisher": "Demokratis.co.id",
-      "published_at_utc": "2026-11-23T06:22:35Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_099597dda4b344b1a90feb",
-      "title": "Harga Saham MEDC Hari Ini, Senin 23 November 2026 - Pintu",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FNXk5THAyZC1yNlJVbUdVc0ZnOTk4aEFQWHh6R2VSLUNyTUFjVTVsWVRPVVRacmtubmJaemdzVER1MUtsbmZpcnpkcXhjWm5yQmRHMnJHcllfYVpqYy1UQ3l1bWs0cFcwdHdyLXQxdzd1MXhNQTRHTktyUTZhR00?oc=5",
-      "publisher": "Pintu",
-      "published_at_utc": "2026-11-23T06:00:40Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "MEDC"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_80fcd0d00d8ba40aa60f26",
-      "title": "Chart dan Harga Saham UNTR — IDX:UNTR - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yM25SeFFjSkF2SDRlY1F3Q3ZrM0xKRzg0QTRKdTlHZ2JIVlAzM1ZVNlBmOW1XMEQxdWxSNzdEMXBYemcwbmExSEtSaE5MeFVLNjdMWjVJWQ?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-11-23T05:31:58Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "UNTR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_3473fb68bd6c9f0e4a3387",
-      "title": "Chart dan Harga Saham INDF — IDX:INDF - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JRmVzejZZWnlkUFIwUy1Wb21qQW5VRVRGNkk1SWZqdEZOSzJ4ajl6Z09NcTllVXNJMHJzd25Eek1rcngtUWdIYmVnUVBROHFETnE1WDlqNA?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-11-23T05:31:58Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "INDF"
-      ],
-      "sector": "food",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_49a291c665175b751aa438",
-      "title": "Mirae Asset Pangkas Target Saham INCO Jadi Rp 4.560, Tapi Tetap Rekomendasi Buy - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEwyeWM4dXd6bktxaFJmbDNHbDVnTURaUWJyQ2tCRUZFd3V6NlhFQnBOYTF0dEVyX1doWDZLcTUwYkp6VXRlMm9sZHg3enYxMnVGWlFMY0xCZVRzRWZIdlY2SnROajRhcHpUb3dXbnYtTFd4VWlfTlV4SkFCS3N1dHZHM2pULUNOVkl0bDZQVjRXYmdYaW5SNXhOQ1FjWXF4VkV0NXg5aG1tdkhsLVoyaHRka9IBqwFBVV95cUxNLWxmTzFUeDk5MkZ6Z3RNWlVRRjZrWmNaek1GUVpkRHRMNEFrSjhTTzVscTZFOTQxa1BuYV90bWlaUEZIbldyTUFIaTdGWjNHcm5ISzhLcHVCb3VUVS1RQkZhWmRlUml1akVTRVBydWE5TTd3dHNyNEdqbm1hTXE5bFd0aUU3MEt6UVE1R29DcS1zVmNmY2c2WC1TYkpLM1dUSTAyc25NZUN4WWc?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-11-23T05:04:29Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "INCO"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_b53076bd7e6793a8e4a1fc",
-      "title": "Mirae Asset Pangkas Target Saham INCO Jadi Rp 4.560, Tapi Tetap Rekomendasi Buy - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tdnI3Tld2YU04QUpVeUxYcUlnTFU5dkpkN29idjVNQkVPd2xyYWg2T1R3ell3ZDV2eGVMMGVNQzJOX3ZneGNXZWpxMHdTNkVybklJWlRHWGlMMC1qdERGM1k3X2oydw?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-11-23T05:04:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "INCO"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_52da750d21257118726c31",
-      "title": "Uji Ketahanan Saham Vale (INCO) dari Tekanan Harga Nikel - Bisnis Indonesia Premium",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQi1LaGw1S3d5azFEM1BseU1qRl9pMUNmWkZKUlhfVmFsOUFwamxoM1E3WnNLV29QRGxGaTl3RjBaUUw0SjVWakhwajk1cGNjekFvUS1DS2JBcEtFU1FIeFdtNmZkZ0ozRlQyNFdCeXEyekRSTmdHUU50SUtwT1ZlWUZWRlktRFNqZGZ0Q1Z4RG14X2UxVWgwZjBtbjFEb1lVWGp6OG94UzhXTlE?oc=5",
-      "publisher": "Bisnis Indonesia Premium",
-      "published_at_utc": "2026-11-23T04:59:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "INCO"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_7df4d73e8c264676b73b86",
-      "title": "Gak Alihkan Saham SMCB ke Publik, SMGR Kena Sanksi OJK - CNBC Indonesia",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS1B5cUtndElsWURlMHhlaGpTSHJYa0lBZEVySUt1VXNyTF9PRUdnU241SzlrQlVkNUIwcUYtN3F6aUlaR0YyWnhCQnJEUFhLcHJzTGRmYnUzVGZzMFYxZ0FQZVRfMkRiN19NaDhCeXd2VnpSVmpwVmFVUTRNRy1maTNQSTl1LVdjX09vLUhzRGtDdXV4NU1OMVZfaGhaWEdKcy10RENXb1FZUWFxTVNKdHZqSEVBd9IBuwFBVV95cUxOd1NLdjU3NnBCeV9qTzV4Q0Naa0p0VmJCSXNuSnVGTWIxVkpRT0FpTHE2QW1Gdl9GbTVidXlsYVlMQVBteHdCaXQxMVVjNExEMDA4Q0d4U2NXaEhyakJIbEdDQXBDcUJyQkNRRC16elg1RE8yWkhNaGl4bTJRbkNZbkNoalc3djlGNVVpRGw4RTBGYVRYaDdCUm8zXy1LUEU3RWJkTERKSkdCdU9rTnUweHNjNi1SWTludkc0?oc=5",
-      "publisher": "CNBC Indonesia",
-      "published_at_utc": "2026-11-23T04:50:52Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "SMGR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_9a7092a6ef8baf7b9ec10a",
-      "title": "Ekspansi Bisnis Logistik, Japfa Comfeed Indonesia (JPFA) Akuisisi PT Tira Cipta Logistik - PintarSaham",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaExJN3NPT21PM0psUmVfczFyS2tvYndxQllISmVSQmVnXzV1YlR2MlNIN2N4U0IxRDlzRG0zSWstN3FJM2hkSDM2UTk1NGRYWENJSDZ0WHBQUmx1bDJWVXBoTzVxc1hFMW1iNUJ2bzN4Wk51UmswdGhyajJ6WFBlbXlGbmFlTG9Rbkw3bjdLbDV5ZHJqdTRKWkdfQkozbXpLQ1hHT3BBLWdNSnh1YWc?oc=5",
-      "publisher": "PintarSaham",
-      "published_at_utc": "2026-11-23T03:56:02Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "JPFA"
-      ],
-      "sector": "food",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_acfcfb6c11f32e18589772",
-      "title": "Awal Pekan, Simak Rekomendasi Saham Mulai TLKM hingga CPIN - MetroTVNews.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMHV2WTZUb2liVmQzRHBMY2VKSU5qZjd0ZjA5aTdHYzRpTjNBaTFBSEZJWW55N0FBY0F1eEwxNWNDeG1aS1RZOVZZREJWT191Y3hiSS0yQUxtT29sRVQ3Q3NQanQ5UktJd3AwWmlDa3NOQldwOGtxTm9KTUxOZUZ4UVZmN1FHUUI3Z0xrUER6VEc4UWc5ZlNTMlZJMlFCa2dy?oc=5",
-      "publisher": "MetroTVNews.com",
-      "published_at_utc": "2026-11-23T03:11:45Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "CPIN",
-        "TLKM"
-      ],
-      "sector": "food",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_705fcc1aabd576233cbe79",
-      "title": "Wakil Presiden Direktur Vale Borong 300 Ribu Saham INCO, Kepemilikan Melonjak 1.363%! - Pasardana",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRDZTeFhLS1lNWW5XMGhNWVZUUmZnWm01a2FQM2dKRWJpbHJYM2lIcTRxRDFYUTh4VDlyVHdrc2dYejFhdDZPT21IOWZ2LWxMSDJPNFRkZ3M4VkdaeWZOM2V5U2FHWG11MFBLbjctVHUzVXRTcVY2RGZtbTV4MjdyUkdRd3dadEZNc3JKeWljVENRZzJwUkpQajhTb2RJWk5HX2JXZTJMNTJEbzRVUDJfNVhNYWdFMXk2SDNZ?oc=5",
-      "publisher": "Pasardana",
-      "published_at_utc": "2026-11-23T03:09:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "INCO"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_12762bff338ea192230407",
-      "title": "Wakil Presiden Direktur Vale Borong 300 Ribu Saham INCO, Kepemilikan Melonjak 1.363%! - YB Sekuritas",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWjRGdWEwd2NJa2hDVE5kYWgzb1N6Mlh3NEhGM2RVc09RLWdQaVItZU5iMmk3ZVZrV20zTFR0SVBFMFZlSWV2bDBUY05fS3k4UDg2Yl9uYmNSOG40WU9ZV1hOdmRhNmpZSFNFdUduOUxDdi1Ickk2ZWFud1p0QktYQmUyeWpNTlRudHhSYnJkWGdqX2ZvVjdJenZpUEhZOW4tR2RfOHdwX09QdjF4YnR1Um1pZlNxQQ?oc=5",
-      "publisher": "YB Sekuritas",
-      "published_at_utc": "2026-11-23T03:09:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "INCO"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_794958f1611356f3526f66",
-      "title": "Wakil Presiden Direktur Vale Borong 300 Ribu Saham INCO, Kepemilikan Melonjak 1.363%! - pasardana.id",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRDZTeFhLS1lNWW5XMGhNWVZUUmZnWm01a2FQM2dKRWJpbHJYM2lIcTRxRDFYUTh4VDlyVHdrc2dYejFhdDZPT21IOWZ2LWxMSDJPNFRkZ3M4VkdaeWZOM2V5U2FHWG11MFBLbjctVHUzVXRTcVY2RGZtbTV4MjdyUkdRd3dadEZNc3JKeWljVENRZzJwUkpQajhTb2RJWk5HX2JXZTJMNTJEbzRVUDJfNVhNYWdFMXk2SDNZ?oc=5",
-      "publisher": "pasardana.id",
-      "published_at_utc": "2026-11-23T03:09:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "INCO"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_c23d2f15487c003907c3a6",
-      "title": "Mirae Pangkas Target Saham Vale Indonesia untuk 2027 - Limapagi",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40T0puYXVyQ1NXU0xvSmVXejhya0lCejVmR2YzLS1ZQU5hcFl6cTRPUkxFVVFaUUE0SGVna2xOb0pCUXhRWnNDbmo0d1I2Zy1YZDlpQ0s3WXRaU2MyaUpmQkJWVTQ2X3pK?oc=5",
-      "publisher": "Limapagi",
-      "published_at_utc": "2026-11-23T03:05:11Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "INCO"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_15494b75801d1d579156ee",
-      "title": "Mirae Pangkas Proyeksi Laba Vale Indonesia - cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84Y3JVY2RFc2JCT2NsUm1FRkk3bDI2Z1MwTHE0QjhhbWFHWjdhRUtYNGs5YVBGTEluSVhsTmJlampnRGoxaTZ4WkV4azFFS21pY0RYQnNtQTdIdFk2LVBfQXdR?oc=5",
-      "publisher": "cwibc.co.id",
-      "published_at_utc": "2026-11-23T03:04:05Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "INCO"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_c03922f32845d20550f41d",
-      "title": "Tekanan Global Naik, Cermati Saham BRIS, BULL dan PGEO Hari Ini - SWA.co.id",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVHEwVl9ySlN0U2RCMmMxTTBndEQ4cVNPQ2RuRGZ3allzZnZLLUE0NDJXQnVselN3aktsNl9fRnY0LUJPekdCc3lzdlJTU3Rtdm5iZVRXamFzdE1kMWJMbDZRM2UxS3Z3VF9tOU96Y1BnUHhvNmd3aGJ1c3NoQktkcjFhYUlVNk0xbmRyaVV6NVhDSHJPZVE?oc=5",
-      "publisher": "SWA.co.id",
-      "published_at_utc": "2026-11-23T03:02:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "PGEO"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_7b43da4e62e4e2300c7994",
-      "title": "MDKA Catat Laba Bersih USD157 Juta hingga September 2026 - cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85NDB1TF95d0JtdW5JVmRnejk2ZklNSFUyaktWMHVxS1ZVMkVBMkRfYzlMcjZCbzNBTXgwMXVPZVMxS1lkV1dIdWlfWTlXZVJOb29rWnFCenNIUHhTbGtZbg?oc=5",
-      "publisher": "cwibc.co.id",
-      "published_at_utc": "2026-11-23T02:52:59Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "MDKA"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_9144e09948ee07c04fd95a",
-      "title": "Indeks Bisnis-27 Dibuka Melemah, Saham ENRG, TLKM hingga INCO ke Zona Merah - Bisnis.com - Market",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0haak5QeWYzTmw2UEtHeklpSUh6Q1lNNFBqenhVQW1vLUtOdXE4Mk8tay1fekpHUXVsMHhjdGxSOXRzT0xQVWJQVnlGV21BT2ZWT3dJbmotU1VDS1NHU1BmVkllTHdKZ19QaE54ajdqU0lFWDRLUlZad0czMU9udVJpR3NULWx1RUpobEQ2eUxCOUJZenFGdlUyVDV4bFdQZ1B5Y2djX3MzVWNqSFhkQkF5QlpSWlpqQlFoNzJhTGc?oc=5",
-      "publisher": "Bisnis.com - Market",
-      "published_at_utc": "2026-11-23T02:15:02Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "TLKM"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_9da760f3e5b00cea043094",
-      "title": "Rekomendasi Saham 23 November 2026: TLKM, BMRI, PGAS, BRMS, PTRO, CPIN - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Tb1hWbnNXTGNqMWRid000cjROcUs0Q25BN1Zpakt0ZHBjLWhQOFpfU0ZGMTJyazdzSXBkeXVGVTlQc2x4VkR1QUwyUmx5TUtQM25N?oc=5",
-      "publisher": "شبكة تواصل الإخبارية",
-      "published_at_utc": "2026-11-23T02:06:47Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "CPIN",
-        "PGAS"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_9b60ed51ea6ce4089fe02c",
-      "title": "Rekomendasi Saham Hari Ini: MDKA, BRIS, dan CMRY - Ajaib",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNFhpOXNycExkRGllbFJNYnAyRGZFdmROY0kxNWpfVVhRUFVLbVhIVTdvWEo3R2NEZTB1NlBTMC1YZUJ4VVNGYTlTTGJocWZ0aEcxNmd4eC1HSnk5bG0wWHMySmNtbElNX3NacnB5YjlkOGRLZ0p6Mm9NUFZFV1ZGYWpldXpTdw?oc=5",
-      "publisher": "Ajaib",
-      "published_at_utc": "2026-11-23T02:05:37Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "MDKA"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_052076e5dcc13410ac2979",
-      "title": "Rekomendasi Saham 23 November 2026: TLKM, BMRI, PGAS, BRMS, PTRO, CPIN - Liputan6.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQampwYTRTQ0Iwa0VBdWNfSlM4R3RCb2hyYXBzZXk4N040NFVTNzZ3NFlPQkMteDl3dmZWWDhwSWZkZ05NdHNXQTlBRF9pdURNNHZlQmtSc3hSM3R2alJxQWMxUUcwa3p5RUNWRFFzUnVsM2FCY0lXZzVRcGhOUlBNeGpHd1BYcDlabnotVERzQUtpVG9XYmZnQU5seHVCakNMcXhCTF9zOTNMa0VYRWfSAaMBQVVfeXFMTV9hWFljX1RRUFpUMEVHblU5TUZKVjc2WENFWDZlOTJ3S1NldzEtX0RCTm9peWI1YWdMRWJXTEs1Tm9ObFFwMnlYWWNJS1J6NUN4LTQ2U2lmMjZqTjF3LTVWUC1JSnI3alU3eGs3bDJRT2h1Y2JNSXMyM1pQWFJwWkhqcFY2bFRNZEZNTF9ReF8wV1AtNHhReEpndURxamhwT2xxVQ?oc=5",
-      "publisher": "Liputan6.com",
-      "published_at_utc": "2026-11-23T02:00:27Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "CPIN",
-        "PGAS",
-        "TLKM"
-      ],
-      "sector": "food",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_494ee857f54aaea14165fa",
-      "title": "Waspada Koreksi Dalam, Analis Sarankan Buy on Weakness Saham Ini: TLKM, BMRI, PGAS, BRMS, PTRO, dan CPIN - TopBusiness.id",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa0d2OEk5MkwxX0ZyQnA1WnpEODNNUllQQ3g2U3dBX2JVYXd3Z0dJSmpPaldseFloTWdoVmhZN3VBTEYyWVY0VVdVR3QyY1k2Mjc0eU90eUFDWFhJWF9RVGZoaFU1MnpOckp4MzVGZDlQNmpIX1Z5cnAwMmlia08xeC1lNjRBTUZHVGlvWXBpRWFVaEkyR3lyMGx1Tmo3U2dtSGNmNGdJR0xQVWtYckNhdjdlMDItQXQzSUk4WUZnU1U5WnVpZG5JSmxvNmphbldEb2c?oc=5",
-      "publisher": "TopBusiness.id",
-      "published_at_utc": "2026-11-23T01:33:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "CPIN",
-        "PGAS",
-        "TLKM"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_17d5a8cb120e7bd73d9e91",
-      "title": "6 Saham Pilihan Pekan Ini Saat IHSG Rawan Konsolidasi ADRO hingga INCO - gadget.qoo10.co.id",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONF9lQU95YUdjdjJET3hyU211ZlJRNmFPbURGQ2VHN0pCbHhLcjBPRVFkeV9td2hTMlpNX2tjbDB1Vk1namhBenZwQmU5ODNtZ1ZyUmVCd2dsRm1IQ0dxaEtlWmV5QVVsdk16eG5uZ2NIQkdrQVNxMjY1dWR1WUsza2dlQ1FQWEpZQWxyY2ZXVEVxQQ?oc=5",
-      "publisher": "gadget.qoo10.co.id",
-      "published_at_utc": "2026-11-23T01:29:46Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADRO",
-        "INCO"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_782604d221b31abf780967",
-      "title": "Proyeksi IHSG Senin 23 November 2026, Cek Rekomendasi Saham ANTM dan INCO - NTVNews.id",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQemZEQm1tbUhIX3Q0blhES0hMblNZc3B1Vnhua0lwMkFLTmF6YlR2NGo2ZlB2QVJ6YXNINTQyVnYwS1EzeHdJZkctYkVNeTFlNHdYMURITUc5Vk81YngwVXZ1MDdkUDF1bGVQbmZkSVBGMnJiUXl2clp0YWIyQU4wbWlFbTJDQjVoMGNvR25rbVpzSzRReE9TR0dkbHpiVXYtTHZhNzFTY2NXVFlqS290SHlR?oc=5",
-      "publisher": "NTVNews.id",
-      "published_at_utc": "2026-11-23T01:03:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ANTM",
-        "INCO"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_a78509c3a23b3e0b538a69",
-      "title": "Pekan Lalu IHSG Turun 3,54%, Cek Rekomendasi Saham ICBP INCO JPFA KLBF MDKA Hari Ini - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX083Ymw3RUZ2TGdiR29uS2NEeUJXWHlSTWxYVTFSbXNWSzEzVzNjUU9FZWtTZTM5ZFE0c296LVRyeVBCMExiMzQzSHJZdDlfcTBTdkhqNGFzMVNvemZieC1sb1NQNkVSSHBBUEJEbGNTSmZYWkVlSmtuSFNVMkFPRnFqemh2NHpfUU5FeGp5cXBUZEd6Rm5GQU9GZUw1NDNVaGhHcjRRLUNweV8wMlVsbk93aWNpd0dL0gGwAUFVX3lxTE1IWGkyWmFfdWVjMkV1V1oxdlh1eGdIOEtxbFBEZUdPZjJNWVpDdlhnaHNMVHd2VWdmZFJXVWtRVWs3MUxITWJULXZjZ3ZuTFhxbGFJTHJic2cyck8waWItTzBEeFdnRzJ4SGx3eS1WZE45UFZwRlFsNXR2XzlINlAzNkFxNXNkb3JkY051V0JQaG54dFl5RGRCZVNFMWJrWnhBRHViQjdQZzBpeHhuaTlv?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-11-23T00:05:10Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ICBP",
-        "INCO",
-        "JPFA",
-        "MDKA"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_2bfe4c1665b087fcb8323a",
-      "title": "Pekan Lalu IHSG Turun 3,54%, Cek Rekomendasi Saham ICBP INCO JPFA KLBF MDKA Hari Ini - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oQl82V1ZNUWd0N3ZCNnZ3RUV6cVZDM3JCX09sendFS0JnM0JPQnJRT01QOUZYQVhfeGYxNFI5bWg0M0tOYUhoX1hsdE5sT1lRS2dGZ0ZYa1hYV1dqejEybTRjWHNTUQ?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-11-23T00:05:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ICBP",
-        "INCO",
-        "JPFA",
-        "MDKA"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_fe6ee817e83e522d4d2568",
-      "title": "Saham ADRO: Laba Melonjak, Dividen 11,35%, Ini Prospeknya - KabaSumbar",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWUJyd0FTTVotQ2hJRDQ0YUZaaGpfaWFkY2RFQ0hSdEM4S1J2MEVDc1hnRG03SF95eGNUYnp3UEZuQUxocHlTSGNVN0VqUHRaUGVvcFNiMmYzSGZLMGNUaURxVVRMcDdxd19ISUtQdUF2XzBmRTQ3VXg4aVotLUJtNw?oc=5",
-      "publisher": "KabaSumbar",
-      "published_at_utc": "2026-11-23T00:00:56Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADRO"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_cb0f42674011413baea43d",
-      "title": "5 Saham Pilihan Analis Untuk Senin, ICBP Hingga MDKA Masuk Rekomendasi - gadget.qoo10.co.id",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON3JqNzRacTAwZnlsa21lRFc0WTlBR3l1YUpqa2gyMnN1cmw1MlU1X0hLQ0dhN1FWVXNlZkplWjM3Q1p2bWR4SlFpU3liUUZ3dElFWUEwRlc3bTFCeVlCVVdmSjlKSmo1b1J4c2xQZFRxTjR4UUFzb29pOHVfOU9JbE1TSmlhUjZOLWlaR1E4RQ?oc=5",
-      "publisher": "gadget.qoo10.co.id",
-      "published_at_utc": "2026-11-22T23:36:41Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ICBP",
-        "MDKA"
-      ],
-      "sector": "food",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_d4caa322cb040fc5ce221f",
-      "title": "Pasar Saham Masih Bergejolak, MNC Sekuritas Jagokan ADMR, ANTM, INCO, dan MEDC - tutur.co.id",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYUkta0dMeERjWWd5Z0ZMTXR4TFFfOUhRajBYQ0QyMmkwVjhJT3hVYWd2eTV4QnZPbUNqZlZJSnVXMmtmcWJQaE5hWXBEV0pkbk5EU0RMam85dUFrUlZDUTJpQ3Y5ZHFYdHFTeS0yYUN3MHh3dGYtY0pieG1XV3kyN0JVOXRyV3lKYlJqRWw1SjdvZ2JqM0doa0w4SQ?oc=5",
-      "publisher": "tutur.co.id",
-      "published_at_utc": "2026-11-22T23:35:16Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ANTM",
-        "INCO",
-        "MEDC"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_ec0d2c399f831e6c087052",
-      "title": "Foto : 5 Saham Pilihan Analis untuk Senin, Ada ICBP, JPFA, hingga MDKA Halaman 1 - Kompas.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEp0VDNmNDdBb1ZMM2lvSWhodjlmSzVZOVFXMU1COUk5X2pZTVlWNDB6bXE2MTNIbUVScHlfaDRVQjRlUndnenQ2dHBma2M4X1o5MFEyQWZmYXNPYTNlTjVTR1o1RUk3YWRka2pEakhEN05pLXNFYjdaVkJjeWJPZWRFdnFWVXVWV0VWSFhVMmhieU1QX0NrdmkycDI0Nk5pZGI3WU55ajJ4NHRMMWFVX0I0LW0ta3c0aUNF?oc=5",
-      "publisher": "Kompas.com",
-      "published_at_utc": "2026-11-22T23:29:28Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ICBP",
-        "JPFA"
-      ],
-      "sector": "food",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_7dd0bbb5dd1416b6757392",
-      "title": "5 Saham Pilihan Analis untuk Senin, Ada ICBP, JPFA, hingga MDKA - Kompas.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmxBWk53aXAyV2Z5YUk3ZS1UOWdwX1lKR05ya2lhWEgyNUU1dnpHWkdRbG5NMjNweHpBMTRxbnVXT1ZBekQtVzl1Xzc0UHBMdzRmT05QQ3U2QUNYR2NKSUx3cjU3ZEtEek4tSWNJNTJ3TmhmMGdUbmxXdGkzcVA0UG5FWXl3MFgxbG55SFl3bDZ5eHU0UTE2OXd6UmpvNjBNLWZVYWFGVHQxNWlkbFF1Mg?oc=5",
-      "publisher": "Kompas.com",
-      "published_at_utc": "2026-11-22T23:22:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ICBP",
-        "JPFA",
-        "MDKA"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_ce898894b42e6e9bf12031",
-      "title": "MBMA, MDKA, atau EMAS? Ini Saham Grup Merdeka yang Paling Prospektif - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTUZlb3Y5MWx0RDdqSzVfeE1mX25XSlVuaGJPTUpVTko3eXRpWW02N016SThTSTNqRV96UVRPdklNQ1BSZGlnRExnT0J1YUJucmZ5UDBmV1JRNkVEUmRMaUhpX0lFNjBVRnM1eE53NjkydnFXSXFFeUJwZnU4NzFCU2Uwa1RoNTF3ODRXdWJoS0kzb2hMbGJOQ3haeVY1V2NoWW9v0gGbAUFVX3lxTFB3ZU9hYmlLSHJxYWx1YjEtdnNhQTRKU2Z2QXVzNUk5MnJrRnVVV2VwLWxzelJwRk56eDBBalpmRUJ0U0hrbF8xT2J3bkwzVmxZaUNEbmZwcGFLbHh3WW1wZEx1WWxuaVdVRW8xMU54QjB3ZFgyU1drTDhueWFoMWFtSDZZTjZuNUlGUkZyc2I5ZG5COXNBelY1LXVN?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-11-22T22:30:13Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "MDKA"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_1a0ffd157762e0e92e2c4e",
-      "title": "Saham HSC Ungguli Non-HSC Berkat Kenaikan Kapitalisasi BREN - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNbnJWaEw1MkNvMHBqXzZWZHdvMjBXVEFZVi1xdWhnSTB0emxsWDRuVUVhSElWX0Q1dmN3YUZ6b1VHZW1SVjhpUktmRzBtTVVrWm4xaFpsWmZaZ2M2MUFFRWxB?oc=5",
-      "publisher": "Demokratis.co.id",
-      "published_at_utc": "2026-11-22T22:13:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "BREN"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_b3c82f05690e4c9c0ed253",
-      "title": "5 Berita Saham Populer, Jual Bersih Asing Tekan BRMS, BUMI, Dan GOTO - Qoo Media",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iRi13UVFfdHpOamN6UllCclJVNWkzYm8tdjl4Y01jNnVNRlJ3Z1Qxem5lbDN4V0FtaDF0OHNJa3UyREVrSnNlWHRrSFp1QXRqMi04QV8wSjJneUt3YUpHMzdGVG54cm1nT25KY0ZweUZnQmlwQXI0VWhadUY3dw?oc=5",
-      "publisher": "Qoo Media",
-      "published_at_utc": "2026-11-22T22:07:47Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_ebf38ecf0ed84a48173d6f",
-      "title": "HSC Naik 0,16%, Tanpa BREN Justru Turun 0,47% - https://feedberry.com/",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nQW9SeTUzbjlSSHRVaGNiWDVWSi01NDF0Z0ZXa2hZV0RVZVhLOHZveDV6cEZYQWt2Z19iQWtsaDZIUV9meXYwdm1YaTN1TFJ6SHVEVERtNUpBb2hXcWVNUGZTTTlDSVRSdjdHcDVUSFdiaXhOZV8tUURR?oc=5",
-      "publisher": "https://feedberry.com/",
-      "published_at_utc": "2026-11-22T22:00:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "BREN"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_a3adca11dbd6145caa38c2",
-      "title": "BERITA POPULER: Saham BRMS dan BUMI Babak Belur hingga Potensi Dividen Jumbo ADRO - investor.id",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeDRLS1ozVVl0eGFmNVpqQmpCMzItS0dfM3E5YW5NdzN4ZU9DbUhnVzBkQ094cC1ZTHNsQTVUTlpXQjZUenJLSTB0Q040VGdwX1NBNUlmLWV6a1U3R1d4V1g1amtIVWtUanZSLWgtY1p3MEVjVmhHZV8zOHFMa0NTVmtCSmFJbzdFY3ZETjk4RlRNUWZKSFI5aVBsd0dQOEF1R1llSlBuanZ6WGh1cVVhYTQxRko?oc=5",
-      "publisher": "investor.id",
-      "published_at_utc": "2026-11-22T22:00:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADRO"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_45c9808213dc44e4cd6854",
-      "title": "HSC Naik 0,16%, Tanpa BREN Justru Turun 0,47% - feedberry.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nQW9SeTUzbjlSSHRVaGNiWDVWSi01NDF0Z0ZXa2hZV0RVZVhLOHZveDV6cEZYQWt2Z19iQWtsaDZIUV9meXYwdm1YaTN1TFJ6SHVEVERtNUpBb2hXcWVNUGZTTTlDSVRSdjdHcDVUSFdiaXhOZV8tUURR?oc=5",
-      "publisher": "feedberry.com",
-      "published_at_utc": "2026-11-22T22:00:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "BREN"
-      ],
-      "sector": "energy",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
