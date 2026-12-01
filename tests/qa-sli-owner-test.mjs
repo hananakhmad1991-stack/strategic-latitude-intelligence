@@ -18,7 +18,7 @@ test("Owner test is explicitly enabled for owner-only staging while paid access 
  assert.match(page,/raOwnerPanel/);
  assert.match(page,/raOwnerToken/);
  assert.match(page,/type="password"/);
- assert.match(page,/OWNER_TEST_SETUP\.md/);
+ assert.doesNotMatch(page,/github\.com|OWNER_TEST_SETUP\.md/);
  assert.match(script,/ownerConfigured\(\)/);
  assert.match(script,/x-sli-owner-test-token/);
  assert.match(script,/owner_test\.endpoint/);

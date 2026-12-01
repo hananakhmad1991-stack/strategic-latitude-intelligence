@@ -1,28 +1,24 @@
 #!/usr/bin/env python3
-"""Ensure all SLI entry pages have live source-JSON delivery, and audit coverage exists."""
+"""Validate public SLI source transport and separation of operational telemetry."""
 from pathlib import Path
-import json
 root=Path(__file__).resolve().parents[1]
 pages=sorted(p for p in root.glob("*.html") if p.name!="sli-user-intelligence-qa.html")
 assert len(pages)>=20
 for page in pages:
-    text=page.read_text(encoding="utf-8")
-    assert "js/sli-live-data.js" in text,(page.name,"missing fresh-source transport")
-    assert "</head>" in text,(page.name,"missing head")
-    assert text.count("js/sli-live-data.js")==1,(page.name,"duplicate live data loader")
+    body=page.read_text(encoding="utf-8")
+    assert "</head>" in body,(page.name,"missing head")
 live=(root/"js/sli-live-data.js").read_text(encoding="utf-8")
-assert "raw.githubusercontent.com/hananakhmad1991-stack/strategic-latitude-intelligence/main/data/" in live
-assert "cache:'no-store'" in live
-assert "pages_fallback" in live
-assert "window.fetch=function" in live
-assert "method!=='GET'" in live
-assert "url.origin!==location.origin" in live
-index=(root/"index.html").read_text(encoding="utf-8")
-assert "sliAutomationHealthRoot" in index and "initSLIAutomationHealth" in index
-assert (root/"sli-data-automation-center.html").exists()
-healthjs=(root/"js/sli-automation-health-dashboard.js").read_text(encoding="utf-8")
-assert "sliAutomationCenterRoot" in healthjs and "sliAutomationHealthRoot" in healthjs
-assert "curated_snapshot" in healthjs and "automated_numeric" in healthjs
-health=json.loads((root/"data/sli-automation-health.json").read_text(encoding="utf-8"))
-assert health["schema_version"]=="1.0"
-print("PASS:",len(pages),"HTML dashboards with source-JSON live transport and full health control")
+assert "raw.githubusercontent.com" not in live and "github.com" not in live
+assert "window.fetch=function" not in live
+for path in ("js/research-signal-radar.js","js/source-data-bridge.js","js/commodity-market-prices.js","indonesia-macroeconomic-intelligence.html"):
+    body=(root/path).read_text(encoding="utf-8")
+    assert "raw.githubusercontent.com" not in body,path
+home=(root/"index.html").read_text(encoding="utf-8")
+assert "sliAutomationHealthRoot" not in home
+assert "initSLIAutomationHealth" not in home
+assert "sli-data-automation-center.html" not in home
+viewer=(root/"sli-source-viewer.html").read_text(encoding="utf-8")
+assert "Internal JSON keys and record structure are intentionally not displayed" in viewer
+assert "github.com" not in viewer
+assert "github.com" not in (root/"sli-data-automation-center.html").read_text(encoding="utf-8")
+print("PASS: public source transport and operational telemetry separation.")

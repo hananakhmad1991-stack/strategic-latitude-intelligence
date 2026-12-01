@@ -357,7 +357,7 @@ async function init(){
   $('giniNational').textContent=gini?fmt(gini.national.combined,3):'N/A';
   $('giniVintage').textContent=gini?'BPS '+gini.measurement_period+' · released '+gini.published_at:'Gini source unavailable';
   $('projectTotal').textContent=String(registry.records.filter(r=>r.provinces?.length).length)+' / '+registry.records.length;
-  const sources=$('sourceLinks');sources.replaceChildren(makeLink(data.sources.pdrb.url,'BPS expenditure GRDP, 2021–2025 ↗'),makeLink('https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/blob/main/data/sli-project-registry.json','SLI curated project register ↗'),makeLink(gini?.sources?.[0]?.url,'BPS March 2026 Gini provincial data ↗'));
+  const sources=$('sourceLinks');sources.replaceChildren(makeLink(data.sources.pdrb.url,'BPS expenditure GRDP, 2021–2025 ↗'),makeLink('./sli-source-viewer.html?dataset=sli-project-registry.json','SLI curated project register ↗'),makeLink(gini?.sources?.[0]?.url,'BPS March 2026 Gini provincial data ↗'));
   const note=$('sourceDates');note.textContent='BPS release: '+data.sources.pdrb.released+' · 2025 provincial values preliminary · registry as of: '+registry.as_of+' · Gini: '+(gini?gini.measurement_period+' released '+gini.published_at:'source unavailable')+' · datasets are different periods and not synchronized. Regional policy and project execution require independent verification.';
   $('status').textContent='Source-linked screening ready. 2025 economic fit scoring is unchanged; '+(gini?'BPS March 2026 expenditure Gini is now integrated as independent socioeconomic context.':'Gini context unavailable; no values imputed.')+' Stress calculations are hypothetical, not forecasts.';
   recompute();

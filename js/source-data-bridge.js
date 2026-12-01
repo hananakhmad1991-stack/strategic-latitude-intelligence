@@ -4,7 +4,7 @@
 (function(){
 "use strict";
 const DATA="data/cross-source-policy-2026.json";
-const RAW="https://raw.githubusercontent.com/hananakhmad1991-stack/strategic-latitude-intelligence/main/data/cross-source-policy-2026.json";
+const RAW=DATA;
 const headings={
  investment:["Investment Realization & Strategic Capital Context","Realisasi Investasi & Konteks Modal Strategis"],
  energy:["Energy Security · Indonesian and World Benchmarks","Ketahanan Energi · Tolok Ukur Indonesia & Global"],
