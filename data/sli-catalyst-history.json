@@ -1,18 +1,40 @@
 {
   "schema_version": "sli-catalyst-history-v2",
   "initialized_at_utc": "2026-10-20T06:07:40.191861Z",
-  "published_at_utc": "2026-12-04T19:04:04.838Z",
+  "published_at_utc": "2026-12-04T19:46:21.652Z",
   "provenance_policy": "Shared Git-versioned SLI index deltas. News is publisher-attributed, project/regulation events are changes to the SLI index only. Not independently verified factual changes, firm exposure, or trading alerts.",
   "retention_days": 365,
   "source_snapshots": {
-    "news": "2026-12-04T19:04:04.733139Z",
+    "news": "2026-12-04T19:46:21.545289Z",
     "projects": "2026-10-15",
     "regulations": "2026-10-20",
     "issuers": "2026-10-22",
     "participations": "2026-10-20"
   },
-  "count": 1734,
+  "count": 1735,
   "events": [
+    {
+      "id": "sli-catalyst-fe9dfe5652dafc51dc",
+      "kind": "news_indexed",
+      "title": "Bioetanol Diklaim Bisa Hentikan Impor BBM, Mungkinkah Harga Bensin Ikut Turun? - Kompas.com",
+      "detected_at_utc": "2026-12-04T19:46:21.652Z",
+      "source_at_utc": "2026-12-04T12:30:00Z",
+      "date_type": "publisher_publication_date",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcEVBYnBHM0NYd09YbjNIOGFEdV9YbFUteVJnOW45SXJtVXNydUt0eXJuWnhFS2hHYURCdjlWaG5OdzlqTWJLenhfdWNnVnQ5enFqQUY5bk9uSW05ZlhEVk4yYTFkeEt5X0xRWTlyN0hLQ0FDMXZHaWIxaEtRLXVnN2FEaDYzUS1pZTVqeE1yWGRreDJoTnRFeTlMSnNKMkRjYUVYNEF3d0tvT0ZtWXJOaTBkQlFlRGROaUZiVV9WVlpTemNhNVVRRlBtbWdzUdIBwgFBVV95cUxPcXlsSWVLd3NGSjJHUllFUWh1VVNxbmZvbjBhR0tMTmo0UVVQclNXQXBOZ2dnX1JOeHpHNmktVW1SRDJJVjE5d3NtNTVqc1lnRG9MQURqVVV6OU1ZVkRLQmpsTl9xOF8zbU9ZVVJuNWN1ZDdvMFN0YmVQU2ZFb3F1NnJWX3F3SDVOZUx2bmRSMUFwdHc1VV9VV3Y0cGdpdmNjcThOYVUwRGNUMndKTTZDWWFBa0lSamRWenpzV0VlZjZ1UQ?oc=5",
+      "publisher": "Kompas.com",
+      "sector": "energy",
+      "summary": "Publisher/index metadata only; full article and claims not independently verified.",
+      "project_id": null,
+      "regulation_id": null,
+      "previous": null,
+      "current": null,
+      "provinces": [],
+      "region": "",
+      "ticker_links": [],
+      "evidence_status": "index_change_candidate_not_independently_verified",
+      "impact_status": "not_assessed",
+      "source_count": 1
+    },
     {
       "id": "sli-catalyst-f57efdf7e8a24c971b",
       "kind": "news_indexed",
