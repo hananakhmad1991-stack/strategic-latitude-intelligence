@@ -1,22 +1,22 @@
 {
-  "assessment_date_wib": "2026-12-03",
-  "generated_at_utc": "2026-12-03T00:56:16.806661+00:00",
+  "assessment_date_wib": "2026-12-04",
+  "generated_at_utc": "2026-12-04T03:29:15.010958+00:00",
   "headline": "Indonesia Energy Security — Daily Overall Assessment",
   "status": "Automated evidence-led interpretation; news leads unverified, no LLM article-body verification",
   "method": "Deterministic editorial transmission framework sourced from dated official baselines and qualified, attributed public headline leads.",
   "baseline_fingerprint": "94f8dc22a6db81a51b3366afa1c11ab1f01ce7eda5279eacfb90edc071bf0839",
   "baseline_changed_since_previous": false,
-  "news_new_since_previous": 2,
-  "news_note": "2 newly identified attributed headline leads across the seven findings. At least one monitoring feed is delayed or unavailable.",
+  "news_new_since_previous": 1,
+  "news_note": "1 newly identified attributed headline leads across the seven findings. At least one monitoring feed is delayed or unavailable.",
   "news_freshness": {
     "domestic": {
-      "source_checked_at_utc": "2026-12-02T03:08:48.275258+00:00",
-      "age_hours_at_generation": 21.8,
+      "source_checked_at_utc": "2026-12-03T02:43:30.204175+00:00",
+      "age_hours_at_generation": 24.8,
       "usable": false
     },
     "geopolitical": {
-      "source_checked_at_utc": "2026-12-02T16:06:20.071571+00:00",
-      "age_hours_at_generation": 8.8,
+      "source_checked_at_utc": "2026-12-03T18:09:28.929282+00:00",
+      "age_hours_at_generation": 9.3,
       "usable": true
     }
   },
@@ -25,7 +25,7 @@
       "id": "oil-gas",
       "heading": "01 · Oil & Gas Supply Resilience",
       "finding": "Indonesia's reported oil-field output averaged 581 thousand barrels/day in 2025, while gross gas production was 6,789 MMSCFD in 2025. Proved reserves reported for 2025 were 2.326 billion barrels of oil and 34.78 TSCF of gas. These are different stock and flow measures. For 2026, the BPH Migas Pertalite quota was 29.27 million kL and the subsidized diesel quota was 18.64 million kL (annual allocations, not observed October deliveries).",
-      "daily_signal": "No qualified recent headline was selected for this theme in the available feed. This is a monitoring-coverage statement, not evidence that no event occurred. Assess regional stocks, last-mile fuel delivery and physical gas flows before attributing a supply problem to domestic crude production.",
+      "daily_signal": "Newly identified attributed headline (Reuters, 03 Dec 2026 20:01 WIB): COMMENTARY: Asia's LNG imports set for 2026 drop as Iran conflict bites - Reuters. Analytical test: Assess regional stocks, last-mile fuel delivery and physical gas flows before attributing a supply problem to domestic crude production. The headline is not independently verified evidence of operational impact.",
       "implication": "Sustained supply resilience depends on replacement discoveries, operational delivery and refinery import needs. Regional fuel-availability headlines may point to distribution issues rather than changes in national production; LNG headlines do not prove Indonesian gas outages.",
       "verification_priority": "Monitor SKK Migas and ESDM revisions to actual output, domestic gas allocation, proved reserves and Pertamina/BPH Migas supply status.",
       "baseline_sources": [
@@ -42,13 +42,24 @@
           "published_at_utc": null
         }
       ],
-      "recent_news_leads": []
+      "recent_news_leads": [
+        {
+          "title": "COMMENTARY: Asia's LNG imports set for 2026 drop as Iran conflict bites - Reuters",
+          "publisher": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGJHY1ZESWZHOWFsVzVsQlVkM2k1UzAxUVJoeUxoNVFxVmpQSnBaOXQ2OHJobGJVTm9OTm9ablI0eTcyU0JrVUE4SUhkV09pQnowbFpvQWpDYkw0U0xLUFZ3QTZIVzYzUks4aG5MSlpNTjVTSS05UUV2dGZoVGFURVF0cF96cmZNcGw1ZUd5ZVJXUzFETXY3YzVKU01GeUlXM1c2cXhrZnI4NUVHTXhKbng4SmhSckVySnU3MA?oc=5",
+          "published_at_utc": "2026-12-03T13:01:29+00:00",
+          "category": "Asian LNG and gas",
+          "topic_id": "lng_asia",
+          "kind": "attributed news headline, not independently verified",
+          "new_since_previous": true
+        }
+      ]
     },
     {
       "id": "geopolitics",
       "heading": "02 · External Price & Maritime Exposure",
       "finding": "International oil, LNG and shipping shocks remain transmission risks for Indonesia's imported petroleum and energy-intensive industry. As of September 2026, combined energy subsidies AND compensation paid amounted to Rp376.8 trillion; this is not direct subsidies alone. The 1 October 2026 Pertalite reference price was Rp10,000/litre, not a live pump quote. Reported shipping headlines alone do not prove lost physical supply.",
-      "daily_signal": "Newly identified attributed headline (Reuters, 02 Dec 2026 19:53 WIB): Gulf oil exports edge down in November as ship attacks stay near record high - Reuters. Analytical test: Confirm actual tanker passages, freight/war-risk rates and oil or LNG loading volumes before treating shipping headlines as a physical supply loss. The headline is not independently verified evidence of operational impact.",
+      "daily_signal": "Previously monitored attributed headline (Reuters, 03 Dec 2026 01:37 WIB): Gulf oil exports edge down in November as ship attacks stay near record high - Reuters. Analytical test: Confirm actual tanker passages, freight/war-risk rates and oil or LNG loading volumes before treating shipping headlines as a physical supply loss. The headline is not independently verified evidence of operational impact.",
       "implication": "A verified production outage or material shipping rerouting could affect crude and product prices, freight, insurance, the rupiah and the Indonesian Crude Price (ICP). A reported attack alone does not prove that Hormuz or Bab el-Mandeb has closed.",
       "verification_priority": "Check vessel traffic, insured voyages, refinery throughput, dated price observations and official statements before classifying an event as a supply disruption.",
       "baseline_sources": [
@@ -82,11 +93,11 @@
           "title": "Gulf oil exports edge down in November as ship attacks stay near record high - Reuters",
           "publisher": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY1ZCTnhCbGRFOGljUWhYSXFtOHA1cXY0X2Q5QkNuVmJlamtJcmJ5UG5xZlVxTjdzTUFSWWQwNjdOMUxxWm92VDFNQ0dCa0h0dGU2LUhuQzhfbWt4OFNvX0ExcGc5WGxybDhMM1hNVGNxX2hVM1R0Tnl3RWIyUDVLX09YN3RGa1I0MllkaVJ0R3lvazMyb1lUN3k5VTRGSVVXU0g5SFUteTYwUlR0eUtBMXpvMXliaDB5VWRzejJnZw?oc=5",
-          "published_at_utc": "2026-12-02T12:53:15+00:00",
+          "published_at_utc": "2026-12-02T18:37:36+00:00",
           "category": "Hormuz and Gulf energy",
           "topic_id": "oil_shipping",
           "kind": "attributed news headline, not independently verified",
-          "new_since_previous": true
+          "new_since_previous": false
         }
       ]
     },
@@ -94,7 +105,7 @@
       "id": "coal",
       "heading": "03 · Coal Production, DMO & Exports",
       "finding": "The Ditjen Minerba 2025 dataset reports coal production of 817.48 million tonnes, with 246.88 million tonnes of DMO use in 2025 (provisional). Other ESDM releases use different reporting vintages, so the figures should not be mechanically reconciled into a national supply balance.",
-      "daily_signal": "Newly identified attributed headline (ANTARA Foto, 01 Dec 2026 16:24 WIB): Increase in coal export value from January to October 2026 - ANTARA Foto. Analytical test: Check whether the reported development changes Indonesian export volumes, DMO allocations or effective coal reference prices; foreign policy news does not directly establish a domestic outage. The headline is not independently verified evidence of operational impact.",
+      "daily_signal": "Previously monitored attributed headline (ANTARA Foto, 01 Dec 2026 16:24 WIB): Increase in coal export value from January to October 2026 - ANTARA Foto. Analytical test: Check whether the reported development changes Indonesian export volumes, DMO allocations or effective coal reference prices; foreign policy news does not directly establish a domestic outage. The headline is not independently verified evidence of operational impact.",
       "implication": "The strategic tension is maintaining reliable domestic coal supply while assessing changes in export demand, regulated reference prices, and longer-run coal transition pressure.",
       "verification_priority": "Reconcile Minerba, HEESI, PLN deliveries and customs exports for identical reporting periods; confirm effective dates of any new coal rule.",
       "baseline_sources": [
@@ -120,7 +131,7 @@
           "category": "Global coal and energy policy",
           "topic_id": "coal_markets",
           "kind": "attributed news headline, not independently verified",
-          "new_since_previous": true
+          "new_since_previous": false
         }
       ]
     },
