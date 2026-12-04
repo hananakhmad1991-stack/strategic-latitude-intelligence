@@ -1,18 +1,40 @@
 {
   "schema_version": "sli-catalyst-history-v2",
   "initialized_at_utc": "2026-10-20T06:07:40.191861Z",
-  "published_at_utc": "2026-12-04T08:06:44.133Z",
+  "published_at_utc": "2026-12-04T08:08:46.075Z",
   "provenance_policy": "Shared Git-versioned SLI index deltas. News is publisher-attributed, project/regulation events are changes to the SLI index only. Not independently verified factual changes, firm exposure, or trading alerts.",
   "retention_days": 365,
   "source_snapshots": {
-    "news": "2026-12-04T08:06:44.008249Z",
+    "news": "2026-12-04T08:08:45.975431Z",
     "projects": "2026-10-15",
     "regulations": "2026-10-20",
     "issuers": "2026-10-22",
     "participations": "2026-10-20"
   },
-  "count": 1655,
+  "count": 1656,
   "events": [
+    {
+      "id": "sli-catalyst-f6f4f21f44d4f9ae26",
+      "kind": "news_indexed",
+      "title": "Temukan Cadangan Logam Tanah Jarang Lebih dari USD200 Miliar, Indonesia Bidik Kekuatan Industri Global - Kementerian ESDM",
+      "detected_at_utc": "2026-12-04T08:08:46.075Z",
+      "source_at_utc": "2026-12-03T14:33:20Z",
+      "date_type": "publisher_publication_date",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONVV4Q0ZoLW5XU1NlRDRtLTFnQ2ZaeWZaNzBfc3FQUEVCTjNEczVPcFYtWWdrTU1iblhKY2p5dF9peE9JcnNkM2I5MUFwUDA4cDJ5cS1RbHZrbU1kclY5dUFxY2RRazEtT3FoZWlQSkFFUUVKSTZaRk1ldE9sc0N5VEFZb1JXeWF5YkNRUWVBcUlUa1hBc0lBdkJLdzdMVG4yQ1hSRmFqb0Rvc3RBVVV1dEtYZDU0TlFfZGIzTFgxMXpXaVZINTdfNnpfcHJMdHAwOU5oTFRpM1dhd251SGFlQ0RuM1Jkem9H?oc=5",
+      "publisher": "Kementerian ESDM",
+      "sector": "energy",
+      "summary": "Publisher/index metadata only; full article and claims not independently verified.",
+      "project_id": null,
+      "regulation_id": null,
+      "previous": null,
+      "current": null,
+      "provinces": [],
+      "region": "",
+      "ticker_links": [],
+      "evidence_status": "index_change_candidate_not_independently_verified",
+      "impact_status": "not_assessed",
+      "source_count": 1
+    },
     {
       "id": "sli-catalyst-99e7e6a9d9482e2217",
       "kind": "news_indexed",
