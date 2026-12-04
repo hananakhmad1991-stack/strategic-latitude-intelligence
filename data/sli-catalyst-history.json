@@ -1,18 +1,40 @@
 {
   "schema_version": "sli-catalyst-history-v2",
   "initialized_at_utc": "2026-10-20T06:07:40.191861Z",
-  "published_at_utc": "2026-12-04T15:20:00.453Z",
+  "published_at_utc": "2026-12-04T19:04:04.838Z",
   "provenance_policy": "Shared Git-versioned SLI index deltas. News is publisher-attributed, project/regulation events are changes to the SLI index only. Not independently verified factual changes, firm exposure, or trading alerts.",
   "retention_days": 365,
   "source_snapshots": {
-    "news": "2026-12-04T15:20:00.358980Z",
+    "news": "2026-12-04T19:04:04.733139Z",
     "projects": "2026-10-15",
     "regulations": "2026-10-20",
     "issuers": "2026-10-22",
     "participations": "2026-10-20"
   },
-  "count": 1733,
+  "count": 1734,
   "events": [
+    {
+      "id": "sli-catalyst-f57efdf7e8a24c971b",
+      "kind": "news_indexed",
+      "title": "Shipping Mideast Crude: What's the Real Cost? - Energy Intelligence",
+      "detected_at_utc": "2026-12-04T19:04:04.838Z",
+      "source_at_utc": "2026-12-03T22:39:02Z",
+      "date_type": "first_seen_in_monitor",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xcTNtTlNKMkdDLVBDSXNOTnBQVGxONFV2TmIxc1BPajFHRkpxQXpXMEUxRDdPLWxYOTBXLVkzTDFrU3dCSy02cWJma1dKNW1KM1MydWg5NlV4cy1jWGwwN0hpcXR5X0huWW1DN2luaE0yQQ?oc=5",
+      "publisher": "Energy Intelligence",
+      "sector": "energy",
+      "summary": "Publisher/index metadata only; full article and claims not independently verified.",
+      "project_id": null,
+      "regulation_id": null,
+      "previous": null,
+      "current": null,
+      "provinces": [],
+      "region": "",
+      "ticker_links": [],
+      "evidence_status": "index_change_candidate_not_independently_verified",
+      "impact_status": "not_assessed",
+      "source_count": 1
+    },
     {
       "id": "sli-catalyst-665801ea9697c0d6a4",
       "kind": "news_indexed",
