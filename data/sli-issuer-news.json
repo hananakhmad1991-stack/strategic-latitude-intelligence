@@ -1,7 +1,7 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-04T14:42:04.329375Z",
-  "status": "partial",
+  "updated_at_utc": "2026-12-04T22:27:44.555831Z",
+  "status": "ok",
   "covered_tickers": [
     "MEDC",
     "PGAS",
@@ -36,11 +36,75 @@
     "INTP",
     "INKP"
   ],
-  "scanned_feeds": 27,
+  "scanned_feeds": 32,
   "requested_feeds": 32,
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_479a6f77deb0aad69945bc",
+      "title": "Saham SMGR Menguat 13 Persen di Tengah Pemulihan Industri Semen - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KaURRcmhiTERZX1pqeTdVWmVFbGZjaUttLXJQSUpXa2ZEWFRIV20yZUQ4Qy1WYmxMbXRzRXBobHZfVW91SEl4MEtsdGtMbnhITVVz?oc=5",
+      "publisher": "شبكة تواصل الإخبارية",
+      "published_at_utc": "2026-12-04T15:58:56Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMGR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_0b7dd238561c4801702ed5",
+      "title": "Investor Asing Akumulasi Saham SMGR dan Dorong Prospek 2027 - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZX01GWVJlZ1pJeHJ2RDVaV2REdlpGSS1tRmE0Z1hBYWJCVERUUzI1UmRtcUNQM1Q2SUQzVDNRWlB2UVRYVDVzaTVqYTAxbFFGT2xKRmRHRjNnSTMyVTdOaWpUZHFPRWJjSGFuMQ?oc=5",
+      "publisher": "Demokratis.co.id",
+      "published_at_utc": "2026-12-04T15:56:54Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMGR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_37a6be98b53e2d21e6ffa2",
+      "title": "Pemulihan Industri Semen Mulai Terlihat, Bagaimana Prospek Saham SMGR? - kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeXBRYXE3RFV6S0E1Wlh1bnFxd1JrbnFFZzA1dFNOeWo3Zzh1R1R1cEVReklQYUxIdU9PVTVwOVN6Zl9yWHplYlBzYnhKdFViWVgwZ0txVzFVZkZNQTdSbmJqVVdndnVmcG9RRlRYdmVJWk9ONTJzM1FlVFZyVk9PcHRmTWlVZGE4M3A3V0F3M2NoUE1YM1NpSktfekVXWkJnVVhLWXJzSdIBnwFBVV95cUxQd2hXMTVIbGszWS02NDNVUzBaeUpyUWR2TjRxODJ4ZVFiS3N1X3J5dzRLeU9jZzF2akJXbmp5RGJkcFNzRjdRRzJWaGY2VG9PWEFHaGJSN3RyLUhLU2t6SWJBR2pTY3ZzZDgzZUdvNmdzMnYwbEtRaTZ4YVVBVEZKMXZHWjhtSDNJc0hRdlNEek9qc2J3MXFDNjZsU0NBNDQ?oc=5",
+      "publisher": "kontan.co.id",
+      "published_at_utc": "2026-12-04T15:51:28Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMGR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_34dfa5e9605dbb9a77a43f",
+      "title": "SMGR Naik 13,06% Sebulan, Efisiensi Utang Jadi Katalis - feedberry.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZERHdER2TERIb1RNS1dpeDVPbTl4b2ZfeGs2VUN4V3VjUzVOY0RtZkM2MmVMVG1hbEdpRWVVZ2ZmNHF1NjhXUHo0QTlMdGZYYW9vVFhqRVNZQkNTV3YwRVpreDVLU2hQY1ZZYV9UeEM0QmJjY3NnSHY3VDNHbXd5NE9NX3NnZTBG?oc=5",
+      "publisher": "feedberry.com",
+      "published_at_utc": "2026-12-04T15:51:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMGR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_050c01982a7873a695d579",
       "title": "IHSG Fluktuatif: Turun Tipis 0,05%, Saham AADI Jadi Pemberat - Bloomberg Technoz",
@@ -52,6 +116,23 @@
         "AADI"
       ],
       "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_f64c6371bf9f9cae162dad",
+      "title": "IHSG Terkoreksi Hari Ini (3/12), AMMN, AADI hingga MDKA Tertekan - Data Indonesia.id",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUVnVTVCWlVXbzZJSnYwY2RuQ0o3WEZnSGlobm1xRTlqcllUT1hob0w5d0VpaFNYbXI4OHBSbkhLQ2dha2JELUpkenhtanRPTUdqWnNJelRJSEd1QTBhbWlWUlloQUhWNVVVM2pXaDJYM1J2bnJCd0JMdExWb1V3Y080VkY2VW5uYk93TEZWUV9vWVlRRkYxVXFnSzZ6aG5Bd3RvTGF3?oc=5",
+      "publisher": "Data Indonesia.id",
+      "published_at_utc": "2026-12-04T11:47:58Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "AMMN",
+        "MDKA"
+      ],
+      "sector": "minerals",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -138,6 +219,54 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_ed6b4c98b50c474730ed42",
+      "title": "Panen Cuan! 5 Saham ADRO UNVR BNGA DVLA BLES Bagi Dividen, Cek jadwal Cum Date - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMT2tpY2dnOEJ5TUNhUlREajQtVmx3VWpIT2gzdWlzYXAwcHZaX0oyMHdHSFZ4NmU0U0drS0hnNTlLalJoSDc0RFRoc2xQeEQyV21DcXVkS3JEaU5Ca2pZdzI3OHJwQQ?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2026-12-04T08:13:02Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_9860205952df2ea2aa3e27",
+      "title": "Asing Ramai-ramai Jual Saham BUMI, AMMN, dan BRMS di Sesi I - Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0RDVWlUb21jV2oxUmdVSGNQNWx2cmZ1RGZlRjU4M0FBaUlxdi01QWhiaHRjNmlPaE5JSjN2enNHTV84ZWU4T1cxV2d3UnpwZG9PaGx6YXhXOVBSYjJTNlRRQmNWRnBQZ09XQWtkUGVGbGxyQjUyOHY4dXcySXBBcXFyUGZXZmFVc05FX0dSRU9rUFFkcGJBWFp2RUxfU05IZDNtOHNTa2dHeG40?oc=5",
+      "publisher": "Kompas.com",
+      "published_at_utc": "2026-12-04T06:23:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "AMMN"
+      ],
+      "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_bc365c7f1da5d003fe6962",
+      "title": "5 Emiten Tebar Dividen Interim Desember 2026, ADRO Paling Jumbo - Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTFlkOVFGZ1gwLUNFMHRFZE1mOFdYVkljbVZIVU5FYTZzSnNxMGlNQ3pfd2dJZExxTkVpdXZSamhHNk84enQ4dVpPTW10UjlnMlVEMGFDbkJXcWQtYTQ5SmJfRDBxVEVET1I0eTZGbk9xSWZMdFZwZ21XZHVzdnRnQW1IMzhyUmNYeWRqMzdkU2VsUUw1RmJ3X3JlMnFWdkw4OE5fZlVnQVFCYWdaOWxPcEFoSnVjSE5kTFlaQkZ3OA?oc=5",
+      "publisher": "Kompas.com",
+      "published_at_utc": "2026-12-04T06:14:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_c25cef52b08ae44a34ff01",
       "title": "IHSG Sesi I Ditutup Turun, Dibebani Saham AMMN Hingga AADI - Kompas.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTGJVUnZZX0NOZTB5TDRYM29pTzFfNHRxM0ptZlFVTjlNNlBEUEdxYk5ySG5GdGN1U21uTHFUSThGQ29YLTRfZXhUaVRUanBSSnk3bElrU011emRBQUtFSWpib21wZDYwaWR6TVVCVlkwNVdKZ2Y5WTI4dDY1RVJUQmZJY0dlYW5kTU40SzMtUTV0WmZMbHRLSFVZZ2dmOHQwTW9aamhDLXJvZDhQ?oc=5",
@@ -145,7 +274,24 @@
       "published_at_utc": "2026-12-04T06:01:00Z",
       "date_type": "rss_pubdate",
       "tickers": [
-        "AADI"
+        "AADI",
+        "AMMN"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_47809fed13dbd9fa6f6202",
+      "title": "Dividen ADRO Naik 40%, Efek Dolar Dongkrak Potensi Yield 8,58 Persen - Emitennews.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSVNWek1Qb25Tb28zOHhmS3gyMmZxWHFCSlpOZXk4amZqNTJ2SkNDNkpUem9JbV9wQkZKMkJRWW9uUkQxb1kwX2JON0R4cXJ3ekVGb2p3LU5rTzVaaEFCTU5ncVlJdzZoVHE0YUExNkR4UEFiSkRwQlB1Nk1oLW1XSWx5MHVOSmY2d2dxdlVHekV2c3NHSkFXTzBHamdqdw?oc=5",
+      "publisher": "Emitennews.com",
+      "published_at_utc": "2026-12-04T05:35:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
       ],
       "sector": "coal",
       "source": "public_google_news_rss",
@@ -1212,6 +1358,7 @@
       "published_at_utc": "2026-12-03T01:52:00Z",
       "date_type": "rss_pubdate",
       "tickers": [
+        "AMMN",
         "ANTM"
       ],
       "sector": "minerals",
@@ -1465,6 +1612,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_796918284e5e5a9b6e2473",
+      "title": "Cetak Kinerja Positif, Simak Prospek Saham ADRO dan ADMR - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LX2tNdWhrbWJMN29xVUc4R3hYZ3hQVDVuWFNiY1pKai16dEMwWnhHV3BLRm5mQ291RlpsRTFKLUxib0kydThLOUhCeEw5eWRjSnpVU3hFMVFNQnkwY2ZrVTVPWlJBUQ?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2026-12-02T16:37:33Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_4ea8508c4491d4c06f5d54",
       "title": "Saratoga Investama borong 65,4 juta saham AADI, kepemilikan jadi 18,6% - IDNFinancials",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHE5YjhvRXg3MUNUYldSZjlXZVR6NWFJNFJXRjBlSTVGNHY0MzVPNzBEY0pIMklaYm9OSDkwN2ZNVHFyYlNZLU1aVmhXV19mcEZaaEpQdkNqZVpuSnlkNGZMTGFKaVZGUDl6WnR1bXBqS0FaWFFOdmFzLVd6VlJlTWhuNGllQ3llck5TSi1QZ0pjQ1JvSFR5MWdQTy1LU2lWSDNSVXZRNEQ4Ul81dlZUZGlB?oc=5",
@@ -1675,6 +1838,22 @@
     {
       "id": "sli_issuer_2416e02099c4a59b92ff9e",
       "title": "Harga Saham ISAT Hari Ini 2 Desember 2026: Stagnan di Rp1.445 - Pintu",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WdHhYSjROS2VrMGt2NE1YdVVBaUI2UVNrbGt1NXlRUzdCTk1jRUc1UW9KRlBZTlVhaDJGcUtxZmpuUGcyX2hTeXVQa0xzU2dZZWd3ZVpHV25jdDlweW5Uakt1Y2s1ZFFl?oc=5",
+      "publisher": "Pintu",
+      "published_at_utc": "2026-12-02T09:23:09Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ISAT"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_e75733c386347d46f86209",
+      "title": "Harga Saham ISAT Hari Ini 4 Desember 2026: Turun 1,38% ke Rp1.430 - Pintu",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WdHhYSjROS2VrMGt2NE1YdVVBaUI2UVNrbGt1NXlRUzdCTk1jRUc1UW9KRlBZTlVhaDJGcUtxZmpuUGcyX2hTeXVQa0xzU2dZZWd3ZVpHV25jdDlweW5Uakt1Y2s1ZFFl?oc=5",
       "publisher": "Pintu",
       "published_at_utc": "2026-12-02T09:23:09Z",
@@ -4316,6 +4495,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_0d698cd79bd0d4778a7fcb",
+      "title": "Bareskrim Bidik BREN dan CUAN Usai Tuntaskan Kasus DSSA - Peradaban.id",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jQ0ROLWlvTDFxRzdWUnVhSUM4Qlo5ZkxoQjg5RjR3NXg5YlI5T2U0MHlFNUV2MU5KODVId0dNWHE0bkE4bHB0aU9mNHN2Sl96UVdFNkxVQzdzTWhCRm9qUA?oc=5",
+      "publisher": "Peradaban.id",
+      "published_at_utc": "2026-11-30T09:47:19Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "BREN"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_30f790c18ca5e85113b5e9",
       "title": "GOTO Perkuat Posisi Usai Green SM Keluar dari Bisnis Ojol - ChatNews.id",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11ZlpBM0dNcFd0Q2VPNmZiM0JnYnpCYXBRRzF2ck9tY00wRlhuSEIxcEtLOXdzSnBRdWpyZi1lZEJnWGQ4bi1VaDc1dzlyVFNuNThMNVZSYzk?oc=5",
@@ -4817,6 +5012,22 @@
       "id": "sli_issuer_b13765fa566472a900972d",
       "title": "Foto : IHSG Ditutup Hijau di Sesi I, Ditopang Saham MDKA, TLKM, Hingga AMMN Halaman 1 - Kompas.com",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOTNHY2xYOGhUWDJFOU0wdTZHUklRUjZMb19CWW12czlDbG9nSThMbzRERDQwalowUU1ib01hOVZWQ3VuZXhaQzNIMi04NHh6a2JLRzg3ZEo3RTN3cy02ZHQ1eFpzVi1EM2xXaDJhNlhwVkRKdlJya1hNczlPejFIV3IwZ18ycXItTUxTdERIRmM4ZVJuaGlRTEpxT1B3TEUtT0JEclNPT25tUUpWczllaThhbHFKNFVMd1FOYXZ6eW1TUQ?oc=5",
+      "publisher": "Kompas.com",
+      "published_at_utc": "2026-11-30T06:11:28Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "MDKA"
+      ],
+      "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_8cd9bdac30b03621695d40",
+      "title": "Foto : IHSG Ditutup Hijau di Sesi I, Ditopang Saham MDKA, TLKM, hingga AMMN - Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSXljTHcwSVVzNlFOSHp2dFFzaHBwTjF2MkRYdFdvbGhaWnpWdjJYbUQwVDBFakx4OXZhdzZOVjEwMFhvNDMwWjliQ0ZiLWlsRDdfemNiUlZzODNFSWhEM2NuUlpzZlZqZDJKY1JtbXJpMllPT0hFRHZwczZxQVAzell1WXdON3lZQUJ3SC14dVBaMW9KU29aZzlxd25RVHctRjlGa2dzZFo0cnlBcVdMQy1UVkhLNHk3?oc=5",
       "publisher": "Kompas.com",
       "published_at_utc": "2026-11-30T06:11:28Z",
       "date_type": "rss_pubdate",
@@ -5836,6 +6047,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_960c551aa47f6b921c3523",
+      "title": "Proyeksi Saham ISAT Sepekan (30 November – 4 Desember 2026): Level Kunci dan Skenario - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcFgzSXFsd2xZUTh4Vnh5UDY4N0g2X0JBUkFFLXZFRnhoazVEeW1CVXFZMlJfOEJhNjRUenkyaHZWSjBFMEt4bjJ0b3pRbGdKdGdlbGxPZEt6RXh0cVVNVXZZWFk2aUlqcUpyTVJ1cHNEeGJXVmFSWFEwemNFbGJoVms0c1FxN1VQUEtoZzVFTW5qMXJMS001S3J2cmNIM1NWSEozVjRweW9NaEpHS0hJbVR2Y2NzYkZTUnB1U3dR?oc=5",
+      "publisher": "JournalArta",
+      "published_at_utc": "2026-11-29T05:19:59Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ISAT"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_52beb390bb0ea9b7a2e08f",
       "title": "Paket eSIM Singapura Rp 200.000 Dapat 200 GB, Begini Nasib EXCL, TLKM dan ISAT - kontan.co.id",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRkotZW5DY1JPd1FCb3Vtdk5BeENmeG1IbWQ5UWEyMVJpZTRtamlCVkRsdUhsS19BTFNVMU1DTFpKc3diLVZkV0JwbkFtZDNtMUNlelUzUVdKaVladWhJclRUNlJqNmFFaFNCRmZTQjdpWDRPTlNZd21EYnYzXzRELTFKZGpuazFvLTE3Ym1rWi12RXJxdEVLR0tPMldTT09HQS1jTzFicnVrNnNpbDBCadIBqAFBVV95cUxOWDF5M2hwLU81YmNFV0Fmdk9kemVoczlpbmpkQTk3SS1SejhXQnAtM3pGSWl4emJfY1RmOGdxSFd0U0drVmlyaV9RQ1VIZVZxa2ZIbC1BQ1UycTlFQ3NiRTkwYi03dG55RkZWT2lqWkJlWFZ0S2tEUkVsTjZFOFphT0otWktWOWlyX0xhNEtBY19WUENJUVpUcTFoWHgyc3BfMV9tbnFiMFQ?oc=5",
@@ -5844,6 +6071,22 @@
       "date_type": "rss_pubdate",
       "tickers": [
         "ISAT",
+        "TLKM"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_a09e6f1b4099f9bac401f0",
+      "title": "Paket eSIM Singapura Rp 200.000 Dapat 200 GB, Begini Nasib EXCL, TLKM dan ISAT - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xWTg4b1J2LV82NUxTcmk0RncwYnVMX1JQSFdIVjBqWHlhVGs1Y3p0MDZJWURFeHpKemVxcVRVNVhvWXRwX3otVjNUYmV0Sy1nUTdDZXdud0c4bE1vZEtWR2dDREloUQ?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2026-11-29T04:16:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
         "TLKM"
       ],
       "sector": "technology",
@@ -6974,106 +7217,6 @@
         "TLKM"
       ],
       "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_a7c1d40e25725c39459c55",
-      "title": "IHSG Menguat 0,86 Persen, ISAT GOTO dan DEWA Jadi Sorotan - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnZ0UzaGNOcDdoTVltMF9HLWpnV3pWUFFTRjRHNjhVSWc4YXFVbURPQ0o4a3VSWFB1X2RMalNpeVQ5MkFNZkNHNEo1VGxXYzhzUHA2eEZDeFZhajBiNDB1eG9HYks3czlUenc?oc=5",
-      "publisher": "Demokratis.co.id",
-      "published_at_utc": "2026-11-26T22:23:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO",
-        "ISAT"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_c6d38c1688497c28522cfa",
-      "title": "IHSG Menguat 0,86 Persen, ISAT GOTO dan DEWA Jadi Sorotan - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UT2I3RWN2TW9pZVhOb0ZHXzAzMGFvYS1feXhibEhWd1FCdWU0d3g1OXJJYXYzQXJuMEFocmZ5dWwwME9tY0dDeWNEQnhMVTZxMW9B?oc=5",
-      "publisher": "شبكة تواصل الإخبارية",
-      "published_at_utc": "2026-11-26T22:19:53Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO",
-        "ISAT"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_e0ddc66f42f8254f1fa706",
-      "title": "IHSG Menguat 0,86 Persen, ISAT GOTO dan DEWA Jadi Sorotan - SuaraGarut.ID",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VQ01HWGhQNlRWanNLZXR5Y2JuUExuMjlGUmtOOXhFTzgtU1l4N1NISlMxb2FCS29IT05obVZaRTBNenUwUkVvTFFfRC1ENmJRMnpZdExCaGRIMEU?oc=5",
-      "publisher": "SuaraGarut.ID",
-      "published_at_utc": "2026-11-26T22:19:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_1df3633f08e2f1faa9fe72",
-      "title": "IHSG Menguat, Simak Rekomendasi Saham ISAT, GOTO, dan DEWA untuk Jumat (27/11) - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFlXVVViYm5nR3BlS1FDdnNsVVV1ekJXWUZKbWJQTXpuYmhhYm4zV3dOdFhGTHJvZWdJb0o1Y2JPS2hITDlySFNaRGViNnBsaFMxTDVCNmdKUXFPY1I2bkdOVUJHaVVhMXNKZEhoNFgxbEc1MXg0QlNpR3BDb3RoSk05YzJSNmZwQVViY3F0UWkzaUVuNjBKZ09heThLMHY4amVSQ1BNRTg0eWtS0gGkAUFVX3lxTE5xcDFuNGEzQm1OYXAxbGlYQWxoWmVpME5iUEZJenluTGdLZVY3ckJFZEwwNV84di16a3ZZb0RpRy1UUVlDQTNfQWQ5TUNLSnFaQ2pwUzJNb1F1M1BmVEl2ckh6SzAyR0h6dmFBX3ZlZE5Odzd4bjluTzZhXzJrZVZLSzhWcm1qSTV3WFZLWTZQZmVkZkQ2TjNDY1A0S2JOcDVrSkxT?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-11-26T22:15:01Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO",
-        "ISAT"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_ffad72ea2742f0473f96de",
-      "title": "IHSG Menguat, Simak Rekomendasi Saham ISAT, GOTO, dan DEWA untuk Jumat (27/11) - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JU3FtMEl2enExdVhTLXRPV2xBdTlXXzhvSEt6NExVTkFTZmJEZzlkTTZaSXBrd2dSRUJ5Q25DT0lmSXc3NkdCWjRJVkU5VDZYVXh1WmlFeTBqZUZ1Y1RBNzJuN2wxdw?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-11-26T22:15:01Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO",
-        "ISAT"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_a50edbc2cea34627f60887",
-      "title": "Investor Asing Diam-diam Borong Saham BBCA hingga ANTM - Bloomberg Technoz",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYS13akFYT0FsZTV6RlV3Z3JfR2hyeUhPQmRISEpFc2RXd0Y0Z0tjTmpxcV81UG4yUy0yT3pWQkdITUZSODQzOHN0YlBYMm85N2JLa1ZwQXdsXzAzazhDSC1wbHZ6TUdSb2pUSnltQ3JsdFEwR0REYkhEeEtuU3Vrb0tQak9rVlhMVjNrUkpwdmo1V3R2YXRSUS1RMmxGdTNyOXVueldQVkFvdw?oc=5",
-      "publisher": "Bloomberg Technoz",
-      "published_at_utc": "2026-11-26T22:08:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ANTM"
-      ],
-      "sector": "minerals",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
