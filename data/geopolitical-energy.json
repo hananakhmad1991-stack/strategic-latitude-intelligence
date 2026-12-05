@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-04T19:03:18.380936+00:00",
+  "checked_at_utc": "2026-12-05T01:47:02.127500+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
     {
@@ -37,19 +37,19 @@
       "status": "Unverified aggregated news lead"
     },
     {
-      "topic": "Global crude oil & OPEC supply",
-      "topic_id": "oil_supply",
-      "type": "Oil markets",
+      "topic": "Asian LNG and gas",
+      "topic_id": "lng_asia",
+      "type": "Gas supply",
       "sector": "oil_gas",
       "sector_tags": [
         "oil_gas"
       ],
-      "subsector": "downstream",
-      "title": "Oil falls as market weighs mounting supply and Gulf tanker attacks - CNBC",
-      "publisher": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUxhN1Jsd1h1X1d1Zm5qdGJETHhIQXUwcUloMmx5R210M3BZY1ZHcGtjNDJ2RkljRGhEQVVUa0NUTDFwLUltNzE5NTVqRjhpbkxMaFFvdUdFbmM0TFhsZmRXNHAzZnFMU2ZSakd0M2N4R1I0QmRwdHJuYXJUZnpFYldPSk5wMEpqV1ZZaTVaMXR3ZkpNODdmbmdKQVBjRTMwblBSallTanFEOGhMVFphYtIBtgFBVV95cUxQdlB6d2E5TGNKZ2thWDctN1RrVnp2Z3RxeVo1NHQ4Tkx2amUyNmZzN1BORGlPQ0dscTAzMi1JOWpLQjlYMTBzVDRtWXM3Tm5QRUlVRlVkOTRJbmk5SUJ5azBYVlZYLU1EQ0xqYmkyamVKXzRHSThiMmhiY0J6R2NUdjBJZFpJSXUwWHJHUFhUVmVvMERRWFM1MXhQdXY4eDE4em1WeDYtX25yOVhlYjlOX3VTaThQUQ?oc=5",
-      "indexed_at_utc": "2026-12-03T06:37:31+00:00",
-      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
+      "subsector": "gas_lng",
+      "title": "Edison Yet to Receive LNG Force Majeure Extension From Qatar - Energy Intelligence",
+      "publisher": "Energy Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBRWRDdTdmblk1Rjk0d1pQUzJNQnNJZmlBdVQ3dXdIYmFqczhENzlsdnJDc25PZnFDcGkyYVpsZHQweDRacWc2ekhZRTdxbGlQeFA3R3FXbmYtWVdaYnF4c1E1V1pJVXR4MVlRdWJEQWtsUQ?oc=5",
+      "indexed_at_utc": "2026-12-04T17:47:58+00:00",
+      "impact_pathway": "Gas supply changes -> Asian LNG pricing -> power and industrial costs",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -62,10 +62,27 @@
         "oil_gas"
       ],
       "subsector": "general",
-      "title": "Shipping Mideast Crude: What's the Real Cost? - Energy Intelligence",
-      "publisher": "Energy Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xcTNtTlNKMkdDLVBDSXNOTnBQVGxONFV2TmIxc1BPajFHRkpxQXpXMEUxRDdPLWxYOTBXLVkzTDFrU3dCSy02cWJma1dKNW1KM1MydWg5NlV4cy1jWGwwN0hpcXR5X0huWW1DN2luaE0yQQ?oc=5",
-      "indexed_at_utc": "2026-12-03T22:39:02+00:00",
+      "title": "Oil falls after US employment declines, crude inventories build - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
+      "indexed_at_utc": "2026-12-04T20:16:22+00:00",
+      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Global crude oil & OPEC supply",
+      "topic_id": "oil_supply",
+      "type": "Oil markets",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "downstream",
+      "title": "Oil falls as market weighs mounting supply and Gulf tanker attacks - CNBC",
+      "publisher": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUxhN1Jsd1h1X1d1Zm5qdGJETHhIQXUwcUloMmx5R210M3BZY1ZHcGtjNDJ2RkljRGhEQVVUa0NUTDFwLUltNzE5NTVqRjhpbkxMaFFvdUdFbmM0TFhsZmRXNHAzZnFMU2ZSakd0M2N4R1I0QmRwdHJuYXJUZnpFYldPSk5wMEpqV1ZZaTVaMXR3ZkpNODdmbmdKQVBjRTMwblBSallTanFEOGhMVFphYtIBtgFBVV95cUxQdlB6d2E5TGNKZ2thWDctN1RrVnp2Z3RxeVo1NHQ4Tkx2amUyNmZzN1BORGlPQ0dscTAzMi1JOWpLQjlYMTBzVDRtWXM3Tm5QRUlVRlVkOTRJbmk5SUJ5azBYVlZYLU1EQ0xqYmkyamVKXzRHSThiMmhiY0J6R2NUdjBJZFpJSXUwWHJHUFhUVmVvMERRWFM1MXhQdXY4eDE4em1WeDYtX25yOVhlYjlOX3VTaThQUQ?oc=5",
+      "indexed_at_utc": "2026-12-03T06:37:31+00:00",
       "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -106,7 +123,7 @@
     }
   ],
   "sector_counts": {
-    "oil_gas": 4,
+    "oil_gas": 5,
     "coal": 1,
     "nre": 1,
     "electricity": 0,
