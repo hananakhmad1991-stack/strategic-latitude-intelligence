@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T01:47:02.127500+00:00",
+  "checked_at_utc": "2026-12-05T10:41:24.710499+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
     {
@@ -14,8 +14,42 @@
       "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters",
       "publisher": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5",
-      "indexed_at_utc": "2026-12-03T20:39:48+00:00",
+      "indexed_at_utc": "2026-12-03T20:48:56+00:00",
       "impact_pathway": "Potential shipping disruption -> freight/insurance -> Indonesian fuel import costs",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Middle East energy infrastructure",
+      "topic_id": "oil_supply",
+      "type": "Infrastructure",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "general",
+      "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027 - Bloomberg",
+      "publisher": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDllbWU4ZGRSaDVOSk9MVDJLWVJVVHp4TG5mZkFVZDU3a04weGpWbVd2X2FjZmNRRUxNVnN3bXpzZWpuNTVOYWhRWnpVekdzRjVqaU5hMzZWUGxWM1Z0MDM4WGhzVnVBRG1RWUtUM3RGQWVFZGpoenJSdEpZY05GWEd5Y1RzQ3hNVkkzWXliUXFzS2dZZGF3LUJ6R1JkYmlURTQyTVNPX2Utcjl3?oc=5",
+      "indexed_at_utc": "2026-12-05T08:22:43+00:00",
+      "impact_pathway": "Verified production/export outage -> supply balances -> global crude and ICP exposure",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Asian LNG and gas",
+      "topic_id": "lng_asia",
+      "type": "Gas supply",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "general",
+      "title": "Hormuz disruption to delay Qatar's North Field expansion, minister says - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaG85SGlyZW9WZWpPSDJPb0pYc3VYV1g5LXhVMm5RaHRCdmxEcDkxY3FobW1zdW4yRGV4N1gwbVNScWctNFRPQ1M4eThuQ1ZhSGFjQUV5MjRmMVlUSEViUW9Sa2FybXVBM3dFa20tbjZ4T2VaX3RqTTBnOGVGd1NZcy1EaHdtN2VhajNOa2xLeVRBZldUdTN3R1Z2S1ZqZV9lblk3TmFSYnk3cktkOUtYemROaXU4QVdMQmc?oc=5",
+      "indexed_at_utc": "2026-12-05T10:27:43+00:00",
+      "impact_pathway": "Gas supply changes -> Asian LNG pricing -> power and industrial costs",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -37,23 +71,6 @@
       "status": "Unverified aggregated news lead"
     },
     {
-      "topic": "Asian LNG and gas",
-      "topic_id": "lng_asia",
-      "type": "Gas supply",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "gas_lng",
-      "title": "Edison Yet to Receive LNG Force Majeure Extension From Qatar - Energy Intelligence",
-      "publisher": "Energy Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBRWRDdTdmblk1Rjk0d1pQUzJNQnNJZmlBdVQ3dXdIYmFqczhENzlsdnJDc25PZnFDcGkyYVpsZHQweDRacWc2ekhZRTdxbGlQeFA3R3FXbmYtWVdaYnF4c1E1V1pJVXR4MVlRdWJEQWtsUQ?oc=5",
-      "indexed_at_utc": "2026-12-04T17:47:58+00:00",
-      "impact_pathway": "Gas supply changes -> Asian LNG pricing -> power and industrial costs",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
       "topic": "Global crude oil & OPEC supply",
       "topic_id": "oil_supply",
       "type": "Oil markets",
@@ -62,27 +79,10 @@
         "oil_gas"
       ],
       "subsector": "general",
-      "title": "Oil falls after US employment declines, crude inventories build - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
-      "indexed_at_utc": "2026-12-04T20:16:22+00:00",
-      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Global crude oil & OPEC supply",
-      "topic_id": "oil_supply",
-      "type": "Oil markets",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "downstream",
-      "title": "Oil falls as market weighs mounting supply and Gulf tanker attacks - CNBC",
-      "publisher": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUxhN1Jsd1h1X1d1Zm5qdGJETHhIQXUwcUloMmx5R210M3BZY1ZHcGtjNDJ2RkljRGhEQVVUa0NUTDFwLUltNzE5NTVqRjhpbkxMaFFvdUdFbmM0TFhsZmRXNHAzZnFMU2ZSakd0M2N4R1I0QmRwdHJuYXJUZnpFYldPSk5wMEpqV1ZZaTVaMXR3ZkpNODdmbmdKQVBjRTMwblBSallTanFEOGhMVFphYtIBtgFBVV95cUxQdlB6d2E5TGNKZ2thWDctN1RrVnp2Z3RxeVo1NHQ4Tkx2amUyNmZzN1BORGlPQ0dscTAzMi1JOWpLQjlYMTBzVDRtWXM3Tm5QRUlVRlVkOTRJbmk5SUJ5azBYVlZYLU1EQ0xqYmkyamVKXzRHSThiMmhiY0J6R2NUdjBJZFpJSXUwWHJHUFhUVmVvMERRWFM1MXhQdXY4eDE4em1WeDYtX25yOVhlYjlOX3VTaThQUQ?oc=5",
-      "indexed_at_utc": "2026-12-03T06:37:31+00:00",
+      "title": "Latin American heavy crude discounts widen in Nov despite tighter supply - S&P Global",
+      "publisher": "S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRFI5b0VnYXFVWk5FTUF3cDlEaGNSMWJ5QkI3OVBXckxpcmNIenJtQkNCMkxiWlphUEkxYnJqbG9FWGFTekNORnBLQm1pXzFkdUc4WkkwTVU4UTRwcV9SemF3SWRhWkd6V3hFaFRqNmdNd0pDTHh0eGY5bFduMU5tRV9TRmVtVTFiS0lqQWx3YlBPNnBUUVJ6eHdBbVFqd19ZYTdXeFgyY21DaEk5b3l5NlV3SDdDdFM2Mjd4OXpxOHZtYy1vR0FRcFNKak4xMEg0a0dxQ0FPdmhFS2tEZHJPMVBIbFc?oc=5",
+      "indexed_at_utc": "2026-12-04T22:47:39+00:00",
       "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
