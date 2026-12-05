@@ -1,22 +1,22 @@
 {
-  "assessment_date_wib": "2026-12-04",
-  "generated_at_utc": "2026-12-04T03:29:15.010958+00:00",
+  "assessment_date_wib": "2026-12-05",
+  "generated_at_utc": "2026-12-05T11:03:07.327302+00:00",
   "headline": "Indonesia Energy Security — Daily Overall Assessment",
   "status": "Automated evidence-led interpretation; news leads unverified, no LLM article-body verification",
   "method": "Deterministic editorial transmission framework sourced from dated official baselines and qualified, attributed public headline leads.",
   "baseline_fingerprint": "94f8dc22a6db81a51b3366afa1c11ab1f01ce7eda5279eacfb90edc071bf0839",
   "baseline_changed_since_previous": false,
-  "news_new_since_previous": 1,
-  "news_note": "1 newly identified attributed headline leads across the seven findings. At least one monitoring feed is delayed or unavailable.",
+  "news_new_since_previous": 6,
+  "news_note": "6 newly identified attributed headline leads across the seven findings.",
   "news_freshness": {
     "domestic": {
-      "source_checked_at_utc": "2026-12-03T02:43:30.204175+00:00",
-      "age_hours_at_generation": 24.8,
-      "usable": false
+      "source_checked_at_utc": "2026-12-05T08:05:49.805453+00:00",
+      "age_hours_at_generation": 3.0,
+      "usable": true
     },
     "geopolitical": {
-      "source_checked_at_utc": "2026-12-03T18:09:28.929282+00:00",
-      "age_hours_at_generation": 9.3,
+      "source_checked_at_utc": "2026-12-05T10:41:24.710499+00:00",
+      "age_hours_at_generation": 0.4,
       "usable": true
     }
   },
@@ -25,7 +25,7 @@
       "id": "oil-gas",
       "heading": "01 · Oil & Gas Supply Resilience",
       "finding": "Indonesia's reported oil-field output averaged 581 thousand barrels/day in 2025, while gross gas production was 6,789 MMSCFD in 2025. Proved reserves reported for 2025 were 2.326 billion barrels of oil and 34.78 TSCF of gas. These are different stock and flow measures. For 2026, the BPH Migas Pertalite quota was 29.27 million kL and the subsidized diesel quota was 18.64 million kL (annual allocations, not observed October deliveries).",
-      "daily_signal": "Newly identified attributed headline (Reuters, 03 Dec 2026 20:01 WIB): COMMENTARY: Asia's LNG imports set for 2026 drop as Iran conflict bites - Reuters. Analytical test: Assess regional stocks, last-mile fuel delivery and physical gas flows before attributing a supply problem to domestic crude production. The headline is not independently verified evidence of operational impact.",
+      "daily_signal": "Newly identified attributed headline (CNN Indonesia, 04 Dec 2026 19:53 WIB): Pertamina Siapkan Pasokan BBM untuk Nataru 2026/2027 - CNN Indonesia. Analytical test: Assess regional stocks, last-mile fuel delivery and physical gas flows before attributing a supply problem to domestic crude production. The headline is not independently verified evidence of operational impact.",
       "implication": "Sustained supply resilience depends on replacement discoveries, operational delivery and refinery import needs. Regional fuel-availability headlines may point to distribution issues rather than changes in national production; LNG headlines do not prove Indonesian gas outages.",
       "verification_priority": "Monitor SKK Migas and ESDM revisions to actual output, domestic gas allocation, proved reserves and Pertamina/BPH Migas supply status.",
       "baseline_sources": [
@@ -44,6 +44,16 @@
       ],
       "recent_news_leads": [
         {
+          "title": "Pertamina Siapkan Pasokan BBM untuk Nataru 2026/2027 - CNN Indonesia",
+          "publisher": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWlrN19hWndib1RsdmRiTVF2ek5FeXYxVWpGd2dobVhFVmtfRlV2U0xic2xSNU13ekloSFNYMTVpQm9meFNPM3p0U0tNbzFpVGR6WmFxeVZMdmZNSXNUUFlPOHVBbDk4amZxNDNQcnBmZ19uU2NWZkhfMXlmTVNWb2Rob1VGN1JjN1dxWXdiSE5NbzY2cU5IQjF3dVNobk0xYjZXMkZ5SzNZVF9zYlEyUE81YU4zZ9IBuwFBVV95cUxOdkMyZmJyVnpxNWJBTEs4Njc5SkNxc3gwdnY2TllZZTF0eUY4X3MwMGN0dE5iZ3Y0ZWxqTzNjREtHUVVnQVZIaWVGbE95X2ZITTFfalRuZUhkaVZEVHdpQkZHWmg1aXNjTmZISnF3WklvR2dIZkpFQTFIaGp0LWVqTlVoVWpDZDJnai1CV1ZuNkU4Z2owdlZhUENPaG1xTE5ncHd4bWtPeXZJM1lMdm9heUJJUG9RSXFzdmw4?oc=5",
+          "published_at_utc": "2026-12-04T12:53:50+00:00",
+          "category": "Fuel and LPG availability",
+          "topic_id": "fuel",
+          "kind": "attributed news headline, not independently verified",
+          "new_since_previous": true
+        },
+        {
           "title": "COMMENTARY: Asia's LNG imports set for 2026 drop as Iran conflict bites - Reuters",
           "publisher": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGJHY1ZESWZHOWFsVzVsQlVkM2k1UzAxUVJoeUxoNVFxVmpQSnBaOXQ2OHJobGJVTm9OTm9ablI0eTcyU0JrVUE4SUhkV09pQnowbFpvQWpDYkw0U0xLUFZ3QTZIVzYzUks4aG5MSlpNTjVTSS05UUV2dGZoVGFURVF0cF96cmZNcGw1ZUd5ZVJXUzFETXY3YzVKU01GeUlXM1c2cXhrZnI4NUVHTXhKbng4SmhSckVySnU3MA?oc=5",
@@ -51,7 +61,7 @@
           "category": "Asian LNG and gas",
           "topic_id": "lng_asia",
           "kind": "attributed news headline, not independently verified",
-          "new_since_previous": true
+          "new_since_previous": false
         }
       ]
     },
@@ -59,7 +69,7 @@
       "id": "geopolitics",
       "heading": "02 · External Price & Maritime Exposure",
       "finding": "International oil, LNG and shipping shocks remain transmission risks for Indonesia's imported petroleum and energy-intensive industry. As of September 2026, combined energy subsidies AND compensation paid amounted to Rp376.8 trillion; this is not direct subsidies alone. The 1 October 2026 Pertalite reference price was Rp10,000/litre, not a live pump quote. Reported shipping headlines alone do not prove lost physical supply.",
-      "daily_signal": "Previously monitored attributed headline (Reuters, 03 Dec 2026 01:37 WIB): Gulf oil exports edge down in November as ship attacks stay near record high - Reuters. Analytical test: Confirm actual tanker passages, freight/war-risk rates and oil or LNG loading volumes before treating shipping headlines as a physical supply loss. The headline is not independently verified evidence of operational impact.",
+      "daily_signal": "Newly identified attributed headline (Reuters, 04 Dec 2026 03:48 WIB): Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters. Analytical test: Confirm actual tanker passages, freight/war-risk rates and oil or LNG loading volumes before treating shipping headlines as a physical supply loss. The headline is not independently verified evidence of operational impact.",
       "implication": "A verified production outage or material shipping rerouting could affect crude and product prices, freight, insurance, the rupiah and the Indonesian Crude Price (ICP). A reported attack alone does not prove that Hormuz or Bab el-Mandeb has closed.",
       "verification_priority": "Check vessel traffic, insured voyages, refinery throughput, dated price observations and official statements before classifying an event as a supply disruption.",
       "baseline_sources": [
@@ -90,14 +100,14 @@
       ],
       "recent_news_leads": [
         {
-          "title": "Gulf oil exports edge down in November as ship attacks stay near record high - Reuters",
+          "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters",
           "publisher": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY1ZCTnhCbGRFOGljUWhYSXFtOHA1cXY0X2Q5QkNuVmJlamtJcmJ5UG5xZlVxTjdzTUFSWWQwNjdOMUxxWm92VDFNQ0dCa0h0dGU2LUhuQzhfbWt4OFNvX0ExcGc5WGxybDhMM1hNVGNxX2hVM1R0Tnl3RWIyUDVLX09YN3RGa1I0MllkaVJ0R3lvazMyb1lUN3k5VTRGSVVXU0g5SFUteTYwUlR0eUtBMXpvMXliaDB5VWRzejJnZw?oc=5",
-          "published_at_utc": "2026-12-02T18:37:36+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5",
+          "published_at_utc": "2026-12-03T20:48:56+00:00",
           "category": "Hormuz and Gulf energy",
           "topic_id": "oil_shipping",
           "kind": "attributed news headline, not independently verified",
-          "new_since_previous": false
+          "new_since_previous": true
         }
       ]
     },
@@ -105,7 +115,7 @@
       "id": "coal",
       "heading": "03 · Coal Production, DMO & Exports",
       "finding": "The Ditjen Minerba 2025 dataset reports coal production of 817.48 million tonnes, with 246.88 million tonnes of DMO use in 2025 (provisional). Other ESDM releases use different reporting vintages, so the figures should not be mechanically reconciled into a national supply balance.",
-      "daily_signal": "Previously monitored attributed headline (ANTARA Foto, 01 Dec 2026 16:24 WIB): Increase in coal export value from January to October 2026 - ANTARA Foto. Analytical test: Check whether the reported development changes Indonesian export volumes, DMO allocations or effective coal reference prices; foreign policy news does not directly establish a domestic outage. The headline is not independently verified evidence of operational impact.",
+      "daily_signal": "No qualified recent headline was selected for this theme in the available feed. This is a monitoring-coverage statement, not evidence that no event occurred. Check whether the reported development changes Indonesian export volumes, DMO allocations or effective coal reference prices; foreign policy news does not directly establish a domestic outage.",
       "implication": "The strategic tension is maintaining reliable domestic coal supply while assessing changes in export demand, regulated reference prices, and longer-run coal transition pressure.",
       "verification_priority": "Reconcile Minerba, HEESI, PLN deliveries and customs exports for identical reporting periods; confirm effective dates of any new coal rule.",
       "baseline_sources": [
@@ -122,18 +132,7 @@
           "published_at_utc": null
         }
       ],
-      "recent_news_leads": [
-        {
-          "title": "Increase in coal export value from January to October 2026 - ANTARA Foto",
-          "publisher": "ANTARA Foto",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNanhtSzNqdTM2WEVPelJSR09zd2thczhlM1FBbk5JZldrNEJuZm5iNkx6N3BscXZDbGJrX1p1NHgyVWI0MUVTdGZqLTE4clpMYVExX2JZVlhkWGVzY3ZrLU5ZT19zdzEtM1lyQ0kxQTdBSUVSSUNYYzdWOE4wVUJIWlp2dFJPYlhvQVdaR1U3MGc2cGQ3NWNreV9SMXBCVkM3WUVZeNIBpAFBVV95cUxNanhtSzNqdTM2WEVPelJSR09zd2thczhlM1FBbk5JZldrNEJuZm5iNkx6N3BscXZDbGJrX1p1NHgyVWI0MUVTdGZqLTE4clpMYVExX2JZVlhkWGVzY3ZrLU5ZT19zdzEtM1lyQ0kxQTdBSUVSSUNYYzdWOE4wVUJIWlp2dFJPYlhvQVdaR1U3MGc2cGQ3NWNreV9SMXBCVkM3WUVZeA?oc=5",
-          "published_at_utc": "2026-12-01T09:24:00+00:00",
-          "category": "Global coal and energy policy",
-          "topic_id": "coal_markets",
-          "kind": "attributed news headline, not independently verified",
-          "new_since_previous": false
-        }
-      ]
+      "recent_news_leads": []
     },
     {
       "id": "power",
@@ -156,7 +155,7 @@
       "id": "transition",
       "heading": "05 · Energy Transition & Project Delivery",
       "finding": "Indonesia's reported EBT share was 15.75% in 2025 versus the revised KEN 2025 reference range of 17–20%. The 2025–2034 RUPTL plans 42.6 GW of renewable additions and 10.3 GW of storage, but these are planned, not commissioned. ESDM's realized 2025 investment was US$18.02bn in Migas versus US$2.31bn in EBTKE, which includes conservation and is not only renewable power-plant capex.",
-      "daily_signal": "No qualified recent headline was selected for this theme in the available feed. This is a monitoring-coverage statement, not evidence that no event occurred. Determine whether the development is an investment proposal, construction milestone, grid energization or commissioned generation, since those represent different levels of delivery.",
+      "daily_signal": "Newly identified attributed headline (ANTARA News Papua, 04 Dec 2026 18:03 WIB): Pertamina Patra Niaga pastikan 29 SPBU di Papua kembali beroperasi pascakericuhan - ANTARA News Papua. Analytical test: Determine whether the development is an investment proposal, construction milestone, grid energization or commissioned generation, since those represent different levels of delivery. The headline is not independently verified evidence of operational impact.",
       "implication": "The transition implementation gap remains an important strategic variable: grid connection, dispatch, financing and provincial RUED progress determine whether planned additions translate into generation and lower emissions.",
       "verification_priority": "Check COD, installed and dispatched capacity, regional RUED actuals and project operating data; do not treat announcements or personnel appointments as project completion.",
       "baseline_sources": [
@@ -179,13 +178,24 @@
           "published_at_utc": null
         }
       ],
-      "recent_news_leads": []
+      "recent_news_leads": [
+        {
+          "title": "Pertamina Patra Niaga pastikan 29 SPBU di Papua kembali beroperasi pascakericuhan - ANTARA News Papua",
+          "publisher": "ANTARA News Papua",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRjhpdUdNcE16ZmtGWnNSdm85X1UwdldvNmUtekdWSVlWMEdQWmxSbWlJc09FMkR2N0NGRnM2N2M5elNHWkxwTjlDc0tSTllVVWx4LVROajNGU2xCcnNmOVZxYzNrWHAxMXFsbW11eVdfR1BxUjRjSV9OWlUwSE5BUHdkTzJpbVJnX21VcVFiNDdnNHg1bjNyNzhxTHdrNWtlU3JPVUc2clhLM2Q5NnR1M3BRTmJkbWxkcDJMd2E4S2Z1UQ?oc=5",
+          "published_at_utc": "2026-12-04T11:03:10+00:00",
+          "category": "Energy project commissioning",
+          "topic_id": "projects",
+          "kind": "attributed news headline, not independently verified",
+          "new_since_previous": true
+        }
+      ]
     },
     {
       "id": "carbon",
       "heading": "06 · Carbon Outcomes & Environmental Risk",
       "finding": "The BPS/KLHK inventory shown here ends in 2023; energy-sector emissions were 752.28 MtCO₂e and national emissions 1,360.35 MtCO₂e. These are emitted greenhouse gases, not reported avoided-emission achievements.",
-      "daily_signal": "No qualified recent headline was selected for this theme in the available feed. This is a monitoring-coverage statement, not evidence that no event occurred. Verify observed fire area, duration, smoke dispersion and infrastructure proximity before inferring either an emissions increase or energy-system loss.",
+      "daily_signal": "Newly identified attributed headline (Kompas.id, 03 Dec 2026 20:13 WIB): Kajian UI: Dampak Ekonomi Karhutla Mencapai Rp 440,45 Triliun - Kompas.id. Analytical test: Verify observed fire area, duration, smoke dispersion and infrastructure proximity before inferring either an emissions increase or energy-system loss. The headline is not independently verified evidence of operational impact.",
       "implication": "Peatland and forest-fire conditions can affect land-use emissions, haze and infrastructure access; local fire reports do not on their own confirm damage to electricity or fuel assets. National net-zero progress should use updated inventories rather than assuming daily changes.",
       "verification_priority": "Review BNPB/BPBD and KLHK fire measurements, proximity to critical infrastructure, restoration work, and the next verified GHG inventory.",
       "baseline_sources": [
@@ -196,13 +206,34 @@
           "published_at_utc": null
         }
       ],
-      "recent_news_leads": []
+      "recent_news_leads": [
+        {
+          "title": "Kajian UI: Dampak Ekonomi Karhutla Mencapai Rp 440,45 Triliun - Kompas.id",
+          "publisher": "Kompas.id",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRTVLOENNbFA2SDd3VDJPNFZSR1c3c1o0TTBHVnNYTUJwSVpfUmlZTmVwNmRXdV84U3dlY1IxMERILUFGalBOS0NsMURxTGcweVVlX0tzOUk3dHNacWl2R21tQ1g5MlBhVmJicnFrYlhaM1ZqeFAxLUl0VWdIQW5XNlM4TE5HeXpXRU90UXhR?oc=5",
+          "published_at_utc": "2026-12-03T13:13:40+00:00",
+          "category": "Forest fires and haze",
+          "topic_id": "forest_fire",
+          "kind": "attributed news headline, not independently verified",
+          "new_since_previous": true
+        },
+        {
+          "title": "Polisi Telusuri Dugaan Karhutla Sengaja Dibakar di Magetan - Tribratanews",
+          "publisher": "Tribratanews",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeWFySENWdER3OVY5anY0TVdvb0VKY3NiSno4Z3E0ZkZobTdLZUMyR043MUN0UmRPWFNOZTUwVmh0UUJVTUN0eEVod1YzRGJBSzhQTGcwNWFMTkJ4eERVWEt1cFhlSGFSQTBBb1ZRVXc0ZG5MNnRrbmNGUXFtbGY5QTF1a0hjejBEbHdqT1JRbzUwSDVEZVIxcFFiR0pPZGdk?oc=5",
+          "published_at_utc": "2026-12-03T13:00:00+00:00",
+          "category": "Forest fires and haze",
+          "topic_id": "forest_fire",
+          "kind": "attributed news headline, not independently verified",
+          "new_since_previous": true
+        }
+      ]
     },
     {
       "id": "policy",
       "heading": "07 · Policy Execution & Evidence Discipline",
       "finding": "PP 40/2025 updates Indonesia's national energy policy. The national long-term net-zero pathway is 2060 or sooner; provincial RUED attainment remains province-specific rather than a verified single nationwide compliance score.",
-      "daily_signal": "No qualified recent headline was selected for this theme in the available feed. This is a monitoring-coverage statement, not evidence that no event occurred. Confirm a numbered legal instrument and its effective date; media commentary on future policies is not itself binding regulation.",
+      "daily_signal": "Newly identified attributed headline (Kompasiana.com, 03 Dec 2026 04:48 WIB): BBM dari Sampah Plastik di Surabaya Berhasil Kantongi Izin ESDM Halaman all - Kompasiana.com. Analytical test: Confirm a numbered legal instrument and its effective date; media commentary on future policies is not itself binding regulation. The headline is not independently verified evidence of operational impact.",
       "implication": "New regulations, local supply decisions and commissioning milestones may change incentives and execution. A headline that discusses a policy or minister is not evidence that a legally binding rule was enacted.",
       "verification_priority": "Require a numbered official instrument, signature and effective date from JDIH ESDM or peraturan.go.id; verify implementation milestones before revising project or regulatory assessments.",
       "baseline_sources": [
@@ -219,7 +250,18 @@
           "published_at_utc": null
         }
       ],
-      "recent_news_leads": []
+      "recent_news_leads": [
+        {
+          "title": "BBM dari Sampah Plastik di Surabaya Berhasil Kantongi Izin ESDM Halaman all - Kompasiana.com",
+          "publisher": "Kompasiana.com",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdk1oNjJZMEwxN2hMd25TQmkyM3h3bmZOTkthUHJ2WElLRjBnNklpcXhROXhEcHdST1BqaVdSMVJKVURCTTlIMjZfRmh3eWZzX3VFRXhnT2FZTDB4bUhRbER5MjJJM2ZMZ2RiaDcwT1VtMTd0d1FOY3JWNW5rSFJFUTRVVm5JUTBtanVTMzVFdXFmMUtyb2ZUd19TdDdQQWI4LWNMYXdVZ29KRkhGbmUtaDFWM1FQV19KTkxFejQyemxxeGN0bEswS3gzMThrQQ?oc=5",
+          "published_at_utc": "2026-12-02T21:48:36+00:00",
+          "category": "Energy regulations and permits",
+          "topic_id": "policy",
+          "kind": "attributed news headline, not independently verified",
+          "new_since_previous": true
+        }
+      ]
     }
   ],
   "limitations": "The dated report is rebuilt daily, but underlying annual fundamentals only change when the original datasets are updated. News links represent attributed headlines, not independent incident confirmation. No probability forecast, investment advice or made-up daily data.",
