@@ -1,7 +1,12 @@
 {
-  "checked_at_utc": "2026-12-04T22:38:01.978767+00:00",
-  "found": 34,
-  "errors": [],
+  "checked_at_utc": "2026-12-05T08:05:49.805453+00:00",
+  "found": 32,
+  "errors": [
+    {
+      "topic": "Electricity outages",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "topic_counts": [
     {
       "topic": "Oil & Gas · upstream / SKK Migas",
@@ -48,27 +53,23 @@
       "found": 3
     },
     {
-      "topic": "Electricity outages",
-      "found": 3
-    },
-    {
       "topic": "Energy project commissioning",
-      "found": 3
+      "found": 2
     },
     {
       "topic": "Energy regulations and permits",
-      "found": 0
+      "found": 1
     },
     {
       "topic": "Floods and infrastructure disruption",
-      "found": 1
+      "found": 2
     }
   ],
   "sector_counts": {
-    "oil_gas": 15,
+    "oil_gas": 16,
     "coal": 3,
-    "nre": 11,
-    "electricity": 5,
+    "nre": 10,
+    "electricity": 2,
     "cross_cutting": 5
   }
 }
