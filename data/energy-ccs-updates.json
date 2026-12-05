@@ -1,18 +1,6 @@
 {
-  "checked_at_utc": "2026-12-04T21:13:14.126669+00:00",
+  "checked_at_utc": "2026-12-05T08:28:25.400570+00:00",
   "updates": [
-    {
-      "track": "Tangguh UCC",
-      "title": "Lima PSN Hulu Migas Berpeluang Sumbang 36% Produksi Gas dan 12% Produksi Minyak 2030 - kontan.co.id",
-      "publisher": "kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOG56LW5HZEZrRjBYbXZTVE5ndk5QQXd1YVUwTkt1bzJibFJRSGJ0RnAtQjdWZXVEVGNLT2pLNTQwV2pheXI5N2w2cFM0ZDNDaUplNXk1T1FLb0ZkdjNxSF81Z1hOZTRLNi1ZM1Q3UEYzNXhJM1JFdEkycE5ZZE4wdzY4WWlOTjJmWGdfSFhBbTRlN1ctVTdOWVpoVnlPSUVwVDhtRlBZWGpSYWhOcVV0YnNGa1AxU2p40gGyAUFVX3lxTFB4WDZRU29pUVFvbmtBd1pPYi1fM1JoQk54NzhiSGtFeFdueGFQZDQ1WV91Mlc5dXhUR3lTZGhJVlVkbHRtbWkzeVhfWGpSLS1zVTRoUUVvWUo2U0FDdUZvLTVFTHhteW84QklzOS1QQ3ZadmFJME0wNnFUUjFxR2pMODFYeUh2OUg0TVY0d2FzelY3Zl9Nd0Iyejhta19CeUwtbEk0Mzl3SndxN0FBcmVvbmc?oc=5",
-      "published_at_utc": "2026-11-30T08:29:12+00:00",
-      "status": "Unverified source lead",
-      "requires_review": true,
-      "investment_not_confirmed": true,
-      "injected_tonnes_not_confirmed": true,
-      "project_stage_not_confirmed": true
-    },
     {
       "track": "National CCS regulation",
       "title": "Indonesia Eyes Marine Spatial Plans to Attract Offshore Energy Investment - RRI.co.id",
@@ -122,7 +110,12 @@
       "project_stage_not_confirmed": true
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "track": "Sukowati",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
   "stale_previous_results": false,
   "disclaimer": "Discovery is automatic, but CCS/CCUS FID, operational status, measured tonnes injected, commercial storage and booked investment are NOT automatically inferred from headlines. Original dated company and regulator evidence is required for changing verified project baselines."
 }
