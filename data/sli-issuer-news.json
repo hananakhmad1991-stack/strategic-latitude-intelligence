@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-06T11:44:56.740357Z",
+  "updated_at_utc": "2026-12-06T20:23:58.965392Z",
   "status": "ok",
   "covered_tickers": [
     "MEDC",
@@ -41,6 +41,23 @@
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_89e448aaa31e07d06f68a0",
+      "title": "PGAS, PTBA, dan BBRI Menguat di 8 dari 10 Desember Terakhir, Layak Dipantau Jelang Nataru 2026 - Ajaib",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb05YNFdtY0xOLXVPb1ZWd1NHY1duSWtxWjlocjk5RVA1aTNjQXlLcDB6M3FvUnl6cVI5R0oyVXJHc2tma2lnRjhrbThNOVhEV2hZSXgzQnBLOS1XazM1eUJScnNVUnF4b0NsU1FkckNMUTNiRFpiSVlNY25rRmNGelZmaVlJRW9mbU1sVmU3RkZMalE3Qk9odHlqS256VzRZMzl4bTZWUWlqRzFkdVp6Umw3azQ4cE9TNnJxeUFrdXpheHZV?oc=5",
+      "publisher": "Ajaib",
+      "published_at_utc": "2026-12-06T15:07:35Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PGAS",
+        "PTBA"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_70345bbf8681117e946911",
       "title": "Proyeksi Saham PTBA Sepekan (7–11 Desember 2026): Level Kunci dan Skenario - JournalArta",
@@ -176,6 +193,22 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3ZNZjJZME9PZTlydnc2MmhhQVk2ckZKYXZncml5ZnZaTXdiY3c3dHNKRTI0d2N2WnJSdHhqRE5JVWcxWnhtTmZILTRUa3p1aElSZGNhalR3LWhLbjJaLThKV3JiaEZ3aTU5bU1pc1BFMC15X0thYkh5LVktTElpZzZiMHNrYW1veVo4NTZmV0lVVTI0ZTRSUlIyYXBpd9IBlgFBVV95cUxPT19EM2FuOWhwRjdPVGJacVVDdjBCeWEtTFBsN1ZhOE1zcW5sTUFVUVFaVWdpUFF0VGtWWHdvblBVWEJsOTl3aFBxSFVCeFd4RGwxTWxPXzhrTVQ2LUFOSFl5MmFPUUNXcVV4VkFHLVFfbTV6VUJCYmN2emNsOWhJSWpDOVd1VG8wNHRkTG80NkFXbHVkX2c?oc=5",
       "publisher": "kontan.co.id",
       "published_at_utc": "2026-12-06T04:21:29Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INTP"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_d804bc3f1e7d0be211e0a1",
+      "title": "Indocement Tunggal (INTP) Ubah Susunan Pengurus, Simak Detailnya - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RSzNfQXdHZk96Yzd5S2hyNUFyVThBQmRPaW5ESXZkSVpYYnlVOEQ3Q2hGMm1NQzg1a3pYWFhBakN0LTlrQ2hNTmR0bTJYeDV6QUlsV2hoMWhtVHoxd0p6VUkzbmFFZw?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2026-12-06T04:21:00Z",
       "date_type": "rss_pubdate",
       "tickers": [
         "INTP"
@@ -477,6 +510,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_147443c4c84e925e92332d",
+      "title": "IHSG Melemah 0,05 Persen, Saham AADI Anjlok 6,79 Persen dan GPRA Menguat - infotoday.id",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0Rqc1dlNGIzcHZ5aGhfQW9iOTVRN2ttVjN6QlBQV1VBeU1fSG1fblZRbkQxcEwzM0tsdWlCa0lKaVZ6akU3MC0wZXNGS25KaGxKcS1rZFZnWGZXTXFHU1ZaUUFHTHQ3RUxkbDlxRUNkT0k2WHZSM0Qwdk0zTl94R25PWGdJYnFSOEJZR3RQMTZxRk1NRnVPV193?oc=5",
+      "publisher": "infotoday.id",
+      "published_at_utc": "2026-12-05T01:00:28Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "AADI"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_9cf5661bbebfcb8770b1b7",
       "title": "IHSG Melemah 0,05 Persen, Saham AADI Turun 6,79 Persen dan GPRA Melonjak - Kompas.com",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTDVqeEJFVGVHSk9SME9ZM2VqS1RMQklxTzE2bER5U1pBa2tkN1BZX0JuUkxLdnVPbTFnbkRfSUY4TmVBWTNwdGluWVViTV8tbmU3aG5nVDk0OG42T05kZFJJZzNJYVRDMVZGQTlHN2dxcTZYNzlualNtM3VBN0lMTUNiX0cxQVBKUWFlTU1rOW9rMkFiUXJXN2hLak9VWEtZMXJHMGNRSndZSEhpYVQycWNUdk4wSDZCNDZrZg?oc=5",
@@ -712,6 +761,22 @@
         "SMGR"
       ],
       "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_a8998fc5c20537d3eca22e",
+      "title": "IHSG Ditutup Melemah ke Level 5.410, Saham BNLI, AADI, dan DAAZ jadi Top Losers - Infobanknews",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdTdNeFhQTWtEcmJCa0pGRTZwNzA2ZmViYjlHMU4xemFkSWlEZkk5dWVCQXBzX1hNVXBINGx4Ql9vbEoyMmM2ZEpBMm8wUGlfNjVreFZBay1nZXk3MTN6TGMxc0Y3OEdvbExLdWYtUHVuRkxhQkhjRGtWZDkwc2FURUhrVzdCMjJQeXY2d3Naa2dkczE2eGhuNnBob2RDZC1lQVZn?oc=5",
+      "publisher": "Infobanknews",
+      "published_at_utc": "2026-12-04T09:35:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "AADI"
+      ],
+      "sector": "coal",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -7005,38 +7070,6 @@
       "date_type": "rss_pubdate",
       "tickers": [
         "TLKM"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_7f5e63996e7c6e1d345b50",
-      "title": "Saham ANTM naik 3,03%, masih 42,86% di bawah puncak setahun - JournalArta",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV3J4cUplS1FObTh3d18taXlvWDNHZzROTDlPWnBEWE5ISVJqSGx6aWFkQVdKcFY5TGtXSERoaU9zSEhCazFvT0N6endxR080a0ZjRk96UnNaeUhtQmpsTGd2OWVmOFVxTFB2TVpVdFFHNUdodHByaDdGSkVvaTBobmVUTkFOb0xVeVU2VC00c0c4YjRkQ2xOVnRNQQ?oc=5",
-      "publisher": "JournalArta",
-      "published_at_utc": "2026-11-28T17:10:26Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ANTM"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_e8c2bfeb7f4476e2009483",
-      "title": "BBCA hingga BUMI Topang IHSG, TLKM dan GOTO Paling Membebani - Warta Ekonomi",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUV9zdzdtWmVWb1JtejJMYTFtMUhaYVIxVUF3ZVR6V25NZVZ0NFZyekpVVDdqVlJxdFBrbDVYMFZ1blFMTTI4a0VpRUEwcFFRXzByc1dZMkNTeGdpY3ZrTHZOam03R0NoTnJZV0FGXzRrbHJFNVlfN1lzOFRCOGVwa2tpQ01PbmptdlFIUl9fb3NNWkd0ZjZhaWcySU5LZ9IBowFBVV95cUxQUE82bHF0X1RBUkV5ejNUa2ZPNDlhM1B2QXJEOWFLOWNnMC1tYjc4NGJPSjluQ3dpbVVxb0tZOXlxNEliTjFTU1FMOWp2SmhJQzFVNElNanFFODVCUmRqdk5pVThvNkZ0TDRWRHNLNkZoWl96UUdjc3kydVFHV3d2bGZlNm1MMTZ0dHVqcDlUNGo2MmpOTi01S21ETXZvb1U1VG13?oc=5",
-      "publisher": "Warta Ekonomi",
-      "published_at_utc": "2026-11-28T12:19:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO"
       ],
       "sector": "technology",
       "source": "public_google_news_rss",
