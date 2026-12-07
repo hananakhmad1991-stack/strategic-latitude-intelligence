@@ -1,24 +1,7 @@
 {
-  "checked_at_utc": "2026-12-06T18:01:08.051618+00:00",
-  "found": 24,
-  "errors": [
-    {
-      "topic": "Forest fires and haze",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Refinery operations & capacity",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Biofuels · B50 & E10",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Fuel and LPG availability",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "checked_at_utc": "2026-12-07T00:25:11.320047+00:00",
+  "found": 36,
+  "errors": [],
   "topic_counts": [
     {
       "topic": "Oil & Gas · upstream / SKK Migas",
@@ -49,6 +32,22 @@
       "found": 3
     },
     {
+      "topic": "Forest fires and haze",
+      "found": 3
+    },
+    {
+      "topic": "Refinery operations & capacity",
+      "found": 3
+    },
+    {
+      "topic": "Biofuels · B50 & E10",
+      "found": 3
+    },
+    {
+      "topic": "Fuel and LPG availability",
+      "found": 3
+    },
+    {
       "topic": "Electricity outages",
       "found": 3
     },
@@ -66,10 +65,10 @@
     }
   ],
   "sector_counts": {
-    "oil_gas": 6,
+    "oil_gas": 15,
     "coal": 4,
-    "nre": 9,
-    "electricity": 8,
-    "cross_cutting": 1
+    "nre": 11,
+    "electricity": 9,
+    "cross_cutting": 3
   }
 }
