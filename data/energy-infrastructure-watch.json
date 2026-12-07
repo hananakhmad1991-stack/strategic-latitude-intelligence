@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-06T20:47:23.605643+00:00",
+  "checked_at_utc": "2026-12-07T08:43:36.092613+00:00",
   "leads": [
     {
       "topic": "Installed generation",
@@ -155,7 +155,28 @@
       "status": "Discovery lead; source document & year definitions must be independently checked before altering the baseline"
     }
   ],
-  "source_errors": [],
-  "stale_previous_results": false,
+  "source_errors": [
+    {
+      "topic": "Refinery capacity & RDMP",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "topic": "Electrification",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "topic": "Installed generation",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "topic": "Household gas network",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "topic": "National energy security index",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    }
+  ],
+  "stale_previous_results": true,
   "disclaimer": "Automatic official-domain news discovery is NOT proof of operational change or a revised statistical series. Official data require year, definition, primary report and ministry verification before changing benchmark figures."
 }
