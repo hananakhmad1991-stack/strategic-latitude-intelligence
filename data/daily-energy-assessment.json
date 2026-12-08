@@ -1,21 +1,21 @@
 {
-  "assessment_date_wib": "2026-12-07",
-  "generated_at_utc": "2026-12-07T11:56:47.791713+00:00",
+  "assessment_date_wib": "2026-12-08",
+  "generated_at_utc": "2026-12-08T13:35:39.362262+00:00",
   "headline": "Indonesia Energy Security — Daily Overall Assessment",
   "status": "Automated evidence-led interpretation; news leads unverified, no LLM article-body verification",
   "method": "Deterministic editorial transmission framework sourced from dated official baselines and qualified, attributed public headline leads.",
   "baseline_fingerprint": "94f8dc22a6db81a51b3366afa1c11ab1f01ce7eda5279eacfb90edc071bf0839",
   "baseline_changed_since_previous": false,
-  "news_new_since_previous": 5,
-  "news_note": "5 newly identified attributed headline leads across the seven findings.",
+  "news_new_since_previous": 8,
+  "news_note": "8 newly identified attributed headline leads across the seven findings.",
   "news_freshness": {
     "domestic": {
-      "source_checked_at_utc": "2026-12-07T00:25:11.320047+00:00",
-      "age_hours_at_generation": 11.5,
+      "source_checked_at_utc": "2026-12-08T04:30:05.939690+00:00",
+      "age_hours_at_generation": 9.1,
       "usable": true
     },
     "geopolitical": {
-      "source_checked_at_utc": "2026-12-07T11:32:08.033771+00:00",
+      "source_checked_at_utc": "2026-12-08T13:12:22.471873+00:00",
       "age_hours_at_generation": 0.4,
       "usable": true
     }
@@ -25,7 +25,7 @@
       "id": "oil-gas",
       "heading": "01 · Oil & Gas Supply Resilience",
       "finding": "Indonesia's reported oil-field output averaged 581 thousand barrels/day in 2025, while gross gas production was 6,789 MMSCFD in 2025. Proved reserves reported for 2025 were 2.326 billion barrels of oil and 34.78 TSCF of gas. These are different stock and flow measures. For 2026, the BPH Migas Pertalite quota was 29.27 million kL and the subsidized diesel quota was 18.64 million kL (annual allocations, not observed October deliveries).",
-      "daily_signal": "Newly identified attributed headline (ANTARA News Bali, 07 Dec 2026 06:38 WIB): BBM dari jerami RON 98 karya Indonesia diluncurkan di Timor Leste - ANTARA News Bali. Analytical test: Assess regional stocks, last-mile fuel delivery and physical gas flows before attributing a supply problem to domestic crude production. The headline is not independently verified evidence of operational impact.",
+      "daily_signal": "Newly identified attributed headline (Tribratanews, 08 Dec 2026 02:59 WIB): Kapolda Bali Pastikan Keamanan Warga dan Distribusi BBM Tetap Lancar - Tribratanews. Analytical test: Assess regional stocks, last-mile fuel delivery and physical gas flows before attributing a supply problem to domestic crude production. The headline is not independently verified evidence of operational impact.",
       "implication": "Sustained supply resilience depends on replacement discoveries, operational delivery and refinery import needs. Regional fuel-availability headlines may point to distribution issues rather than changes in national production; LNG headlines do not prove Indonesian gas outages.",
       "verification_priority": "Monitor SKK Migas and ESDM revisions to actual output, domestic gas allocation, proved reserves and Pertamina/BPH Migas supply status.",
       "baseline_sources": [
@@ -44,12 +44,22 @@
       ],
       "recent_news_leads": [
         {
-          "title": "BBM dari jerami RON 98 karya Indonesia diluncurkan di Timor Leste - ANTARA News Bali",
-          "publisher": "ANTARA News Bali",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWE9kRjZnaUg2Vm92cm9QTnAxd0lMWE83RkVQd2tPeDJaTGtxM0Z0Tkx6Y2tQbG1JWGhsNlhTd0VGbnhSa21JTW9TSU5PWEFUVUdoRzF2WVQ1bklDSjZBcWJ4SFlzbk93WXRIVkYtQUVJaktUZkpCU0s3dElzVWRGZVh2TnhIVE1Pd2pINUxDR0k4QV9ZTm9zNE1SWHM5aGJMTDR4M3F4WHQtVGvSAbABQVVfeXFMTkpCNzV3U1FWN0gwMHRWaXY2a3U3MHlKaW85TjN6cjYxTWRWSjZHYUlQckxyQUJHY0hoVFlqakJlS3l1dFJTY00yZG1mV0RoemhmbmNMVzduMk1CNjF3cktsNkxvZnM3TXZ6MmxMeVljU2dpQ0pUMzZTUHdPNFVsM29TVUJRNERlOWZ5SUNVN1JKOHYydURHbDF5YmVLdUNiXy0ybkx3SXE0ZXpzZmFaVVo?oc=5",
-          "published_at_utc": "2026-12-06T23:38:38+00:00",
+          "title": "Kapolda Bali Pastikan Keamanan Warga dan Distribusi BBM Tetap Lancar - Tribratanews",
+          "publisher": "Tribratanews",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNFUzczVKRHBNNlZucGpJZE9SakxKUERVTTlhZ3NwVDBRWFVEbURySzRGTUMwMEpPUmZrUVFIb0J5NTMweHhhekEzUUlEMkZGNXZ6c3AzVmEyTlBOY3FDcWM0X1kwQ1oyMUVOQTNVQmdSQkVwckowYVQtRU1leV9FTzNSWGduODVSWjFEakhFVmZtSDRxYnNVM1lmY29xbHFORENhNDRjRnBjaFFVdGc?oc=5",
+          "published_at_utc": "2026-12-07T19:59:43+00:00",
           "category": "Fuel and LPG availability",
           "topic_id": "fuel",
+          "kind": "attributed news headline, not independently verified",
+          "new_since_previous": true
+        },
+        {
+          "title": "QatarEnergy Sees Further Delays to LNG Expansion, Seeks More US Supply - Energy Intelligence",
+          "publisher": "Energy Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45cS1LODF6a0tHbU1wZEdmbXpHdVc5T00tRk5WRzNqM0VxcWVHNmgyS2FiaHBaeVBiRVlVWWRScU1iRUpqSS1oUUZBYmN5aFdyRzdvbmN2WWJyb3NJTjB0ekFQeTFQVXdFQm5ZM1YyTnRDQQ?oc=5",
+          "published_at_utc": "2026-12-07T21:37:40+00:00",
+          "category": "Asian LNG and gas",
+          "topic_id": "lng_asia",
           "kind": "attributed news headline, not independently verified",
           "new_since_previous": true
         }
@@ -59,7 +69,7 @@
       "id": "geopolitics",
       "heading": "02 · External Price & Maritime Exposure",
       "finding": "International oil, LNG and shipping shocks remain transmission risks for Indonesia's imported petroleum and energy-intensive industry. As of September 2026, combined energy subsidies AND compensation paid amounted to Rp376.8 trillion; this is not direct subsidies alone. The 1 October 2026 Pertalite reference price was Rp10,000/litre, not a live pump quote. Reported shipping headlines alone do not prove lost physical supply.",
-      "daily_signal": "Newly identified attributed headline (CNBC, 07 Dec 2026 09:47 WIB): U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall - CNBC. Analytical test: Confirm actual tanker passages, freight/war-risk rates and oil or LNG loading volumes before treating shipping headlines as a physical supply loss. The headline is not independently verified evidence of operational impact.",
+      "daily_signal": "Newly identified attributed headline (CNBC TV18, 08 Dec 2026 08:21 WIB): Brent slips below $90 even as hostilities continue in Strait of Hormuz - CNBC TV18. Analytical test: Confirm actual tanker passages, freight/war-risk rates and oil or LNG loading volumes before treating shipping headlines as a physical supply loss. The headline is not independently verified evidence of operational impact.",
       "implication": "A verified production outage or material shipping rerouting could affect crude and product prices, freight, insurance, the rupiah and the Indonesian Crude Price (ICP). A reported attack alone does not prove that Hormuz or Bab el-Mandeb has closed.",
       "verification_priority": "Check vessel traffic, insured voyages, refinery throughput, dated price observations and official statements before classifying an event as a supply disruption.",
       "baseline_sources": [
@@ -90,6 +100,16 @@
       ],
       "recent_news_leads": [
         {
+          "title": "Brent slips below $90 even as hostilities continue in Strait of Hormuz - CNBC TV18",
+          "publisher": "CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSE40bDJGU3VIUW85OGhsUS1RU05wSjlyOXBjQzREV0RkbGRPWWZMTHZidWVxWGctOUJ1NFFhVjY4a3owY0MyelRJMkhnUFpZb2NWeEJoU0VyVG1Da182LU1wSUFpUkFDdnFHSjNJU3c1SEZhYjdiYXJkNHFFRTlZd0hOa0FLZDZWenpqQjNkNXVVcjNZSkF3OThNQlUtanNBNkFPWV9mLXV0Y3VCTnVHRlRQR0pxektWNFpYVTd1TURiX3lfZ1d0UkdOdGZIcjJOaFlFbVU3MXF0bHJkeXFwRkdB0gHnAUFVX3lxTE0wVGFMWi1ucDFsTGwzdXU1cXR6Mlg2QTJLWVZVcE50Y3hybHk0U2JjSUVCN0V3c3RjRmlDU3poTDZmZFFQOEdhT1hROF9WV01EbENZUVEyQmZKMFNuVldHS1dIUWVRZzREVXdfWjVRRUlFcExQaUZFNEx5ZkZ2R1lZbXNjX25FMlpNTDBjTXNIdDU1V2h1U1BtNk0xMlNVdHg1R2xFa3dETVB5ZTZxTlA3NEZvei05TmNKemRFUVNNa0hSMHZNbHFUUlFQMVQ3c2lNWTN4M1Zjd2RZOGVEQ3d6X0hyX0hqaw?oc=5",
+          "published_at_utc": "2026-12-08T01:21:22+00:00",
+          "category": "Hormuz and Gulf energy",
+          "topic_id": "oil_shipping",
+          "kind": "attributed news headline, not independently verified",
+          "new_since_previous": true
+        },
+        {
           "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall - CNBC",
           "publisher": "CNBC",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sS0trY3d4UW5Yd3ZPdTRwck94cVkwY1djMkV1ODF4cGtsMDU4TGNMcllrdFNUdk45UVpydjFYUllxVVVnemFHNFRPTTloRTd4UktvUTU0ajhyVkh2T1pySzVGZk5rS2tFVG8weGdEZ9IBdEFVX3lxTE1iSEZLaTZYZFFLQnFIVFB1aW1lbWZ4VEl6ZUhMOE5NQ28waktKR1Bqc0l4aC1ieUFRUHVfejdhSkc2S3dqUjVhUkQzV2lxMndXTUNwOVg2akNXa1RwNzRKUGRJcEs3QUwya0xpZTY5QV84ellJ?oc=5",
@@ -97,7 +117,7 @@
           "category": "Hormuz and Gulf energy",
           "topic_id": "oil_shipping",
           "kind": "attributed news headline, not independently verified",
-          "new_since_previous": true
+          "new_since_previous": false
         }
       ]
     },
@@ -128,7 +148,7 @@
       "id": "power",
       "heading": "04 · Grid Reliability & Industrial Demand",
       "finding": "Electricity security must be evaluated through grid availability and restoration times, not installed capacity alone. Smelters, industrial estates and data centres are particularly dependent on reliable regional supply.",
-      "daily_signal": "Newly identified attributed headline (Kompas.com, 07 Dec 2026 05:27 WIB): Listrik di Pulau Timor Pulih 100 Persen Setelah Gangguan akibat Sambaran Petir - Kompas.com. Analytical test: Verify outage location, utility-confirmed cause, restoration time and affected industrial load, rather than extrapolating one regional event nationally. The headline is not independently verified evidence of operational impact.",
+      "daily_signal": "Newly identified attributed headline (detikcom, 08 Dec 2026 09:00 WIB): Pemadaman Bergilir Masih Terjadi di Kapuas, PLN Ungkap Penyebab - detikcom. Analytical test: Verify outage location, utility-confirmed cause, restoration time and affected industrial load, rather than extrapolating one regional event nationally. The headline is not independently verified evidence of operational impact.",
       "implication": "Reported local blackouts can disrupt industry and data-centre operations. Their economic scale cannot be inferred without operator-confirmed duration, affected substations, customers and industrial load.",
       "verification_priority": "Verify each outage with the regional PLN operator; track interruption duration, cause, recovery, transmission constraints and the commissioning of firm supply.",
       "baseline_sources": [
@@ -141,20 +161,20 @@
       ],
       "recent_news_leads": [
         {
-          "title": "Listrik di Pulau Timor Pulih 100 Persen Setelah Gangguan akibat Sambaran Petir - Kompas.com",
-          "publisher": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWmV2STZGVXRuZ0hndXVISXU1U01RZ1FRZ1QtVXNXZURIVEN1Si1RdEFwXzVpdW5ieHNQRXloU1ExczlvdU1FcTNfTHEzMFRCQ1BhYUVkTm91ZnpyT0JZWjhCQ3h1d05hZkdhWVVoTzcwdFc0SlJvTk1aUWNqdDNBdmw0QUJJNEF3bl9VOUV4RElvQjI4dlVxRzdZZkRSZEhjYzJuTjZvTks0QWRhRW90OW5Bcm1fWjYzTlh0ZFJTMlpRai1E?oc=5",
-          "published_at_utc": "2026-12-06T22:27:00+00:00",
+          "title": "Pemadaman Bergilir Masih Terjadi di Kapuas, PLN Ungkap Penyebab - detikcom",
+          "publisher": "detikcom",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZm55UWFINHdNaXRuZXRqdktfb3NSazF4LTZUcFZsaXp6MEg2S3ZRclA0anpzM0RTdmFNV0JNclprRU9Za2lCSEMxd21Pa0NjeElfbllSTEozREhZbFRfbDQ1YjNzT25lemhPTEFRYmUwOEs1d2tTZWo5dlV5RXR4dWlxV1RzdlI3S0NJNDFIMTItSjAyempYOHZNUnRLWTdtckJ3NEtrMkFvNU1HXzlZbThB0gG3AUFVX3lxTE8wb0FyYlpaVnBYN1FDWU1RODRwUndIN2NLdGo4NnlPbDlIekRyREpVYXFPWUZpT09sdDdlZG9MTEVwQTd3cURvVEN4MUFRMnB5UXItaC02eDZ4TEliQUhha3BiWHF1RzBLRnQzaGgxWUJ0QWVsSURnN3ZtLWFPX1Bqa2dkNlJ4Uzh4cE0teUtLckw5V2MxeVA0QU9RckxXdVRaeUJEa0lCZzJJdmZFUnBzdkl6dlcyRQ?oc=5",
+          "published_at_utc": "2026-12-08T02:00:36+00:00",
           "category": "Electricity outages",
           "topic_id": "power",
           "kind": "attributed news headline, not independently verified",
           "new_since_previous": true
         },
         {
-          "title": "Listrik di Pulau Timor NTT Padam Akibat Sambaran Petir, PLN Lakukan Pemulihan Bertahap - Kompas.com",
-          "publisher": "Kompas.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbWF5dndIYlZZbU9qUzliWlFhMnBYUjJfQTlpNzdwYW14WGFRQ0NSMXRmTlYxMVFDbGZIUGotRHJvd191bi1sSTBBdnp4ai1uYnNlY3BCbGhLRTVQTndMTFFkNjRYcHlvNDlPeXo0TkdyZ3JlUXVwMmhaOEZMLS1odHZHSjhJZmJsWW96YzYzZVlwWmVKWGhWOFFRNG1wR2xnMkJZXzliVWpmaDhSVDM4OTRjb04zaHJ3dmlVeg?oc=5",
-          "published_at_utc": "2026-12-06T15:08:00+00:00",
+          "title": "PLN dan Lanud J.A. Dimara Berhasil Datangkan Komponen Kritis PLTMG Merauke, Pemulihan Listrik Ditargetkan 15 Desember - Suara Merauke",
+          "publisher": "Suara Merauke",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcFhHeERKQ0szbmg3YklDdU95cUprbGlVcXRzZ2RMaVNDbl90NktGV2ZUNnlqVERVVUdFcm5FN1MtYWNkbGFEQ0gxbHJLcEtNc2RPRC1tWjJKV0ZyT1k2VXVKR3ljMDlhNi1HSHlqYjV3UU5Yd2YxaUpfNGRKZ3ZFRzVBMmtWRmRPZTU0MjRRTllNcjNZeHM4NG9XQnFDdWkyYmhuSVgtdmhBT2VpSHBwemdxbDR0ampGMTZpLWhIMTJuZ1RHTWFrYkZTazBvVGdyeUVETjkxYVdSSmwtS0RSdHAtTG9YV2JNTFQtT3Bn?oc=5",
+          "published_at_utc": "2026-12-08T01:38:50+00:00",
           "category": "Electricity outages",
           "topic_id": "power",
           "kind": "attributed news headline, not independently verified",
@@ -166,7 +186,7 @@
       "id": "transition",
       "heading": "05 · Energy Transition & Project Delivery",
       "finding": "Indonesia's reported EBT share was 15.75% in 2025 versus the revised KEN 2025 reference range of 17–20%. The 2025–2034 RUPTL plans 42.6 GW of renewable additions and 10.3 GW of storage, but these are planned, not commissioned. ESDM's realized 2025 investment was US$18.02bn in Migas versus US$2.31bn in EBTKE, which includes conservation and is not only renewable power-plant capex.",
-      "daily_signal": "No qualified recent headline was selected for this theme in the available feed. This is a monitoring-coverage statement, not evidence that no event occurred. Determine whether the development is an investment proposal, construction milestone, grid energization or commissioned generation, since those represent different levels of delivery.",
+      "daily_signal": "Newly identified attributed headline (CNN Indonesia, 07 Dec 2026 12:51 WIB): PLN Tawarkan 22 Proyek PLTS dan BESS di New Asia Forum 2026 - CNN Indonesia. Analytical test: Determine whether the development is an investment proposal, construction milestone, grid energization or commissioned generation, since those represent different levels of delivery. The headline is not independently verified evidence of operational impact.",
       "implication": "The transition implementation gap remains an important strategic variable: grid connection, dispatch, financing and provincial RUED progress determine whether planned additions translate into generation and lower emissions.",
       "verification_priority": "Check COD, installed and dispatched capacity, regional RUED actuals and project operating data; do not treat announcements or personnel appointments as project completion.",
       "baseline_sources": [
@@ -189,13 +209,24 @@
           "published_at_utc": null
         }
       ],
-      "recent_news_leads": []
+      "recent_news_leads": [
+        {
+          "title": "PLN Tawarkan 22 Proyek PLTS dan BESS di New Asia Forum 2026 - CNN Indonesia",
+          "publisher": "CNN Indonesia",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcENVQzJFRDg3WHhIM1k2bGdyUElKUExFS2dyQ1BDRkExVG1udURqSElsT2JBYUZBWjdEcXdZV3BhUDNXUHlCRG5oLUJWLWotdHRLLWhGTzZMYlBhbkhBZnViaWFLRC12V2FXS0toaTMwdlR6OUoyNWJLMVZjLXNIWHVZU1FSYmFkSjcwNTNmTk8tcXFlaDYycmsydWFiT2ltTG11ZGhRRjZ2eEV5dW43VkN0dUtyblZrdzQ5SF9hYzJ3blpUbXfSAcYBQVVfeXFMT3BDVUMyRUQ4N1h4SDNZNmxnclBJSlBMRUtnckNQQ0ZBMVRtbnVEakhJbE9iQWFGQVo3RHF3WVdwYVAzV1B5QkRuaC1CVi1qLXR0Sy1oRk82TGJQYW5IQWZ1YmlhS0QtdldhV0tLaGkzMHZUejlKMjViSzFWYy1zSFh1WVNRUmJhZEo3MDUzZk5PLXFxZWg2MnJrMnVhYk9pbUxtdWRoUUY2dnhFeXVuN1ZDdHVLcm5Wa3c0OUhfYWMyd25aVG13?oc=5",
+          "published_at_utc": "2026-12-07T05:51:20+00:00",
+          "category": "Energy project commissioning",
+          "topic_id": "projects",
+          "kind": "attributed news headline, not independently verified",
+          "new_since_previous": true
+        }
+      ]
     },
     {
       "id": "carbon",
       "heading": "06 · Carbon Outcomes & Environmental Risk",
       "finding": "The BPS/KLHK inventory shown here ends in 2023; energy-sector emissions were 752.28 MtCO₂e and national emissions 1,360.35 MtCO₂e. These are emitted greenhouse gases, not reported avoided-emission achievements.",
-      "daily_signal": "Newly identified attributed headline (ANTARA News, 06 Dec 2026 21:44 WIB): PLN UID Kalselteng tanam 2.250 pohon di Tahura pulihkan lahan bekas kebakaran - ANTARA News. Analytical test: Verify observed fire area, duration, smoke dispersion and infrastructure proximity before inferring either an emissions increase or energy-system loss. The headline is not independently verified evidence of operational impact.",
+      "daily_signal": "Newly identified attributed headline (Tribratanews, 08 Dec 2026 02:16 WIB): Karhutla Marak Terjadi, BNPB: 99 Persen Karena Faktor Manusia - Tribratanews. Analytical test: Verify observed fire area, duration, smoke dispersion and infrastructure proximity before inferring either an emissions increase or energy-system loss. The headline is not independently verified evidence of operational impact.",
       "implication": "Peatland and forest-fire conditions can affect land-use emissions, haze and infrastructure access; local fire reports do not on their own confirm damage to electricity or fuel assets. National net-zero progress should use updated inventories rather than assuming daily changes.",
       "verification_priority": "Review BNPB/BPBD and KLHK fire measurements, proximity to critical infrastructure, restoration work, and the next verified GHG inventory.",
       "baseline_sources": [
@@ -208,24 +239,24 @@
       ],
       "recent_news_leads": [
         {
-          "title": "PLN UID Kalselteng tanam 2.250 pohon di Tahura pulihkan lahan bekas kebakaran - ANTARA News",
-          "publisher": "ANTARA News",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbUU4VXNjNWMzd3RzemdSUEY0eXdaLUFKcTRwMC05dWZsX0lfdWFpT3ZRcEtGNGF3b3RvNzQ1bVVDdUVpaE5McnhpM0FNc0dCcWFwZTlBTzJUVFlTOEZFN002VnVSNkMwbGhKRVJUdjNpa0tCWVFXQkE5bkVrVzJNY0JyWFc0T0FyNVpVRzA0d0l1TWNxeTJTR25naTVJbGlLZzRQS3dZSGJfaEV3ZDg2Wmdic2dvT0dEUmZiREEtRmdLZ9IBwgFBVV95cUxNbUU4VXNjNWMzd3RzemdSUEY0eXdaLUFKcTRwMC05dWZsX0lfdWFpT3ZRcEtGNGF3b3RvNzQ1bVVDdUVpaE5McnhpM0FNc0dCcWFwZTlBTzJUVFlTOEZFN002VnVSNkMwbGhKRVJUdjNpa0tCWVFXQkE5bkVrVzJNY0JyWFc0T0FyNVpVRzA0d0l1TWNxeTJTR25naTVJbGlLZzRQS3dZSGJfaEV3ZDg2Wmdic2dvT0dEUmZiREEtRmdLZw?oc=5",
-          "published_at_utc": "2026-12-06T14:44:25+00:00",
+          "title": "Karhutla Marak Terjadi, BNPB: 99 Persen Karena Faktor Manusia - Tribratanews",
+          "publisher": "Tribratanews",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTk83UUY1bnRYRU1mRjNhRUFmV0dUMXNaY0JkSDlkclpMemF6N2diOTYtR2FaUm1VS0I5NGx2Ry1LVDJKblBtd3ZhcE5PRS1CZUd3RWtQN2pIZ1hidVc2cm5XSDNyNHhHcnhNUFB4QXpFME1Ub3JKQjB2dXpBV2hPRjh0bmdVN1k2UktPZFdrLWRGb1cxQklOUzJ1RDQ2aGR3b3c?oc=5",
+          "published_at_utc": "2026-12-07T19:16:32+00:00",
           "category": "Forest fires and haze",
           "topic_id": "forest_fire",
           "kind": "attributed news headline, not independently verified",
           "new_since_previous": true
         },
         {
-          "title": "Polisi Telusuri Dugaan Karhutla Sengaja Dibakar di Magetan - Tribratanews",
-          "publisher": "Tribratanews",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeWFySENWdER3OVY5anY0TVdvb0VKY3NiSno4Z3E0ZkZobTdLZUMyR043MUN0UmRPWFNOZTUwVmh0UUJVTUN0eEVod1YzRGJBSzhQTGcwNWFMTkJ4eERVWEt1cFhlSGFSQTBBb1ZRVXc0ZG5MNnRrbmNGUXFtbGY5QTF1a0hjejBEbHdqT1JRbzUwSDVEZVIxcFFiR0pPZGdk?oc=5",
-          "published_at_utc": "2026-12-06T05:01:45+00:00",
+          "title": "Menhut sebut Indonesia prioritaskan penanganan karhutla-kesejahteraan - ANTARA News",
+          "publisher": "ANTARA News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd3RhRGNtdFkxY3Rzb05iVXptaGo5UHNwdlZkdFkyckdJR3JvM0dLVmR5NTVtNk1vbHJuRkJsLTFObk5Cc3h4bFZmWV92anU4b1BCdWdXY3NnS1J3MGZNWnh0NXVDdFZUdmZoX3l4a3hpeE5ZZG9fZWJpSVd0MnBmVDQtSDhudG52ejItVjZ5a3l5TlBWbzdibDJFWFZRUGxUU250bDFCY0JFNk1wRHppddIBswFBVV95cUxNY0xkOUVUSGg3eFlaUXp5bG1IZ2xldl9mN01nc2cyNlVKdjlhQ0Rya3JISDVFcEk3WHpQNVFNOUNCS1oyVFFqcDJPRXZ1QWI0dFpjY3NOUjdndmpNNVduZVV6QWtXZkRwRTFYcWJvQTZIbW11U0s5WGNNUXBOZUtrX0RtaE1faFZYc2wwdFlWZG02dEVfVUNsN0VZSUg0ZXF5bTJtcXFWUHV4TlNuOF9tNnlQNA?oc=5",
+          "published_at_utc": "2026-12-07T12:22:09+00:00",
           "category": "Forest fires and haze",
           "topic_id": "forest_fire",
           "kind": "attributed news headline, not independently verified",
-          "new_since_previous": false
+          "new_since_previous": true
         }
       ]
     },
