@@ -1,11 +1,11 @@
 {
   "schema_version": "sli-catalyst-history-v2",
   "initialized_at_utc": "2026-10-20T06:07:40.191861Z",
-  "published_at_utc": "2026-12-08T23:41:53.061Z",
+  "published_at_utc": "2026-12-08T23:45:33.509Z",
   "provenance_policy": "Shared Git-versioned SLI index deltas. News is publisher-attributed, project/regulation events are changes to the SLI index only. Not independently verified factual changes, firm exposure, or trading alerts.",
   "retention_days": 365,
   "source_snapshots": {
-    "news": "2026-12-08T23:41:52.965168Z",
+    "news": "2026-12-08T23:45:33.407175Z",
     "projects": "2026-10-15",
     "regulations": "2026-10-20",
     "issuers": "2026-10-22",
@@ -13,6 +13,28 @@
   },
   "count": 1800,
   "events": [
+    {
+      "id": "sli-catalyst-51ae116d7af0f5b833",
+      "kind": "news_indexed",
+      "title": "Bahlil Sebut Pabrik Baterai Mobil Listrik Ketiga RI Diresmikan Besok - CNN Indonesia",
+      "detected_at_utc": "2026-12-08T23:45:33.509Z",
+      "source_at_utc": "2026-12-08T14:45:02Z",
+      "date_type": "publisher_publication_date",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONThCV2x6RzdWQTE1S2VGOU14bWlGUDhuc2t1THloWWJOWjVDT1VHb2h6X2J0Mk44eDBEcXNYemk2cE5ISG1uT1RPTGJBVXgwclI1bS02S0diZURhZlNueWZDa1hua2Z1SndWVndYdTM5YWRfcXBpa3ZuaHZUSTVOQ1hhNTBOYTVQV1ItNkdjUXozOHRzNGw5NjhHUHVrdmNYTl9WSk44SmRKYzN2NDZCNTROd3ExWjhlRFZDUXZKcVlhUEtjTFVlaWtTb9IB0AFBVV95cUxNN3AyODR3SzFlc0JCR1k2UjJKY2NGdmFLajNHcVRvQk1UU1lmcWtQb1pzNWlUX0RVcl91dTRCTWh3UGZqOFd4SGlsS0JONnRuOURQMndwZWQ4M2FvQ2JDdTRJdmIyd2ZfcnZqeG5GcVF3NGs3NUxnLXpNQ2dhV3hvOTV4WXlIbXJ0ZVpVMDc0dXRUa0ViekptTU9OUTMxTmdpdm12cnBhOXdXdlBKYXdON19INkFydnlJQm5STmJ0Sk0tWDY5SmJsZGZKaHRHdzFm?oc=5",
+      "publisher": "CNN Indonesia",
+      "sector": "energy",
+      "summary": "Publisher/index metadata only; full article and claims not independently verified.",
+      "project_id": null,
+      "regulation_id": null,
+      "previous": null,
+      "current": null,
+      "provinces": [],
+      "region": "",
+      "ticker_links": [],
+      "evidence_status": "index_change_candidate_not_independently_verified",
+      "impact_status": "not_assessed",
+      "source_count": 1
+    },
     {
       "id": "sli-catalyst-b6ee6431c0abc9ba42",
       "kind": "news_indexed",
@@ -39622,33 +39644,6 @@
       "provinces": [],
       "region": "",
       "ticker_links": [],
-      "evidence_status": "index_change_candidate_not_independently_verified",
-      "impact_status": "not_assessed",
-      "source_count": 1
-    },
-    {
-      "id": "sli-catalyst-4428d9f72e242126b7",
-      "kind": "news_indexed",
-      "title": "Pertamina (PGEO) Bidik PLTP Lumut Balai Unit 3 Beroperasi 2029 - Bisnis.com",
-      "detected_at_utc": "2026-10-22T01:14:53.318Z",
-      "source_at_utc": "2026-10-21T10:21:20Z",
-      "date_type": "publisher_publication_date",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSjl3dXZfMkV3dXBILURMY3BXelc0SndKVm9vbDJfMWVKNEVCcy1zQU04cWIyOUo3bW9Yb1E1T3haTHFCakJmS1NPYnVudTdLVGVKajlDYWE5UXFILUZxMDF6MjcwbXRlUkNGR0M0V1p3UjE4cTI2XzBtOThzWm1NREhkaDRkQTA5OVpzaXo4U1BwdWVXb01PU1NTT3I5aFUyeTZ4amtNWkJnWjdwSVY1eg?oc=5",
-      "publisher": "Bisnis.com",
-      "sector": "energy",
-      "summary": "Publisher/index metadata only; full article and claims not independently verified.",
-      "project_id": null,
-      "regulation_id": null,
-      "previous": null,
-      "current": null,
-      "provinces": [],
-      "region": "",
-      "ticker_links": [
-        {
-          "ticker": "PGEO",
-          "basis": "explicit_headline_identity"
-        }
-      ],
       "evidence_status": "index_change_candidate_not_independently_verified",
       "impact_status": "not_assessed",
       "source_count": 1
