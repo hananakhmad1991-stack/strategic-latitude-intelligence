@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-08T01:59:04.906599+00:00",
+  "checked_at_utc": "2026-12-08T13:12:22.471873+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
     {
@@ -37,6 +37,23 @@
       "status": "Unverified aggregated news lead"
     },
     {
+      "topic": "Russia and energy sanctions",
+      "topic_id": "oil_sanctions",
+      "type": "Geoeconomic",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "general",
+      "title": "Russia's seaborne oil exports set to rise as drone attacks curb refining - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX1RVXy1JZUNPSzZHWjZTR1hpOEdNVV9mWVNXVnZ4aHJNdUdJTmt2X0xFTHpha0pCc19lNTJBUUpLSTNPNm1sWU9sVVhqc0JyQTlia2lKU1N6RGRpVGJzNy1vX1ljakdnRXI5dU94RmFldFVpSUFZb3FMYU8tMG1yRy1JdWpLd3hjM1hhSTMwWEduQzJSRW9nVG8zQ1h3OEVtb3V3Q0Y4emQ1dFFKWDNNdXJzZ2hGdFFP?oc=5",
+      "indexed_at_utc": "2026-12-08T11:04:01+00:00",
+      "impact_pathway": "Export restrictions/physical damage -> trade flow rerouting -> Asia energy prices",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
       "topic": "Asian LNG and gas",
       "topic_id": "lng_asia",
       "type": "Gas supply",
@@ -54,6 +71,40 @@
       "status": "Unverified aggregated news lead"
     },
     {
+      "topic": "Global crude oil & OPEC supply",
+      "topic_id": "oil_supply",
+      "type": "Oil markets",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "general",
+      "title": "Oil prices rise as Hormuz shipping risk outweighs surplus concern - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
+      "indexed_at_utc": "2026-12-08T11:37:12+00:00",
+      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Global crude oil & OPEC supply",
+      "topic_id": "oil_supply",
+      "type": "Oil markets",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "general",
+      "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk - CNBC",
+      "publisher": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kZlRLT0hrQ09HelctOTF0UXkwR3dmdndJcS1SNkwzajhmZ1NGNGdDUW9ReW83d2x0QWNWb3R3R3phR1Y5SXlMQUltYjRJY2lkbjhVd01zZ1BMTzFwSzd0a3hsUzBqZ1pUWW1yUVZVYmt5dnlFSlJvVjJB0gF6QVVfeXFMTWRmVEtPSGtDT0d6Vy05MXRReTBHd2Z2d0lxLVI2TDNqOGZnU0Y0Z0NRb1F5bzd3bHRBY1ZvdHdHemFHVjlJeUxBSW1iNEljaWRuOFV3TXNnUExPMXBLN3RreGxTMGpnWlRZbXJRVlVia3l2eUVKUm9WMkE?oc=5",
+      "indexed_at_utc": "2026-12-08T05:46:52+00:00",
+      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
       "topic": "Geothermal and renewable financing",
       "topic_id": "nre_geothermal",
       "type": "NRE investment",
@@ -62,36 +113,19 @@
         "nre"
       ],
       "subsector": "general",
-      "title": "Future of large hydroelectric power project in Scottish Highlands in doubt - The Guardian",
+      "title": "Future of large hydroelectric power project in Scottish Highlands in doubt | SSE - The Guardian",
       "publisher": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQUk2bHB1S1ZSR1pvZXdfa3NpaVdjWGU5b283MlRNRHZibmFPaXpWbU9sakUwd2VQLUpwV2VQVTQzZmM1TTdmenlXM1YzUXhQa1BsaG1CZHN5dk1vVV95a1FpUk15ZElBSUJnRzNwTGwyb2xyX2dOWHVCZ3VzM1QzbUtGRmJhbWdyZjRUMnlQWUZLdkJfM0dyYmljanhzbGw2a1QwUFpMcUs?oc=5",
       "indexed_at_utc": "2026-12-04T11:21:00+00:00",
       "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Biofuels and international mandates",
-      "topic_id": "nre_biofuels",
-      "type": "Bioenergy trade",
-      "sector": "nre",
-      "sector_tags": [
-        "nre"
-      ],
-      "subsector": "bioenergy",
-      "title": "India SAF Market: Mandates & UCO | Webinar - Argus Media",
-      "publisher": "Argus Media",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IbzNGRnIzMXl2ZnhpUF9qZG15N2pTTEhZbk9sbEd3UVZnRFVhQ0NhdHBfVDB1emxhNDdBcDcxRGZQdXlyaml0OUFOSXp2YlpwenNobkw3M0xDMjEwSFYxZmFHcHJENGlyZFZzdWdsel9IYmE0S1hYRWpB?oc=5",
-      "indexed_at_utc": "2026-12-01T08:00:00+00:00",
-      "impact_pathway": "International biofuel demand and standards -> Indonesian palm oil, FAME and bioethanol prices",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
     }
   ],
   "sector_counts": {
-    "oil_gas": 3,
+    "oil_gas": 6,
     "coal": 0,
-    "nre": 2,
+    "nre": 1,
     "electricity": 0,
     "cross_cutting": 0
   },
