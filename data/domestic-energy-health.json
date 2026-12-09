@@ -1,16 +1,15 @@
 {
-  "checked_at_utc": "2026-12-09T05:57:18.750630+00:00",
-  "found": 29,
-  "errors": [
-    {
-      "topic": "Oil & Gas · upstream / SKK Migas",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "checked_at_utc": "2026-12-09T21:25:33.990131+00:00",
+  "found": 34,
+  "errors": [],
   "topic_counts": [
     {
+      "topic": "Oil & Gas · upstream / SKK Migas",
+      "found": 3
+    },
+    {
       "topic": "Oil & Gas · LNG, HGBT & Jargas",
-      "found": 0
+      "found": 3
     },
     {
       "topic": "Coal · production, RKAB & HBA",
@@ -18,7 +17,7 @@
     },
     {
       "topic": "Coal · DMO, PLN & PLTU supply",
-      "found": 1
+      "found": 0
     },
     {
       "topic": "NRE · solar and wind",
@@ -26,7 +25,7 @@
     },
     {
       "topic": "NRE · geothermal and hydropower",
-      "found": 0
+      "found": 1
     },
     {
       "topic": "NRE · regulation, financing and grid",
@@ -62,14 +61,14 @@
     },
     {
       "topic": "Floods and infrastructure disruption",
-      "found": 1
+      "found": 0
     }
   ],
   "sector_counts": {
-    "oil_gas": 9,
-    "coal": 4,
-    "nre": 11,
-    "electricity": 6,
-    "cross_cutting": 5
+    "oil_gas": 15,
+    "coal": 3,
+    "nre": 12,
+    "electricity": 5,
+    "cross_cutting": 4
   }
 }
