@@ -1,24 +1,7 @@
 {
-  "checked_at_utc": "2026-12-09T11:23:01.011324+00:00",
+  "checked_at_utc": "2026-12-10T02:59:49.628310+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
-    {
-      "topic": "Hormuz and Gulf energy",
-      "topic_id": "oil_shipping",
-      "type": "Maritime chokepoint",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "general",
-      "title": "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas - Bloomberg",
-      "publisher": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3h6R0VBdDJ6c09BQWNmWWhIN0VQTkl3cmhkY1dBcmVhVDZ6MEVrR1VTT0FNNDF2T3B0bXVUV21venZIV3o5cWdCNXVlbzRYZGpPVURmbk9nVDU1ckxnRkFzUjVkNWFMekhGbjE1bG9VVk1NOFB3Y0R1NlU5NHEwa1IxYnJxSHZmSGVxcHBvUlozclo3WXo4dnhhbm5FMVNYMDRHeHhISVppbllzeWtBZHVMdkY?oc=5",
-      "indexed_at_utc": "2026-12-09T01:00:00+00:00",
-      "impact_pathway": "Potential shipping disruption -> freight/insurance -> Indonesian fuel import costs",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
     {
       "topic": "Hormuz and Gulf energy",
       "topic_id": "oil_shipping",
@@ -37,19 +20,19 @@
       "status": "Unverified aggregated news lead"
     },
     {
-      "topic": "Middle East energy infrastructure",
-      "topic_id": "oil_supply",
-      "type": "Infrastructure",
+      "topic": "Hormuz and Gulf energy",
+      "topic_id": "oil_shipping",
+      "type": "Maritime chokepoint",
       "sector": "oil_gas",
       "sector_tags": [
         "oil_gas"
       ],
-      "subsector": "general",
-      "title": "OPEC’s Crude Production Slipped on Saudi Setback, Survey Shows - Bloomberg",
+      "subsector": "downstream",
+      "title": "Tanker Strikes Risk Holding Up Persian Gulf Shuttle Oil Trade - Bloomberg",
       "publisher": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbzNhNTdiQzNOV2Zja1dDUE9IVTRMdG9XUXZ3blhTOVozMzdsMm1CcjQwd2N2dEwtNmhkZkloMXcyNXJXUXZRT3dsTlhOOVJNai16U2Z0M3lobk93SXRkdy1YVS1kLWpHM05ZWS1xaWNyMlRpVGpfQnpFcGlHRDBIM3U3dkRNRlhpbjdvbFBHQ3h4VUNiVFpzOGc4anZhQ0Y2NVRfSm9OYWpaNWktZzM2MC13?oc=5",
-      "indexed_at_utc": "2026-12-07T17:06:21+00:00",
-      "impact_pathway": "Verified production/export outage -> supply balances -> global crude and ICP exposure",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLVJabTJYanJyRzduNGcxTnVKcl9faGJoaU5iTl9EREhnUGxHM090TzY1X2xic045MTkwaTdPRTQ3R01MaVZqVVQxclQ1WFlmN0VmZXBsVzRaVGlMclM4R2FPaHN2RVpWSzBEdUNucjExMUFwSTduM3FmYThmWHY2dUttZnhIemRqME1nMjhtWkJGOEFDODRWSWRMc1dTWnlET1JXYVdaaVRUbGZiYnlwZmJB?oc=5",
+      "indexed_at_utc": "2026-12-08T12:00:52+00:00",
+      "impact_pathway": "Potential shipping disruption -> freight/insurance -> Indonesian fuel import costs",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -71,6 +54,40 @@
       "status": "Unverified aggregated news lead"
     },
     {
+      "topic": "Russia and energy sanctions",
+      "topic_id": "oil_sanctions",
+      "type": "Geoeconomic",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "general",
+      "title": "Russia Ships More Crude as Pacific ESPO Flows Fully Restored - Bloomberg",
+      "publisher": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1lwdGNUOGhMX0dsUEF4QjdONDhrVmFTTnBLOE10NFlULXVmamxIRUJaNHNoazZsZ0dFTVk0d2p0WENCUXJvRjBRa0NHRlpvejZxSktPV3pNNTlaYjBfOTZPUjQwYThLbzUyYzNtZWpDendnYjNfU0p1UDhtSXN1ME9uWnd6YmlYSnpXajAyMWVZOUxXTjRjMmE4MlZpQlZmV2FoNzZoQmNRZkJ3RGQ0MDBucS1TZ25CdkE?oc=5",
+      "indexed_at_utc": "2026-12-08T14:43:19+00:00",
+      "impact_pathway": "Export restrictions/physical damage -> trade flow rerouting -> Asia energy prices",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Asian LNG and gas",
+      "topic_id": "lng_asia",
+      "type": "Gas supply",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "gas_lng",
+      "title": "Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack - Bloomberg",
+      "publisher": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMy1UcE9uRkdHOTIyLU15eW9WVS1iOHFfSTZWdjZ3QWRKUkdtMEdPTVdwUEk4WDMzdl9qUzR1eERjeFg3eHV3d3VJVWFaVXJUZ09wU3RDaHhUVGJwYWtRMFpUYk1UQkhZZk5FSXNhWHhlRG8zQUdjQzdsZGdndlFEZkI2TUphWDlRYkdhTy1UNWJTZzBVZ3RCenZ1R3lsb1Y3UldfUlllNnlfTFdka3pQNVEzdw?oc=5",
+      "indexed_at_utc": "2026-12-08T08:14:23+00:00",
+      "impact_pathway": "Gas supply changes -> Asian LNG pricing -> power and industrial costs",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
       "topic": "Global crude oil & OPEC supply",
       "topic_id": "oil_supply",
       "type": "Oil markets",
@@ -79,10 +96,10 @@
         "oil_gas"
       ],
       "subsector": "general",
-      "title": "Oil prices little changed amid US crude stocks rise, shipping risks - Reuters",
+      "title": "Oil settles $1 lower on hefty US crude stock build - Reuters",
       "publisher": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
-      "indexed_at_utc": "2026-12-09T07:16:25+00:00",
+      "indexed_at_utc": "2026-12-09T20:29:49+00:00",
       "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -101,6 +118,23 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ2hZOEFNekZ6ajFSaHIzYnhZSHpsaFJXQ3FGam1VRWpnTmJkYmMtUDlMQ2F1N3Ata25nN0tGYkZ6UmZBdmhSTEh3UXAwSTlFZ3BUX2czVW9pVjFkZEduTVp3SDMyNzJkZ0NLOWFETXRzSEZfVlVNY0NydDFDV25yTFNiNjJyQ1BPdjd1clJFR2FrclFpbTdHcnIweEZiR1lDb1FPNG5BQ0ctclhaWkdjUHVHN3VOU0tKR0xIcUpyMA?oc=5",
       "indexed_at_utc": "2026-12-09T07:35:43+00:00",
       "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Indonesian coal in global trade",
+      "topic_id": "coal_indonesia_trade",
+      "type": "Indonesia coal trade",
+      "sector": "coal",
+      "sector_tags": [
+        "coal"
+      ],
+      "subsector": "dmo_power",
+      "title": "Planned coal supply cuts threaten nickel smelters - The Jakarta Post",
+      "publisher": "The Jakarta Post",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaWF3dWRfSVNOaDk1dzZpUnpIZ3NyeTNWNHBERHBIOUJPNWlSRVZSMXBWREN2aExKajhPNDAwZGVuUXdsUk9kdEtNQnhnYzFlSTNKM3RoSDBITllsOTZUNDZsUHVJZU9fN1dpYXE0TTZadmVkYXFpa1RLY0ZtNGdFUVh0VTllQTJlZktxODY5WWFKekNzY05jZ1k3STJDb29RWUthSUIybnZNTDZPQ29EeERrVnBmb1dlUHpDeE90TFdLY2ZPZ0RpTUZPdzFPYmxpU2ZXc2cwUTJmZVYwdDF3?oc=5",
+      "indexed_at_utc": "2026-12-10T00:13:40+00:00",
+      "impact_pathway": "Foreign buyer, sanctions and energy-security policy -> Indonesia coal exports and coal state-revenue exposure",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -130,18 +164,18 @@
         "nre"
       ],
       "subsector": "general",
-      "title": "Future of large hydroelectric power project in Scottish Highlands in doubt | SSE - The Guardian",
+      "title": "A CSIRO report is being used to claim renewable energy will increase power bills. What does it really say? - The Guardian",
       "publisher": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQUk2bHB1S1ZSR1pvZXdfa3NpaVdjWGU5b283MlRNRHZibmFPaXpWbU9sakUwd2VQLUpwV2VQVTQzZmM1TTdmenlXM1YzUXhQa1BsaG1CZHN5dk1vVV95a1FpUk15ZElBSUJnRzNwTGwyb2xyX2dOWHVCZ3VzM1QzbUtGRmJhbWdyZjRUMnlQWUZLdkJfM0dyYmljanhzbGw2a1QwUFpMcUs?oc=5",
-      "indexed_at_utc": "2026-12-04T11:21:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTTFtSklSVlN1Q0VEZ3NrNVhEaE4wdVZwa1V5WlQ0Q29kVHJZU1dQZ1BBT2ItT0J0Tk5yMGVQNDMxWEVLcXRtMEVlVlBIajlPUTVSX1prdTgwTjVNOTYzYk9aR3dmcmE2N1BBVDVaalNkcVpKWklYR002U0FZRHo4X24xODhsOGg1MUJYUVZGaHVGZTRiSFVWTUZRTjdwcjY4QnBCQ2FpMHprSGZvYnBVSWlIY00?oc=5",
+      "indexed_at_utc": "2026-12-09T04:04:00+00:00",
       "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     }
   ],
   "sector_counts": {
-    "oil_gas": 6,
-    "coal": 0,
+    "oil_gas": 7,
+    "coal": 1,
     "nre": 2,
     "electricity": 0,
     "cross_cutting": 0
