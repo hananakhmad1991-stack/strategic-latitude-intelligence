@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-10T22:29:08Z",
+  "generated_at_utc": "2026-12-11T14:56:37Z",
   "audit_state": "complete",
   "scope": "All data/*.json files and all .github/workflows/*.yml files in main at audit time.",
   "source_semantics": "Workflow freshness does not guarantee source completeness or official verification. News candidates do not modify legal status/project operations. Static historical vintages are not current observations.",
@@ -13,7 +13,7 @@
     "auto_discovery_datasets": 14,
     "curated_or_archival_datasets": 156,
     "other_datasets": 1,
-    "overdue_or_broken_datasets": 9,
+    "overdue_or_broken_datasets": 2,
     "unmanaged_datasets": 156,
     "workflow_failures_latest": 6,
     "workflow_status_api_errors": 0
@@ -27,51 +27,9 @@
     },
     {
       "kind": "dataset",
-      "id": "data/energy-actors-status.json",
-      "status": "overdue",
-      "note": "Leadership watch should not auto-replace current officials without unambiguous legal appointment."
-    },
-    {
-      "kind": "dataset",
-      "id": "data/energy-biofuels-watch.json",
-      "status": "overdue",
-      "note": "Source/news candidate monitor, not a verified project or legal status change."
-    },
-    {
-      "kind": "dataset",
-      "id": "data/energy-ccs-updates.json",
-      "status": "overdue",
-      "note": "Automatic numeric-source ingestion; check publisher date and source errors."
-    },
-    {
-      "kind": "dataset",
-      "id": "data/energy-events.json",
-      "status": "overdue",
-      "note": "Events are discovered from public announcements; validate cancellations and actual dates."
-    },
-    {
-      "kind": "dataset",
-      "id": "data/energy-policy-leads.json",
-      "status": "overdue",
-      "note": "Source/news candidate monitor, not a verified project or legal status change."
-    },
-    {
-      "kind": "dataset",
       "id": "data/energy-prices.json",
       "status": "overdue",
       "note": "Automatic numeric-source ingestion; check publisher date and source errors."
-    },
-    {
-      "kind": "dataset",
-      "id": "data/regulatory-monitor.json",
-      "status": "overdue",
-      "note": "Document changes and policy news are review candidates; the legally effective law graph remains curated."
-    },
-    {
-      "kind": "dataset",
-      "id": "data/research-signal-radar.json",
-      "status": "overdue",
-      "note": "Source/news candidate monitor, not a verified project or legal status change."
     },
     {
       "kind": "workflow",
@@ -155,11 +113,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T08:55:31Z",
-        "updated_at": "2026-12-10T08:55:50Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48509295709",
+        "created_at": "2026-12-11T07:11:54Z",
+        "updated_at": "2026-12-11T07:12:13Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48734346512",
         "event": "schedule",
-        "workflow_run_id": 48509295709
+        "workflow_run_id": 48734346512
       }
     },
     {
@@ -207,11 +165,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T10:45:34Z",
-        "updated_at": "2026-12-10T10:47:38Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48528344303",
+        "created_at": "2026-12-11T04:20:11Z",
+        "updated_at": "2026-12-11T04:22:14Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48712448068",
         "event": "schedule",
-        "workflow_run_id": 48528344303
+        "workflow_run_id": 48712448068
       }
     },
     {
@@ -304,11 +262,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T14:38:00Z",
-        "updated_at": "2026-12-10T14:38:31Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48570159777",
+        "created_at": "2026-12-11T07:41:43Z",
+        "updated_at": "2026-12-11T07:42:11Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48738435745",
         "event": "schedule",
-        "workflow_run_id": 48570159777
+        "workflow_run_id": 48738435745
       }
     },
     {
@@ -327,11 +285,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T03:13:13Z",
-        "updated_at": "2026-12-10T03:14:29Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48462650278",
+        "created_at": "2026-12-10T22:56:03Z",
+        "updated_at": "2026-12-10T22:57:04Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48667387090",
         "event": "schedule",
-        "workflow_run_id": 48462650278
+        "workflow_run_id": 48667387090
       }
     },
     {
@@ -359,11 +317,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T05:47:05Z",
-        "updated_at": "2026-12-10T05:47:24Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48482174546",
+        "created_at": "2026-12-11T12:06:25Z",
+        "updated_at": "2026-12-11T12:06:42Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48779248102",
         "event": "schedule",
-        "workflow_run_id": 48482174546
+        "workflow_run_id": 48779248102
       }
     },
     {
@@ -381,11 +339,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T03:41:38Z",
-        "updated_at": "2026-12-10T03:41:52Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48466297576",
+        "created_at": "2026-12-10T23:34:25Z",
+        "updated_at": "2026-12-10T23:34:38Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48673661819",
         "event": "schedule",
-        "workflow_run_id": 48466297576
+        "workflow_run_id": 48673661819
       }
     },
     {
@@ -413,11 +371,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T18:52:15Z",
-        "updated_at": "2026-12-10T18:52:32Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48621336502",
+        "created_at": "2026-12-11T11:07:30Z",
+        "updated_at": "2026-12-11T11:07:57Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48770112845",
         "event": "schedule",
-        "workflow_run_id": 48621336502
+        "workflow_run_id": 48770112845
       }
     },
     {
@@ -435,11 +393,11 @@
       "last_run": {
         "status": "in_progress",
         "conclusion": null,
-        "created_at": "2026-12-10T22:29:03Z",
-        "updated_at": "2026-12-10T22:29:06Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48662819746",
+        "created_at": "2026-12-11T14:56:27Z",
+        "updated_at": "2026-12-11T14:56:31Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48807835230",
         "event": "schedule",
-        "workflow_run_id": 48662819746
+        "workflow_run_id": 48807835230
       }
     },
     {
@@ -457,11 +415,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T03:26:46Z",
-        "updated_at": "2026-12-10T03:26:57Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48464408472",
+        "created_at": "2026-12-11T06:02:16Z",
+        "updated_at": "2026-12-11T06:02:30Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48725161398",
         "event": "schedule",
-        "workflow_run_id": 48464408472
+        "workflow_run_id": 48725161398
       }
     },
     {
@@ -479,11 +437,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T03:36:51Z",
-        "updated_at": "2026-12-10T03:37:00Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48465701665",
+        "created_at": "2026-12-10T23:29:29Z",
+        "updated_at": "2026-12-10T23:29:39Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48672852349",
         "event": "schedule",
-        "workflow_run_id": 48465701665
+        "workflow_run_id": 48672852349
       }
     },
     {
@@ -522,11 +480,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T18:08:07Z",
-        "updated_at": "2026-12-10T18:09:05Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48612557609",
+        "created_at": "2026-12-11T09:14:22Z",
+        "updated_at": "2026-12-11T09:14:59Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48752188826",
         "event": "schedule",
-        "workflow_run_id": 48612557609
+        "workflow_run_id": 48752188826
       }
     },
     {
@@ -609,11 +567,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T00:16:26Z",
-        "updated_at": "2026-12-10T00:16:43Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48438227742",
+        "created_at": "2026-12-11T02:48:37Z",
+        "updated_at": "2026-12-11T02:48:56Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48701021869",
         "event": "schedule",
-        "workflow_run_id": 48438227742
+        "workflow_run_id": 48701021869
       }
     },
     {
@@ -629,11 +587,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T14:37:40Z",
-        "updated_at": "2026-12-10T14:38:00Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48570094817",
+        "created_at": "2026-12-11T07:41:32Z",
+        "updated_at": "2026-12-11T07:41:47Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48738412721",
         "event": "schedule",
-        "workflow_run_id": 48570094817
+        "workflow_run_id": 48738412721
       }
     },
     {
@@ -713,11 +671,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T04:07:22Z",
-        "updated_at": "2026-12-10T04:10:54Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48469552628",
+        "created_at": "2026-12-11T00:05:00Z",
+        "updated_at": "2026-12-11T00:08:12Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48678337225",
         "event": "schedule",
-        "workflow_run_id": 48469552628
+        "workflow_run_id": 48678337225
       }
     },
     {
@@ -745,11 +703,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T05:48:00Z",
-        "updated_at": "2026-12-10T05:48:29Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48482290264",
+        "created_at": "2026-12-11T12:07:03Z",
+        "updated_at": "2026-12-11T12:07:30Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48779345430",
         "event": "schedule",
-        "workflow_run_id": 48482290264
+        "workflow_run_id": 48779345430
       }
     },
     {
@@ -899,11 +857,11 @@
       "last_run": {
         "status": "in_progress",
         "conclusion": null,
-        "created_at": "2026-12-10T22:29:00Z",
-        "updated_at": "2026-12-10T22:29:04Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48662812762",
+        "created_at": "2026-12-11T14:56:31Z",
+        "updated_at": "2026-12-11T14:56:35Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48807847925",
         "event": "schedule",
-        "workflow_run_id": 48662812762
+        "workflow_run_id": 48807847925
       }
     },
     {
@@ -1053,11 +1011,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T03:28:57Z",
-        "updated_at": "2026-12-10T03:29:13Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48464681353",
+        "created_at": "2026-12-10T23:20:25Z",
+        "updated_at": "2026-12-10T23:20:37Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48671393331",
         "event": "schedule",
-        "workflow_run_id": 48464681353
+        "workflow_run_id": 48671393331
       }
     },
     {
@@ -1075,11 +1033,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T10:31:07Z",
-        "updated_at": "2026-12-10T10:31:20Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48525821353",
+        "created_at": "2026-12-11T11:37:46Z",
+        "updated_at": "2026-12-11T11:37:57Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48774842501",
         "event": "schedule",
-        "workflow_run_id": 48525821353
+        "workflow_run_id": 48774842501
       }
     },
     {
@@ -1414,11 +1372,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T11:33:24Z",
-        "updated_at": "2026-12-10T11:34:30Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48536576726",
+        "created_at": "2026-12-11T04:44:43Z",
+        "updated_at": "2026-12-11T04:44:57Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48715513789",
         "event": "schedule",
-        "workflow_run_id": 48536576726
+        "workflow_run_id": 48715513789
       }
     },
     {
@@ -1770,11 +1728,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T22:25:17Z",
-        "updated_at": "2026-12-10T22:25:27Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48662159755",
-        "event": "schedule",
-        "workflow_run_id": 48662159755
+        "created_at": "2026-12-11T12:07:31Z",
+        "updated_at": "2026-12-11T12:07:41Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48779417448",
+        "event": "workflow_run",
+        "workflow_run_id": 48779417448
       }
     },
     {
@@ -1832,11 +1790,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T08:54:04Z",
-        "updated_at": "2026-12-10T08:54:19Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48509056190",
+        "created_at": "2026-12-11T07:10:59Z",
+        "updated_at": "2026-12-11T07:11:13Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48734220473",
         "event": "schedule",
-        "workflow_run_id": 48509056190
+        "workflow_run_id": 48734220473
       }
     },
     {
@@ -1872,11 +1830,11 @@
       "last_run": {
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-10T22:25:30Z",
-        "updated_at": "2026-12-10T22:26:18Z",
-        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48662197890",
+        "created_at": "2026-12-11T12:07:43Z",
+        "updated_at": "2026-12-11T12:08:18Z",
+        "url": "https://github.com/hananakhmad1991-stack/strategic-latitude-intelligence/actions/runs/48779446008",
         "event": "workflow_run",
-        "workflow_run_id": 48662197890
+        "workflow_run_id": 48779446008
       }
     },
     {
@@ -2014,10 +1972,10 @@
       "priority": "normal",
       "status": "curated_not_automated",
       "last_record_key": "checked_at_utc",
-      "last_record_utc": "2026-12-10T08:55:42.325933Z",
+      "last_record_utc": "2026-12-11T07:12:07.460889Z",
       "age_hours_since_record": null,
       "publisher_metadata": {
-        "checked_at_utc": "2026-12-10T08:55:42.325933+00:00"
+        "checked_at_utc": "2026-12-11T07:12:07.460889+00:00"
       },
       "scheduled_writers": [],
       "cadence_hours": null,
@@ -2114,10 +2072,10 @@
       "priority": "high",
       "status": "overdue",
       "last_record_key": "checked_at_utc",
-      "last_record_utc": "2026-12-10T10:45:40.994602Z",
-      "age_hours_since_record": 11.72,
+      "last_record_utc": "2026-12-11T04:20:17.514548Z",
+      "age_hours_since_record": 10.61,
       "publisher_metadata": {
-        "checked_at_utc": "2026-12-10T10:45:40.994602+00:00"
+        "checked_at_utc": "2026-12-11T04:20:17.514548+00:00"
       },
       "scheduled_writers": [
         "commodity-market-prices.yml"
@@ -2166,7 +2124,7 @@
       "status": "recent_check",
       "last_record_key": "generated_at_utc",
       "last_record_utc": "2026-12-10T17:09:13.532187Z",
-      "age_hours_since_record": 5.33,
+      "age_hours_since_record": 21.79,
       "publisher_metadata": {
         "generated_at_utc": "2026-12-10T17:09:13.532187+00:00"
       },
@@ -2201,10 +2159,10 @@
       "priority": "normal",
       "status": "recent_check",
       "last_record_key": "checked_at_utc",
-      "last_record_utc": "2026-12-10T14:38:07.552106Z",
-      "age_hours_since_record": 7.85,
+      "last_record_utc": "2026-12-11T07:41:48.695278Z",
+      "age_hours_since_record": 7.25,
       "publisher_metadata": {
-        "checked_at_utc": "2026-12-10T14:38:07.552106+00:00"
+        "checked_at_utc": "2026-12-11T07:41:48.695278+00:00"
       },
       "scheduled_writers": [
         "domestic-energy-watch.yml"
@@ -2220,10 +2178,10 @@
       "priority": "normal",
       "status": "recent_check",
       "last_record_key": "checked_at_utc",
-      "last_record_utc": "2026-12-10T14:38:07.552106Z",
-      "age_hours_since_record": 7.85,
+      "last_record_utc": "2026-12-11T07:41:48.695278Z",
+      "age_hours_since_record": 7.25,
       "publisher_metadata": {
-        "checked_at_utc": "2026-12-10T14:38:07.552106+00:00"
+        "checked_at_utc": "2026-12-11T07:41:48.695278+00:00"
       },
       "scheduled_writers": [
         "domestic-energy-watch.yml"
@@ -2237,12 +2195,12 @@
       "group": "Energy & Electricity",
       "mode": "automated_discovery",
       "priority": "high",
-      "status": "overdue",
+      "status": "recent_check",
       "last_record_key": "checked_at_utc",
-      "last_record_utc": "2026-12-10T03:13:19.715365Z",
-      "age_hours_since_record": 19.26,
+      "last_record_utc": "2026-12-10T22:56:10.920480Z",
+      "age_hours_since_record": 16.01,
       "publisher_metadata": {
-        "checked_at_utc": "2026-12-10T03:13:19.715365+00:00"
+        "checked_at_utc": "2026-12-10T22:56:10.920480+00:00"
       },
       "scheduled_writers": [
         "energy-actor-watch.yml"
@@ -2271,12 +2229,12 @@
       "group": "Energy & Electricity",
       "mode": "automated_discovery",
       "priority": "normal",
-      "status": "overdue",
+      "status": "recent_check",
       "last_record_key": "checked_at_utc",
-      "last_record_utc": "2026-12-10T05:47:11.138199Z",
-      "age_hours_since_record": 16.7,
+      "last_record_utc": "2026-12-11T12:06:31.660831Z",
+      "age_hours_since_record": 2.84,
       "publisher_metadata": {
-        "checked_at_utc": "2026-12-10T05:47:11.138199+00:00"
+        "checked_at_utc": "2026-12-11T12:06:31.660831+00:00"
       },
       "scheduled_writers": [
         "energy-biofuels-watch.yml"
@@ -2307,12 +2265,12 @@
       "group": "Energy & Electricity",
       "mode": "automated_numeric",
       "priority": "normal",
-      "status": "overdue",
+      "status": "recent_check",
       "last_record_key": "checked_at_utc",
-      "last_record_utc": "2026-12-10T03:41:45.316902Z",
-      "age_hours_since_record": 18.79,
+      "last_record_utc": "2026-12-10T23:34:31.619629Z",
+      "age_hours_since_record": 15.37,
       "publisher_metadata": {
-        "checked_at_utc": "2026-12-10T03:41:45.316902+00:00"
+        "checked_at_utc": "2026-12-10T23:34:31.619629+00:00"
       },
       "scheduled_writers": [
         "energy-ccs-watch.yml"
@@ -2345,10 +2303,10 @@
       "priority": "normal",
       "status": "recent_check",
       "last_record_key": "checked_at_utc",
-      "last_record_utc": "2026-12-10T18:52:22.151409Z",
-      "age_hours_since_record": 3.61,
+      "last_record_utc": "2026-12-11T11:07:47.166929Z",
+      "age_hours_since_record": 3.81,
       "publisher_metadata": {
-        "checked_at_utc": "2026-12-10T18:52:22.151409+00:00"
+        "checked_at_utc": "2026-12-11T11:07:47.166929+00:00"
       },
       "scheduled_writers": [
         "energy-ev-watch.yml"
@@ -2396,13 +2354,13 @@
       "group": "Energy & Electricity",
       "mode": "automated_discovery",
       "priority": "medium",
-      "status": "overdue",
+      "status": "recent_check",
       "last_record_key": "generated_at_utc",
-      "last_record_utc": "2026-12-10T02:56:05.338501Z",
-      "age_hours_since_record": 19.55,
+      "last_record_utc": "2026-12-10T22:29:38.299401Z",
+      "age_hours_since_record": 16.45,
       "publisher_metadata": {
-        "generated_at_utc": "2026-12-10T02:56:05.338501+00:00",
-        "date_wib": "2026-12-10"
+        "generated_at_utc": "2026-12-10T22:29:38.299401+00:00",
+        "date_wib": "2026-12-11"
       },
       "scheduled_writers": [
         "energy-events-watch.yml"
@@ -2471,10 +2429,10 @@
       "priority": "normal",
       "status": "recent_check",
       "last_record_key": "checked_at_utc",
-      "last_record_utc": "2026-12-10T03:26:51.760638Z",
-      "age_hours_since_record": 19.04,
+      "last_record_utc": "2026-12-11T06:02:23.158470Z",
+      "age_hours_since_record": 8.9,
       "publisher_metadata": {
-        "checked_at_utc": "2026-12-10T03:26:51.760638+00:00"
+        "checked_at_utc": "2026-12-11T06:02:23.158470+00:00"
       },
       "scheduled_writers": [
         "energy-infrastructure-watch.yml"
@@ -2505,12 +2463,12 @@
       "group": "Energy & Electricity",
       "mode": "automated_discovery",
       "priority": "normal",
-      "status": "overdue",
+      "status": "recent_check",
       "last_record_key": "checked_at_utc",
-      "last_record_utc": "2026-12-10T03:36:56.770866Z",
-      "age_hours_since_record": 18.87,
+      "last_record_utc": "2026-12-10T23:29:35.884717Z",
+      "age_hours_since_record": 15.45,
       "publisher_metadata": {
-        "checked_at_utc": "2026-12-10T03:36:56.770866+00:00"
+        "checked_at_utc": "2026-12-10T23:29:35.884717+00:00"
       },
       "scheduled_writers": [
         "energy-policy-watch.yml"
@@ -2544,7 +2502,7 @@
       "status": "overdue",
       "last_record_key": "checked_at_utc",
       "last_record_utc": "2026-11-27T10:02:21.754652Z",
-      "age_hours_since_record": 324.45,
+      "age_hours_since_record": 340.9,
       "publisher_metadata": {
         "checked_at_utc": "2026-11-27T10:02:21.754652+00:00"
       },
@@ -2661,10 +2619,10 @@
       "priority": "normal",
       "status": "recent_check",
       "last_record_key": "checked_at_utc",
-      "last_record_utc": "2026-12-10T18:08:14.989924Z",
-      "age_hours_since_record": 4.35,
+      "last_record_utc": "2026-12-11T09:14:27.535740Z",
+      "age_hours_since_record": 5.7,
       "publisher_metadata": {
-        "checked_at_utc": "2026-12-10T18:08:14.989924+00:00"
+        "checked_at_utc": "2026-12-11T09:14:27.535740+00:00"
       },
       "scheduled_writers": [
         "geopolitical-energy-watch.yml"
@@ -2680,10 +2638,10 @@
       "priority": "normal",
       "status": "recent_check",
       "last_record_key": "checked_at_utc",
-      "last_record_utc": "2026-12-10T18:08:14.989924Z",
-      "age_hours_since_record": 4.35,
+      "last_record_utc": "2026-12-11T09:14:27.535740Z",
+      "age_hours_since_record": 5.7,
       "publisher_metadata": {
-        "checked_at_utc": "2026-12-10T18:08:14.989924+00:00"
+        "checked_at_utc": "2026-12-11T09:14:27.535740+00:00"
       },
       "scheduled_writers": [
         "geopolitical-energy-watch.yml"
@@ -2901,7 +2859,7 @@
       "last_record_utc": "2026-10-15T00:00:00Z",
       "age_hours_since_record": null,
       "publisher_metadata": {
-        "last_refresh_attempt_utc": "2026-12-10T00:16:35.489446+00:00",
+        "last_refresh_attempt_utc": "2026-12-11T02:48:43.898816+00:00",
         "as_of": "2026-10-15"
       },
       "scheduled_writers": [
@@ -2918,10 +2876,10 @@
       "priority": "normal",
       "status": "curated_not_automated",
       "last_record_key": "checked_at_utc",
-      "last_record_utc": "2026-12-10T14:37:48.526829Z",
+      "last_record_utc": "2026-12-11T07:41:38.466810Z",
       "age_hours_since_record": null,
       "publisher_metadata": {
-        "checked_at_utc": "2026-12-10T14:37:48.526829+00:00"
+        "checked_at_utc": "2026-12-11T07:41:38.466810+00:00"
       },
       "scheduled_writers": [],
       "cadence_hours": null,
@@ -3244,12 +3202,12 @@
       "group": "Governance & Regulations",
       "mode": "automated_discovery",
       "priority": "critical",
-      "status": "overdue",
+      "status": "recent_check",
       "last_record_key": "checked_at_utc",
-      "last_record_utc": "2026-12-10T04:07:29Z",
-      "age_hours_since_record": 18.36,
+      "last_record_utc": "2026-12-11T00:05:09Z",
+      "age_hours_since_record": 14.86,
       "publisher_metadata": {
-        "checked_at_utc": "2026-12-10T04:07:29Z"
+        "checked_at_utc": "2026-12-11T00:05:09Z"
       },
       "scheduled_writers": [
         "regulatory-change-monitor.yml"
@@ -3263,12 +3221,12 @@
       "group": "Other / Reference",
       "mode": "automated_discovery",
       "priority": "normal",
-      "status": "overdue",
+      "status": "recent_check",
       "last_record_key": "generated_at_utc",
-      "last_record_utc": "2026-12-10T05:48:07.234986Z",
-      "age_hours_since_record": 16.68,
+      "last_record_utc": "2026-12-11T12:07:09.746822Z",
+      "age_hours_since_record": 2.82,
       "publisher_metadata": {
-        "generated_at_utc": "2026-12-10T05:48:07.234986+00:00"
+        "generated_at_utc": "2026-12-11T12:07:09.746822+00:00"
       },
       "scheduled_writers": [
         "research-signal-radar.yml"
@@ -3383,7 +3341,7 @@
       "status": "recent_check",
       "last_record_key": "checked_at_utc",
       "last_record_utc": "2026-12-10T15:23:09.014270Z",
-      "age_hours_since_record": 7.1,
+      "age_hours_since_record": 23.56,
       "publisher_metadata": {
         "checked_at_utc": "2026-12-10T15:23:09.014270+00:00"
       },
@@ -3925,7 +3883,7 @@
       "status": "recent_check",
       "last_record_key": "generated_at_utc",
       "last_record_utc": "2026-12-10T15:26:03.283596Z",
-      "age_hours_since_record": 7.05,
+      "age_hours_since_record": 23.51,
       "publisher_metadata": {
         "generated_at_utc": "2026-12-10T15:26:03.283596+00:00"
       },
@@ -4262,7 +4220,7 @@
       "status": "recent_check",
       "last_record_key": "last_success_utc",
       "last_record_utc": "2026-12-08T13:26:49Z",
-      "age_hours_since_record": 57.04,
+      "age_hours_since_record": 73.5,
       "publisher_metadata": {
         "last_success_utc": "2026-12-08T13:26:49Z"
       },
@@ -4475,7 +4433,7 @@
       "status": "recent_check",
       "last_record_key": "checked_at_utc",
       "last_record_utc": "2026-12-10T17:05:25Z",
-      "age_hours_since_record": 5.4,
+      "age_hours_since_record": 21.85,
       "publisher_metadata": {
         "checked_at_utc": "2026-12-10T17:05:25Z"
       },
