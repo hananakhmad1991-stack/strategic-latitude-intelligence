@@ -1,7 +1,12 @@
 {
-  "checked_at_utc": "2026-12-12T18:36:19.879050+00:00",
-  "found": 37,
-  "errors": [],
+  "checked_at_utc": "2026-12-13T09:11:11.767683+00:00",
+  "found": 36,
+  "errors": [
+    {
+      "topic": "Energy regulations and permits",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "topic_counts": [
     {
       "topic": "Oil & Gas · upstream / SKK Migas",
@@ -25,7 +30,7 @@
     },
     {
       "topic": "NRE · geothermal and hydropower",
-      "found": 1
+      "found": 2
     },
     {
       "topic": "NRE · regulation, financing and grid",
@@ -56,10 +61,6 @@
       "found": 3
     },
     {
-      "topic": "Energy regulations and permits",
-      "found": 2
-    },
-    {
       "topic": "Floods and infrastructure disruption",
       "found": 0
     }
@@ -67,7 +68,7 @@
   "sector_counts": {
     "oil_gas": 16,
     "coal": 5,
-    "nre": 13,
+    "nre": 12,
     "electricity": 6,
     "cross_cutting": 2
   }
