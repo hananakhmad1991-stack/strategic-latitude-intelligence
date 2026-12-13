@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-13T03:15:39.775616+00:00",
+  "checked_at_utc": "2026-12-13T18:22:57.532813+00:00",
   "status": "ok",
   "market_data_notice": "Futures are INDICATIVE public Yahoo quotes (may be delayed, market closed, or upstream unavailable). Not licensed live LME prices. IMF/FRED series are monthly averages, NOT intraday quotes.",
   "license_notice": "Market-data redistribution, especially for commercial products, may require provider licences. Obtain a licensed data API before promoting this as real-time trading-grade market data.",
@@ -12,9 +12,9 @@
       "sector": "energy",
       "tier": "indicative_futures",
       "value": 83.04,
-      "previous": 92.76,
-      "change": -9.72,
-      "change_percent": -10.4787,
+      "previous": 95.84,
+      "change": -12.8,
+      "change_percent": -13.3556,
       "unit": "USD/bbl",
       "observed_at_utc": "2026-12-11T21:59:33+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
@@ -23,10 +23,6 @@
       "market": "ICE Brent continuous",
       "refresh_class": "Indicative / may be delayed",
       "history": [
-        {
-          "observed_at_utc": "2026-11-12T05:00:00+00:00",
-          "value": 95.82
-        },
         {
           "observed_at_utc": "2026-11-13T05:00:00+00:00",
           "value": 95.839996
@@ -105,7 +101,7 @@
         },
         {
           "observed_at_utc": "2026-12-11T05:00:00+00:00",
-          "value": 84.769997
+          "value": 83.040001
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -116,9 +112,9 @@
       "sector": "energy",
       "tier": "indicative_futures",
       "value": 77.2,
-      "previous": 86.53,
-      "change": -9.33,
-      "change_percent": -10.7824,
+      "previous": 88.56,
+      "change": -11.36,
+      "change_percent": -12.8275,
       "unit": "USD/bbl",
       "observed_at_utc": "2026-12-11T21:59:58+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
@@ -127,10 +123,6 @@
       "market": "NYMEX WTI continuous",
       "refresh_class": "Indicative / may be delayed",
       "history": [
-        {
-          "observed_at_utc": "2026-11-12T05:00:00+00:00",
-          "value": 88.739998
-        },
         {
           "observed_at_utc": "2026-11-13T05:00:00+00:00",
           "value": 88.559998
@@ -220,9 +212,9 @@
       "sector": "energy",
       "tier": "indicative_futures",
       "value": 3.971,
-      "previous": 3.215,
-      "change": 0.756,
-      "change_percent": 23.5148,
+      "previous": 3.23,
+      "change": 0.741,
+      "change_percent": 22.9412,
       "unit": "USD/MMBtu",
       "observed_at_utc": "2026-12-11T21:59:55+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
@@ -231,10 +223,6 @@
       "market": "NYMEX Henry Hub continuous",
       "refresh_class": "Indicative / may be delayed",
       "history": [
-        {
-          "observed_at_utc": "2026-11-12T05:00:00+00:00",
-          "value": 3.34
-        },
         {
           "observed_at_utc": "2026-11-13T05:00:00+00:00",
           "value": 3.23
@@ -324,9 +312,9 @@
       "sector": "minerals",
       "tier": "indicative_futures",
       "value": 5.464,
-      "previous": 6.274,
-      "change": -0.81,
-      "change_percent": -12.9104,
+      "previous": 6.08,
+      "change": -0.616,
+      "change_percent": -10.1316,
       "unit": "USD/lb",
       "observed_at_utc": "2026-12-11T21:59:58+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
@@ -335,10 +323,6 @@
       "market": "COMEX HG; not LME copper",
       "refresh_class": "Indicative / may be delayed",
       "history": [
-        {
-          "observed_at_utc": "2026-11-12T05:00:00+00:00",
-          "value": 6.1825
-        },
         {
           "observed_at_utc": "2026-11-13T05:00:00+00:00",
           "value": 6.0795
@@ -417,7 +401,7 @@
         },
         {
           "observed_at_utc": "2026-12-11T05:00:00+00:00",
-          "value": 5.389
+          "value": 5.464
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -428,9 +412,9 @@
       "sector": "minerals",
       "tier": "indicative_futures",
       "value": 3743.7,
-      "previous": 4000.5,
-      "change": -256.8,
-      "change_percent": -6.4192,
+      "previous": 3886.3,
+      "change": -142.6,
+      "change_percent": -3.6693,
       "unit": "USD/troy oz",
       "observed_at_utc": "2026-12-11T21:59:55+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
@@ -439,10 +423,6 @@
       "market": "COMEX GC",
       "refresh_class": "Indicative / may be delayed",
       "history": [
-        {
-          "observed_at_utc": "2026-11-12T05:00:00+00:00",
-          "value": 3885.300049
-        },
         {
           "observed_at_utc": "2026-11-13T05:00:00+00:00",
           "value": 3886.300049
@@ -532,9 +512,9 @@
       "sector": "minerals",
       "tier": "indicative_futures",
       "value": 43.682,
-      "previous": 51.881,
-      "change": -8.199,
-      "change_percent": -15.8035,
+      "previous": 49.031,
+      "change": -5.349,
+      "change_percent": -10.9094,
       "unit": "USD/troy oz",
       "observed_at_utc": "2026-12-11T21:59:59+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
@@ -543,10 +523,6 @@
       "market": "COMEX SI",
       "refresh_class": "Indicative / may be delayed",
       "history": [
-        {
-          "observed_at_utc": "2026-11-12T05:00:00+00:00",
-          "value": 49.972
-        },
         {
           "observed_at_utc": "2026-11-13T05:00:00+00:00",
           "value": 49.030998
@@ -625,7 +601,7 @@
         },
         {
           "observed_at_utc": "2026-12-11T05:00:00+00:00",
-          "value": 43.292
+          "value": 43.681999
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
