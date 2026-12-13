@@ -1,11 +1,20 @@
 {
-  "checked_at_utc": "2026-12-12T09:40:59.625412+00:00",
+  "checked_at_utc": "2026-12-13T04:34:59.483010+00:00",
   "verification_method": "Cabinet + ministry-source matching for ministers, role-linked ESDM leadership profile for director generals, expanded Pertamina/PLN/DPR/DPD/Presidential adviser public-source scans for candidate changes. News headlines cannot auto-replace non-government officeholders.",
   "current_actor_count": 70,
   "official_sources_checked": 22,
   "verified_auto_changes": [],
   "requires_review": [],
   "appointment_headline_leads": [
+    {
+      "topic": "Upstream and downstream bodies",
+      "title": "Bupati Asahan Hadiri Pelantikan DPD WALUBI Sumut di Medan - Indragirione.com",
+      "publisher": "Indragirione.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNkFIZFAtRTktYUlKdnJLRWgzTDQ5LWd1SGYwYTdVVkdkaWtmTVZzZVZSak8zc1lUN3oyUzRKbmFjSUl4ZkthOXZqVVBKYkVLYmdQUmhFNEp5MnA2ZlN2UEtpQ2ZFbWpha01FdVVZYVVQUGJWSTFFWUVSbmhsOWhOSi1ZN3VrUFFZZlJ4eXM2ZzdFVGRGWVlla2tR0gGfAUFVX3lxTE93Vi1haF90QU9lRlBvcWtURVZvWERac1dlX0N6ak03d2VzU0V4c2NRbDFYUGVMOXhGRld4dmtpN3RRbHNwY0J2R0EtUG52NDNNbVV6OVlGdmVYUlZkcldEbG8zTWJCYW41Uk9TNUF2dTlmTzBXYWlxb2ROVGZWRWhpZTBtckFJWkFBNUxNU0FNVGk4OUU3a0IzczJDczd3NA?oc=5",
+      "published_at_utc": "2026-12-12T08:53:00+00:00",
+      "verified": false,
+      "status": "Appointment headline candidate only"
+    },
     {
       "topic": "Upstream and downstream bodies",
       "title": "Danramil Mojoagung Hadiri Pelantikan Kepala Dusun Bandongrangkang - Indragirione.com",
@@ -158,15 +167,6 @@
       "published_at_utc": "2026-12-09T13:17:40+00:00",
       "verified": false,
       "status": "Appointment headline candidate only"
-    },
-    {
-      "topic": "DPR Energy & SOE Commissions",
-      "title": "Kepala Bappenas: Pembahasan RUU Statistik merupakankerja monumental - ANTARA News",
-      "publisher": "ANTARA News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdFB6X0ZNVW5STWo4SENyVVZGZmhCY01kTGNGMl9kcnFNdmsxTzVIYW5IQk51V2g5ODMwdWFGZHdSbHJyVTA3czV5OVFEVUNnZDFNMGhkRDJmdmF1eGxoalhjZjNVNzN0cmNpVXRxc0I4QzBGaE9EMENsckN5NU56VjFDTHRFN2hOQV9sbmZLaFY4RXVvVGpuTVRJd2VaYjVKMnhuTGpuRzd1a19fSmfSAbMBQVVfeXFMTl96RXhMTWxpUU5nenUtdFVJNERnUEVNSVF6Nk0zM2V6TFdMZ2VDVVlvTGpxTkZqZTlLWWFKOFlJeGpzSUpaaUdMSjZJaks5WHVxVXBucWY1RlhLQmVIRHVrSC1yT2RaZlZieG5JWnJDV1JhNlhxSG5fX1V6aEFFLU44NC1hSmxZTUU3RjMtVjkyajlPd3lsdVl6X1lBVnRyS1N1TEJ1UUpsSVhxZWhGcmNNakU?oc=5",
-      "published_at_utc": "2026-12-09T02:00:40+00:00",
-      "verified": false,
-      "status": "Appointment headline candidate only"
     }
   ],
   "checks": [
@@ -222,7 +222,7 @@
       "actor": "BPH Migas",
       "primary_source": "https://www.bphmigas.go.id/komite/",
       "status": "source-available-review-needed",
-      "bytes_read": 146067,
+      "bytes_read": 146065,
       "last_published_person": "Wahyudi Anas",
       "listed_person_appears_in_source": true,
       "interpretation": "Source has candidate name; does not prove the role is still held (especially archival news)."
@@ -237,7 +237,7 @@
       "actor": "PT PLN (Persero) — national utility",
       "primary_source": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
       "status": "source-available-review-needed",
-      "bytes_read": 348274,
+      "bytes_read": 348495,
       "last_published_person": "Suroso Isnandar",
       "listed_person_appears_in_source": true,
       "interpretation": "Source has candidate name; does not prove the role is still held (especially archival news)."
@@ -255,7 +255,7 @@
       "actor": "PT Pertamina (Persero) — parent company",
       "primary_source": "https://sustainability.pertamina.com/id-ID/Sustainability-Commitment/CEO-Statement/",
       "status": "source-unavailable",
-      "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
     },
     {
       "actor": "PT Pertamina Hulu Indonesia — regional upstream",
@@ -276,7 +276,7 @@
       "actor": "DPR RI · Komisi XII — energi, SDA, lingkungan, investasi",
       "primary_source": "https://www.mpr.go.id/berita/cost-recovery-skk-migas-mekeng",
       "status": "source-available-review-needed",
-      "bytes_read": 99508,
+      "bytes_read": 99482,
       "last_published_person": "Melchias Markus Mekeng",
       "listed_person_appears_in_source": true,
       "interpretation": "Source has candidate name; does not prove the role is still held (especially archival news)."
@@ -290,17 +290,14 @@
     {
       "actor": "DPD RI · Komite II — resources, energy, infrastructure",
       "primary_source": "https://orchard.dpd.go.id/daftar-berita/komite-ii-dpd-ri-serap-masukan-provinsi-sumatera-utara-dalam-penyusunan-pandangan-pendapat-dpd-ri-terhadap-ruu-perubahan-ketiga-undang-undang-lalu-lintas-dan-angkutan-jalan",
-      "status": "source-available-review-needed",
-      "bytes_read": 219806,
-      "last_published_person": "Badikenita Br. Sitepu",
-      "listed_person_appears_in_source": true,
-      "interpretation": "Source has candidate name; does not prove the role is still held (especially archival news)."
+      "status": "source-unavailable",
+      "error": "RemoteDisconnected: Remote end closed connection without response"
     },
     {
       "actor": "Penasihat Khusus Presiden Bidang Energi",
       "primary_source": "https://www.setneg.go.id/baca/index/presiden_prabowo_resmi_lantik_para_penasihat_khusus_utusan_khusus_dan_staf_khusus_presiden",
       "status": "source-available-review-needed",
-      "bytes_read": 68217,
+      "bytes_read": 68163,
       "last_published_person": "Purnomo Yusgiantoro",
       "listed_person_appears_in_source": true,
       "interpretation": "Source has candidate name; does not prove the role is still held (especially archival news)."
@@ -356,7 +353,7 @@
     },
     {
       "source": "https://sustainability.pertamina.com/id-ID/Sustainability-Commitment/CEO-Statement/",
-      "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
     },
     {
       "source": "https://pge.pertamina.com/id/",
@@ -365,6 +362,10 @@
     {
       "source": "https://www.dpr.go.id/",
       "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "https://orchard.dpd.go.id/daftar-berita/komite-ii-dpd-ri-serap-masukan-provinsi-sumatera-utara-dalam-penyusunan-pandangan-pendapat-dpd-ri-terhadap-ruu-perubahan-ketiga-undang-undang-lalu-lintas-dan-angkutan-jalan",
+      "error": "RemoteDisconnected: Remote end closed connection without response"
     }
   ],
   "disclaimer": "No change is not evidence that no appointments happened. An unreachable, ambiguous or stale government source must not overwrite the last verified officeholder. No minister names are inferred from news headlines."
