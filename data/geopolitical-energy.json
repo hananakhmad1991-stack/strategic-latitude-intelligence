@@ -1,38 +1,21 @@
 {
-  "checked_at_utc": "2026-12-13T08:34:58.889908+00:00",
+  "checked_at_utc": "2026-12-14T00:53:54.368471+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
     {
-      "topic": "Global crude oil & OPEC supply",
-      "topic_id": "oil_supply",
-      "type": "Oil markets",
-      "sector": "oil_gas",
+      "topic": "Coal exports and Asian import demand",
+      "topic_id": "coal_markets",
+      "type": "Coal trade",
+      "sector": "coal",
       "sector_tags": [
-        "oil_gas"
+        "coal"
       ],
-      "subsector": "general",
-      "title": "Oil Market Report - December 2026 - IEA - International Energy Agency",
-      "publisher": "IEA - International Energy Agency",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tQXowWXFuNVBmRWE2anY5QkZaZFNFb2E3UmhHRUZTNEpFUVBGZzNnVFV6YUluczd3NE9qZFNyMmFDNlhQQTZwRnZsd0JDQXVGM0tVVzFacFQtVXBFYURMS25NQTVFM1RRNUVn?oc=5",
-      "indexed_at_utc": "2026-12-11T09:00:00+00:00",
-      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Global crude oil & OPEC supply",
-      "topic_id": "oil_supply",
-      "type": "Oil markets",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "downstream",
-      "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery - CNBC",
-      "publisher": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUmNweFI3Z0tLTTNYRkgtLVQ1c1BOc28tU3d4aXJ3VGIxN3Q5NWlzd2x5enhaQmwxbW5wS2MtblpfMi1kdEhIbThFSDR1dXJzX19CbFlZWlVLa2pPeENsWlFlMl9xRzVHYzVxTUxEcG1HZ1lHQ3BvOHpJa1dieHVYeEtyTdIBiAFBVV95cUxQRVNleUpQWkFVeWZ5aEwybTVZYV90ZGx5VUx6N3gwQm9YTTYyQ3BRVFR2RUZ4dEFYVTkycDNjUVZHRm5WYU0yN2lKcVRNaHF2ZGtjemVOZFdFQ1lFLUcxclhidjV4MVdEX2VtTXFQUGNPTk5DX1ZpMU53SElpLVhJNXpkdG5OaDhW?oc=5",
-      "indexed_at_utc": "2026-12-11T09:00:01+00:00",
-      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
+      "subsector": "dmo_power",
+      "title": "COMMODITIES 2027: Indonesian supply, Asian demand set to shape thermal coal market - S&P Global",
+      "publisher": "S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQU2RBSllReFZ2aUNNNTJXNDR6ZkVvaHV1aTZuTVFnczZTTDhOakxJek5KN0V3d25hWE41QTBESTNxMEJMZ3B5QUlqenlqOEpwRmVOMFE3VTdQWXQ0QUVKeHF2bXFtSU9paUtLcHR4Y3ZxNWxWSDJqQW5hd0VkUGl5UlZ1UTZ6anlILVZyN2VkQktFVm9TbnFCR01ONUZ6Mk0zTGE1c3pscWtsRmU3RHlSWkVzQUx6MWV4cEVvWnRVRFZkUW5jbzcyXzhDQUtzYnpFR2MzVkNwSWh6c3hvZE5neDZBTlNlclIt?oc=5",
+      "indexed_at_utc": "2026-12-09T23:46:45+00:00",
+      "impact_pathway": "Asian coal import shifts -> Indonesian exporter revenues, DMO opportunity cost and benchmark prices",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -89,8 +72,8 @@
     }
   ],
   "sector_counts": {
-    "oil_gas": 2,
-    "coal": 1,
+    "oil_gas": 0,
+    "coal": 2,
     "nre": 2,
     "electricity": 0,
     "cross_cutting": 0
