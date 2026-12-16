@@ -1,44 +1,20 @@
 {
-  "checked_at_utc": "2026-12-15T12:40:09.385220+00:00",
-  "leads_found": 4,
+  "checked_at_utc": "2026-12-16T06:33:47.345717+00:00",
+  "leads_found": 13,
   "sector_counts": {
-    "oil_gas": 2,
-    "coal": 0,
-    "nre": 2,
+    "oil_gas": 8,
+    "coal": 2,
+    "nre": 3,
     "electricity": 0,
     "cross_cutting": 0
   },
   "errors": [
     {
       "topic": "Hormuz and Gulf energy",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "topic": "Red Sea and Bab el-Mandeb",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "topic": "Middle East energy infrastructure",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "topic": "Hormuz and Gulf energy RSS",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Russia and energy sanctions RSS",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Asian LNG and gas RSS",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Global crude oil & OPEC supply RSS",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Global solar PV and wind supply chains RSS",
+      "topic": "Middle East energy infrastructure RSS",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],

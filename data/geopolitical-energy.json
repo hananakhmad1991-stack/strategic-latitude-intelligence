@@ -1,38 +1,191 @@
 {
-  "checked_at_utc": "2026-12-15T12:40:09.385220+00:00",
+  "checked_at_utc": "2026-12-16T06:33:47.345717+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
     {
-      "topic": "Middle East energy infrastructure",
-      "topic_id": "oil_supply",
-      "type": "Infrastructure",
+      "topic": "Hormuz and Gulf energy",
+      "topic_id": "oil_shipping",
+      "type": "Maritime chokepoint",
       "sector": "oil_gas",
       "sector_tags": [
         "oil_gas"
       ],
       "subsector": "general",
-      "title": "Oil prices edge lower on surplus concerns, even as Saudi Arabia cuts output - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
-      "indexed_at_utc": "2026-12-15T09:28:01+00:00",
-      "impact_pathway": "Verified production/export outage -> supply balances -> global crude and ICP exposure",
+      "title": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient - Bloomberg",
+      "publisher": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEhRSC1RZDI4a3lkSVNPa0JOZXRSdTIyZ0N0bjIyNXFTb1UzNU5PdmNPMmRGdmpycGxibDlObWs4SDlHYWR0WU1iblFKNldlWHJlYlVwYnl2OVBBU0lUaHVqSGVFMUlEMmdlYUhjbEYzYU5FVGRlQnJxRUNoUjZRWldFNFhMckhfcUEzcFpUYm1UTXhvRHdwWS1vSG1Ndw?oc=5",
+      "indexed_at_utc": "2026-12-16T05:04:00+00:00",
+      "impact_pathway": "Potential shipping disruption -> freight/insurance -> Indonesian fuel import costs",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
     {
-      "topic": "Middle East energy infrastructure",
-      "topic_id": "oil_supply",
-      "type": "Infrastructure",
+      "topic": "Hormuz and Gulf energy",
+      "topic_id": "oil_shipping",
+      "type": "Maritime chokepoint",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "downstream",
+      "title": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSTMwMmgtM3Z6cmZaUlFQVWJ0UVNkT0NhVlE4VUlZUi1seWdNcTNLb0xlLThkaklPby1NZS0yMjhkQjluU0dQLTZXeTEtU1kwdU41dC12a0Z5STdHdVFJM0dURVotVmNMekozZXJDQjhwUWVZSklJMjQ4LUFSaGZfLVlIMnh3NnhlR1ZhdldvbDV6YTBfcjBQOVlvLXJwNlJONjJ2cEFSb1RxWm93RUhDUUpZS0lsMkY3dXZHU3pZOEhnZw?oc=5",
+      "indexed_at_utc": "2026-12-14T11:01:41+00:00",
+      "impact_pathway": "Potential shipping disruption -> freight/insurance -> Indonesian fuel import costs",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Russia and energy sanctions",
+      "topic_id": "oil_sanctions",
+      "type": "Geoeconomic",
       "sector": "oil_gas",
       "sector_tags": [
         "oil_gas"
       ],
       "subsector": "general",
-      "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month - Bloomberg",
+      "title": "Russia Resumes Crude Shipments to Syria Even as Total Flows Fall - Bloomberg",
       "publisher": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPREpFR1g0cXA2NXlRd2NPQ0NpanMwSktPOVNlVWtGOGVyU3FjOFhkaFExSm1ENDBiV2lSM3NBVnF3YjBKS1BTYmpVQTJmYjcwU2FOVl9zQmg0SngtTFJ0dEVfRDEwSmV0STZETFFFZHNDRDZxV243V3lXVkt2ZHp3Q0JWT1QtVWN3V2t0R09qSm1xSXZxOE9JN1RGdHc4RGQ2YWFwSWRlbi1taUZoLVN5MS1Dcw?oc=5",
-      "indexed_at_utc": "2026-12-14T14:09:29+00:00",
-      "impact_pathway": "Verified production/export outage -> supply balances -> global crude and ICP exposure",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUjFfbWZCSmxDWmlLMkxQR3puTkp2b2ttRElBaDNpblNfV3NzdnJGdmtIUE1wYmx0bFdKREFua2dTUkhpWjVmT25iOVFJYUVsS0RLc0ZyR2VEYTg3R254ZkljMmRZLVUxbFg1aUUxMzBzQkVQdW0tVGRDNURzeFF6ck5PdjRMRG5fVTFXcHA5aS1FX0ppRUgteFA2Y3VreGhPQUE0YmpzcnAyZjlCeVdINFRUUFVPMTg?oc=5",
+      "indexed_at_utc": "2026-12-15T13:51:42+00:00",
+      "impact_pathway": "Export restrictions/physical damage -> trade flow rerouting -> Asia energy prices",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Russia and energy sanctions",
+      "topic_id": "oil_sanctions",
+      "type": "Geoeconomic",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "general",
+      "title": "Russia Resumes Crude Shipments to Syria After Halting in Summer - Bloomberg",
+      "publisher": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQjdPY2daT0RhSk5nVXVsd04za0s4d0h3alp3MDgtUWRRRW9SbzJSc1pzNHdORlNaVVNWTDF0cTg2Znh5QWpfVEIxN2VCUlV0U0V4QWJCeFhxNGV2VjNhXzItWkhZQVZOakFwODNHXzh4VldiMFo4S0tWOTlLNGZ5VGJnclpkRkVYakw2YU9LSkttQTYyOVMxamVqeXQ3UEdkR3cydFI2UUpVbTEyMVBITTNuUGw?oc=5",
+      "indexed_at_utc": "2026-12-15T10:54:02+00:00",
+      "impact_pathway": "Export restrictions/physical damage -> trade flow rerouting -> Asia energy prices",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Asian LNG and gas",
+      "topic_id": "lng_asia",
+      "type": "Gas supply",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "gas_lng",
+      "title": "Qatar tells some Asian, European buyers that LNG flows will increase in 2027, sources say - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd25EZUlxX1c4amduRzNYX2Z5b3l0d2RqeFdkNmYxMnVxWDM4OTRDVDViVEtTYWJBaU04eGtQUFpIZjJTdDJYbXhoWnRiVWFaZDl3UmFuN0JFMGlrVmp6V3hkRFV5eEpyNzhOYWVXUE83ZU5makd5WlJGQXczenlXcWtLUlQ4d1A0Si1sTGRlQk8tVWFwOWVScXhKYzN5T3U5LTF1ejlxWnhHOWExcGZxY2psNVFEc3V4OUZvZTlVdXdqR211akVKLXR6c1l0ZzA?oc=5",
+      "indexed_at_utc": "2026-12-14T12:00:38+00:00",
+      "impact_pathway": "Gas supply changes -> Asian LNG pricing -> power and industrial costs",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Asian LNG and gas",
+      "topic_id": "lng_asia",
+      "type": "Gas supply",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "gas_lng",
+      "title": "QatarEnergy Cuts 2027 LNG Supply to Top Indian Buyer by a Third - Bloomberg",
+      "publisher": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHVvY3pqMDlxdWhKT3lSWkotYVVvY1NESlNKaGJtWDZOY1FiTi0yMzdlUGZPU095TE1VUEZaUHlxaFNHOHFzdm1mREdIQ3M4Q3M0RnpZcE8xOGpOQmZqSXVqNXJSWXlUVF9mNDZPMVF1S3dIbXlPNlFzZl8zeVlUalZSQzJhTGJ6UDc2S0tSOTB0ZndsSGdVa1JhTjFUVWd6OTF1eTQ2RW9jemdIdFhMcGlKMTg?oc=5",
+      "indexed_at_utc": "2026-12-14T12:18:40+00:00",
+      "impact_pathway": "Gas supply changes -> Asian LNG pricing -> power and industrial costs",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Global crude oil & OPEC supply",
+      "topic_id": "oil_supply",
+      "type": "Oil markets",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "general",
+      "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
+      "indexed_at_utc": "2026-12-15T20:27:43+00:00",
+      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Global crude oil & OPEC supply",
+      "topic_id": "oil_supply",
+      "type": "Oil markets",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "general",
+      "title": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output - CNBC",
+      "publisher": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tYkNYdHpDbW5sdzBWYkZlVHN1MFBPeEdqYlFBdGZqY1ZCR2ZuRndrRzVHVWRweDlIZmFTYkVON3kxb0k5WUhNQy00VC1VU3VzWC14U1FiQkVqa1piVmRWdm1hNkVFdmhoODJ6alVTWk5ON3hwbU51UdIBfkFVX3lxTE14dkFwc0U5a0ZTZjNGOW5ZM1RFTnY5alhSdUxnaHdibkx5Nm80Yl9UZ2lvUVhYbXdNaGxicndEc1FSWGk3eHpVMUI3el9aYjUtS3FLOWw1SXcxRmtRQnV2eTVDcVRjU1dxM3VuQ1ZRNy1PTXQ5QWw0S1drcVNBZw?oc=5",
+      "indexed_at_utc": "2026-12-15T03:03:00+00:00",
+      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Coal exports and Asian import demand",
+      "topic_id": "coal_markets",
+      "type": "Coal trade",
+      "sector": "coal",
+      "sector_tags": [
+        "coal"
+      ],
+      "subsector": "dmo_power",
+      "title": "COMMODITIES 2027: Atlantic met coal prices to hinge on Indian demand growth, supply disruption - S&P Global",
+      "publisher": "S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQ05TZW9tVmZxWExtQzdBZjdudmpYcGE0ZmV6NjgzTG1GYUYtSkF3UHllY1lCWlk0X000MVRHVl9ZZHAtR2s4SDlIU284X3lmbGxFUkFZSTl2UmFOcGtHLVlSQnpHS0JYZy0yV3VwdC01d1ZTVVV5ZFVWME12VE10NDlwb09zRjRFYWpNMGtsejZ1TF9sbkNZQmZMbG5TRUZqY251RG4zMHBKUHZHQ1k1QUVGeHJ6eVk4dUUzQ3VDeXpUaXB6VlFDM2c3THA1bW45UjF5b2RydGRuTFpCbjJVUlRjQkVlcjh6QU5fNGtqbFZHeUxIbXJzZm1NOA?oc=5",
+      "indexed_at_utc": "2026-12-14T08:00:00+00:00",
+      "impact_pathway": "Asian coal import shifts -> Indonesian exporter revenues, DMO opportunity cost and benchmark prices",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Indonesian coal in global trade",
+      "topic_id": "coal_indonesia_trade",
+      "type": "Indonesia coal trade",
+      "sector": "coal",
+      "sector_tags": [
+        "coal"
+      ],
+      "subsector": "general",
+      "title": "Businessman linked to coal baron becomes Indonesia’s vice-president - Financial Times",
+      "publisher": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPekFEeEQtWWxoZHYzVGctblhKamE5NVBmeEFGTmg1QlpkVVoxc3gzWnBXSjl4YjFGY1pseHlDTzRPMVR3WWlhbUJlRURXME1CT1lLc1ZsTlFkVEdjUkZYTVgyYlNmSGo1RzRxMTNXN3Y0Q21laFoxME5lWGdTVjlGZk1pVHU?oc=5",
+      "indexed_at_utc": "2026-12-11T10:13:00+00:00",
+      "impact_pathway": "Foreign buyer, sanctions and energy-security policy -> Indonesia coal exports and coal state-revenue exposure",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Battery storage and clean-energy grids",
+      "topic_id": "nre_grid_storage",
+      "type": "Renewable grid",
+      "sector": "nre",
+      "sector_tags": [
+        "nre"
+      ],
+      "subsector": "storage_grid",
+      "title": "COMMENTARY: Charting the US battery storage build-out - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVFFvZjk3cEhfTkJWVHBGVElmczJINWhGTlpkc0JFTkRZRE9JVF9aXzRSdXpiVDgxOXBfaGY1TWRHVGNRZ2hyREtfTXcxd0h1X21hQWtPUS1hRGtOanFOWmRfOEVDYm5SZDk5RDBycW52QUltMEhoYXJjcFZjVVhsLXNyRXFZR3ZHbDVzQVh1MVZMaDNWZkpHYWpRdjNxNENBRExMOE91X0VYUQ?oc=5",
+      "indexed_at_utc": "2026-12-15T11:01:53+00:00",
+      "impact_pathway": "Battery and grid procurement policy -> Indonesia renewable integration and investment costs",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -62,19 +215,19 @@
         "nre"
       ],
       "subsector": "general",
-      "title": "Reform UK plans to scrap renewable energy subsidies ‘could cause bills to rise by up to £400 a year’ - The Guardian",
-      "publisher": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOFM2UzV2YTdVdHpDV0x5WkhleUJsaGxCSEVDVG93ZExkS1Mtc3ByYlhuWS1xNnZZVDlpaURNTmdXRGNVRjVPeG1NakhrWmhPNy1yTEtNTXVLbUNpclR6ZTlWcFVkOUhwVXphRDcwWGJSMURSVHdPOXBucTFXZjd3QWpnN0hyYnMxeHpBZ2hvOXBEV1pSY284clQtRWMxM1JYR0lGem1rSlIzZXFFQzRKb3NpYzI4VGl1QXNtUVdwcFptZGxyclM0Q2g5TlpjRkRGbmhkbDhIenI4dlBzekdMTHBacw?oc=5",
-      "indexed_at_utc": "2026-12-09T06:00:00+00:00",
+      "title": "Indonesia has worlds largest renewable energy potential at 3,687 GW - ANTARA News",
+      "publisher": "ANTARA News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ096LUxSSjJtSFRFV0pKM2hfYTJwZHRKblNTcm5wZWtqTnl6QVNrUVRBMldUSTBmWDVfY3pGUDFUVkl3enlSMHF2MHNNS3RYS0tYR1dLbk92REdLOV9BaUtSeVRUUG1XMTZCX3J3Qk53ZzZ4d0dycHBSS0dtT3BmcERlOC15OFRDcEN1MVRSRHJQSTJndGloUG42RjExQ2RtOHViTFhTRdIBrAFBVV95cUxONVctbnBvWFpKSFJRUEZlVlJ0WTZ1alhEMnVHZk5nTXAtNl80S3hkRVlYa182UHlxdlBNS1dyLURuaGk2YjBZc2Q1VURnampUNnEtQVZXVzM1NFhkazhtRlJMMS1iNWYzOGhzbHc1ZlhoV0wybUNxWTl4WWg5TldLOFNCcTRXYnJPby1mME9YbUxXTjhwX1NORlg2UHBnRUc4V3FQMGhhYUI4OFFQ?oc=5",
+      "indexed_at_utc": "2026-12-10T10:19:40+00:00",
       "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     }
   ],
   "sector_counts": {
-    "oil_gas": 2,
-    "coal": 0,
-    "nre": 2,
+    "oil_gas": 8,
+    "coal": 2,
+    "nre": 3,
     "electricity": 0,
     "cross_cutting": 0
   },
@@ -82,34 +235,10 @@
   "errors": [
     {
       "topic": "Hormuz and Gulf energy",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "topic": "Red Sea and Bab el-Mandeb",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "topic": "Middle East energy infrastructure",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "topic": "Hormuz and Gulf energy RSS",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Russia and energy sanctions RSS",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Asian LNG and gas RSS",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Global crude oil & OPEC supply RSS",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Global solar PV and wind supply chains RSS",
+      "topic": "Middle East energy infrastructure RSS",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
