@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-15T23:45:23.795204+00:00",
+  "checked_at_utc": "2026-12-16T11:55:14.575666+00:00",
   "items": [
     {
       "category": "Policy",
@@ -244,8 +244,33 @@
       "found": 4
     }
   ],
-  "errors": [],
-  "stale_previous_results": false,
+  "errors": [
+    {
+      "category": "Cars",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "category": "Motorcycles",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "category": "Charging",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "category": "Policy",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "category": "Industry",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "category": "Batteries",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    }
+  ],
+  "stale_previous_results": true,
   "scope": "Indonesian EV, charging, battery manufacturing and regulation — publicly attributable RSS headline discovery",
   "methodology": "Headlines are not verified article-body evidence. Publication times are NOT registration or incident dates. Legal changes require primary JDIH instruments; market statistics require matched GAIKINDO/SRUT/AISMOLI vintage.",
   "baseline_update_policy": "Never automatically update data/energy-ev.json with unreviewed headlines or infer EV stock from wholesale vehicle sales."
