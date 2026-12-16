@@ -1,74 +1,75 @@
 {
-  "checked_at_utc": "2026-12-16T08:43:27.470819+00:00",
-  "found": 0,
+  "checked_at_utc": "2026-12-16T19:31:45.580902+00:00",
+  "found": 34,
   "errors": [
     {
       "topic": "Oil & Gas · upstream / SKK Migas",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "topic_counts": [
     {
       "topic": "Oil & Gas · LNG, HGBT & Jargas",
-      "error": "HTTP Error 503: Service Unavailable"
+      "found": 3
     },
     {
       "topic": "Coal · production, RKAB & HBA",
-      "error": "HTTP Error 503: Service Unavailable"
+      "found": 3
     },
     {
       "topic": "Coal · DMO, PLN & PLTU supply",
-      "error": "HTTP Error 503: Service Unavailable"
+      "found": 1
     },
     {
       "topic": "NRE · solar and wind",
-      "error": "HTTP Error 503: Service Unavailable"
+      "found": 3
     },
     {
       "topic": "NRE · geothermal and hydropower",
-      "error": "HTTP Error 503: Service Unavailable"
+      "found": 3
     },
     {
       "topic": "NRE · regulation, financing and grid",
-      "error": "HTTP Error 503: Service Unavailable"
+      "found": 3
     },
     {
       "topic": "Forest fires and haze",
-      "error": "HTTP Error 503: Service Unavailable"
+      "found": 3
     },
     {
       "topic": "Refinery operations & capacity",
-      "error": "HTTP Error 503: Service Unavailable"
+      "found": 3
     },
     {
       "topic": "Biofuels · B50 & E10",
-      "error": "HTTP Error 503: Service Unavailable"
+      "found": 3
     },
     {
       "topic": "Fuel and LPG availability",
-      "error": "HTTP Error 503: Service Unavailable"
+      "found": 3
     },
     {
       "topic": "Electricity outages",
-      "error": "HTTP Error 503: Service Unavailable"
+      "found": 3
     },
     {
       "topic": "Energy project commissioning",
-      "error": "HTTP Error 503: Service Unavailable"
+      "found": 0
     },
     {
       "topic": "Energy regulations and permits",
-      "error": "HTTP Error 503: Service Unavailable"
+      "found": 1
     },
     {
       "topic": "Floods and infrastructure disruption",
-      "error": "HTTP Error 503: Service Unavailable"
+      "found": 2
     }
   ],
-  "topic_counts": [],
   "sector_counts": {
-    "oil_gas": 0,
-    "coal": 0,
-    "nre": 0,
-    "electricity": 0,
-    "cross_cutting": 0
+    "oil_gas": 12,
+    "coal": 4,
+    "nre": 12,
+    "electricity": 5,
+    "cross_cutting": 5
   }
 }
