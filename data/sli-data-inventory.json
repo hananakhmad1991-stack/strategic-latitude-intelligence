@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T20:22:47.799311+00:00",
+  "generated_at_utc": "2026-12-16T12:28:53.649024+00:00",
   "scope": "Committed root data/*.json files on the workflow checkout; excludes private D1/R2, APIs and nested folders.",
   "methodology": "One primary list per JSON, selected from recognized keys; counts are not de-duplicated across files. Objects/maps and nested series may not count as rows. No verified unique indicator total is claimed.",
   "totals": {
@@ -7,7 +7,7 @@
     "candidate_dataset_files": 186,
     "metadata_files": 5,
     "files_with_measurable_primary_list": 78,
-    "primary_records_structural_sum": 7637,
+    "primary_records_structural_sum": 7634,
     "unmeasurable_candidate_files": 108,
     "invalid_json_files": 0,
     "verified_unique_indicators": null,
@@ -64,7 +64,7 @@
     },
     {
       "file": "data/ai-monitoring.json",
-      "bytes": 32146,
+      "bytes": 30028,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
@@ -136,7 +136,7 @@
     },
     {
       "file": "data/commodity-market-prices.json",
-      "bytes": 40293,
+      "bytes": 40298,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
@@ -172,7 +172,7 @@
     },
     {
       "file": "data/daily-energy-assessment.json",
-      "bytes": 19053,
+      "bytes": 19201,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
@@ -196,7 +196,7 @@
     },
     {
       "file": "data/domestic-energy-health.json",
-      "bytes": 1393,
+      "bytes": 1930,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
@@ -220,7 +220,7 @@
     },
     {
       "file": "data/energy-actors-status.json",
-      "bytes": 22377,
+      "bytes": 22258,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
@@ -244,10 +244,10 @@
     },
     {
       "file": "data/energy-biofuels-watch.json",
-      "bytes": 16733,
+      "bytes": 17442,
       "category": "candidate_dataset",
       "primary_collection": "items",
-      "primary_records": 18,
+      "primary_records": 19,
       "root_type": "dict",
       "top_level_keys": 7,
       "latest_date_found": null,
@@ -268,7 +268,7 @@
     },
     {
       "file": "data/energy-ccs-updates.json",
-      "bytes": 7181,
+      "bytes": 6464,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
@@ -292,10 +292,10 @@
     },
     {
       "file": "data/energy-ev-watch.json",
-      "bytes": 20978,
+      "bytes": 22672,
       "category": "candidate_dataset",
       "primary_collection": "items",
-      "primary_records": 23,
+      "primary_records": 24,
       "root_type": "dict",
       "top_level_keys": 8,
       "latest_date_found": null,
@@ -376,7 +376,7 @@
     },
     {
       "file": "data/energy-infrastructure-watch.json",
-      "bytes": 14375,
+      "bytes": 14285,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
@@ -400,10 +400,10 @@
     },
     {
       "file": "data/energy-policy-leads.json",
-      "bytes": 11750,
+      "bytes": 11479,
       "category": "candidate_dataset",
       "primary_collection": "items",
-      "primary_records": 17,
+      "primary_records": 16,
       "root_type": "dict",
       "top_level_keys": 6,
       "latest_date_found": null,
@@ -508,7 +508,7 @@
     },
     {
       "file": "data/geopolitical-energy-status.json",
-      "bytes": 1292,
+      "bytes": 564,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
@@ -520,7 +520,7 @@
     },
     {
       "file": "data/geopolitical-energy.json",
-      "bytes": 5849,
+      "bytes": 14663,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
@@ -688,7 +688,7 @@
     },
     {
       "file": "data/investment-news.json",
-      "bytes": 120859,
+      "bytes": 120973,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
@@ -928,7 +928,7 @@
     },
     {
       "file": "data/regulatory-monitor.json",
-      "bytes": 496290,
+      "bytes": 503338,
       "category": "candidate_dataset",
       "primary_collection": "sources",
       "primary_records": 36,
@@ -940,7 +940,7 @@
     },
     {
       "file": "data/research-signal-radar.json",
-      "bytes": 98653,
+      "bytes": 71609,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
@@ -1024,7 +1024,7 @@
     },
     {
       "file": "data/sector-leadership-watch.json",
-      "bytes": 37172,
+      "bytes": 37174,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
@@ -1156,13 +1156,13 @@
     },
     {
       "file": "data/sli-automation-health.json",
-      "bytes": 167411,
+      "bytes": 166001,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
       "root_type": "dict",
       "top_level_keys": 12,
-      "latest_date_found": "2026-12-15",
+      "latest_date_found": "2026-12-16",
       "status": "parsed",
       "validation": "structural_only"
     },
@@ -1312,7 +1312,7 @@
     },
     {
       "file": "data/sli-catalyst-history.json",
-      "bytes": 2145735,
+      "bytes": 2144573,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
@@ -1324,7 +1324,7 @@
     },
     {
       "file": "data/sli-catalyst-state.json",
-      "bytes": 182979,
+      "bytes": 185583,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
@@ -1360,7 +1360,7 @@
     },
     {
       "file": "data/sli-climate-monitoring.json",
-      "bytes": 11078,
+      "bytes": 11123,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
@@ -1564,7 +1564,7 @@
     },
     {
       "file": "data/sli-issuer-news.json",
-      "bytes": 284062,
+      "bytes": 273991,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
@@ -1840,7 +1840,7 @@
     },
     {
       "file": "data/sli-publication-watch.json",
-      "bytes": 41437,
+      "bytes": 41365,
       "category": "candidate_dataset",
       "primary_collection": "sources",
       "primary_records": 14,
@@ -1900,10 +1900,10 @@
     },
     {
       "file": "data/sli-research-unified-index.json",
-      "bytes": 1040704,
+      "bytes": 1037052,
       "category": "candidate_dataset",
       "primary_collection": "records",
-      "primary_records": 1170,
+      "primary_records": 1166,
       "root_type": "dict",
       "top_level_keys": 4,
       "latest_date_found": null,
@@ -2068,7 +2068,7 @@
     },
     {
       "file": "data/sli-secondary-news-index.json",
-      "bytes": 3583928,
+      "bytes": 3645229,
       "category": "candidate_dataset",
       "primary_collection": null,
       "primary_records": null,
