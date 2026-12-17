@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-17T20:30:57.959291+00:00",
+  "checked_at_utc": "2026-12-17T23:51:03.604908+00:00",
   "status": "ok",
   "market_data_notice": "Futures are INDICATIVE public Yahoo quotes (may be delayed, market closed, or upstream unavailable). Not licensed live LME prices. IMF/FRED series are monthly averages, NOT intraday quotes.",
   "license_notice": "Market-data redistribution, especially for commercial products, may require provider licences. Obtain a licensed data API before promoting this as real-time trading-grade market data.",
@@ -11,12 +11,12 @@
       "name": "Brent crude futures",
       "sector": "energy",
       "tier": "indicative_futures",
-      "value": 87.46,
+      "value": 87.2,
       "previous": 93.14,
-      "change": -5.68,
-      "change_percent": -6.0983,
+      "change": -5.94,
+      "change_percent": -6.3775,
       "unit": "USD/bbl",
-      "observed_at_utc": "2026-12-17T20:18:35+00:00",
+      "observed_at_utc": "2026-12-17T23:39:28+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
       "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
       "symbol": "BZ=F",
@@ -109,7 +109,7 @@
         },
         {
           "observed_at_utc": "2026-12-17T05:00:00+00:00",
-          "value": 87.459999
+          "value": 87.199997
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -119,12 +119,12 @@
       "name": "WTI crude futures",
       "sector": "energy",
       "tier": "indicative_futures",
-      "value": 80.64,
+      "value": 80.43,
       "previous": 86.01,
-      "change": -5.37,
-      "change_percent": -6.2435,
+      "change": -5.58,
+      "change_percent": -6.4876,
       "unit": "USD/bbl",
-      "observed_at_utc": "2026-12-17T20:20:57+00:00",
+      "observed_at_utc": "2026-12-17T23:40:54+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
       "source_url": "https://finance.yahoo.com/quote/CL%3DF",
       "symbol": "CL=F",
@@ -217,7 +217,7 @@
         },
         {
           "observed_at_utc": "2026-12-17T05:00:00+00:00",
-          "value": 80.639999
+          "value": 80.43
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -227,12 +227,12 @@
       "name": "US natural gas futures",
       "sector": "energy",
       "tier": "indicative_futures",
-      "value": 3.637,
+      "value": 3.643,
       "previous": 3.208,
-      "change": 0.429,
-      "change_percent": 13.3728,
+      "change": 0.435,
+      "change_percent": 13.5599,
       "unit": "USD/MMBtu",
-      "observed_at_utc": "2026-12-17T20:20:43+00:00",
+      "observed_at_utc": "2026-12-17T23:40:55+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
       "source_url": "https://finance.yahoo.com/quote/NG%3DF",
       "symbol": "NG=F",
@@ -325,7 +325,7 @@
         },
         {
           "observed_at_utc": "2026-12-17T05:00:00+00:00",
-          "value": 3.637
+          "value": 3.643
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -335,12 +335,12 @@
       "name": "Copper futures (COMEX)",
       "sector": "minerals",
       "tier": "indicative_futures",
-      "value": 5.49,
+      "value": 5.483,
       "previous": 5.976,
-      "change": -0.486,
-      "change_percent": -8.1325,
+      "change": -0.493,
+      "change_percent": -8.2497,
       "unit": "USD/lb",
-      "observed_at_utc": "2026-12-17T20:20:47+00:00",
+      "observed_at_utc": "2026-12-17T23:40:38+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
       "source_url": "https://finance.yahoo.com/quote/HG%3DF",
       "symbol": "HG=F",
@@ -433,7 +433,7 @@
         },
         {
           "observed_at_utc": "2026-12-17T05:00:00+00:00",
-          "value": 5.4905
+          "value": 5.4825
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -443,12 +443,12 @@
       "name": "Gold futures",
       "sector": "minerals",
       "tier": "indicative_futures",
-      "value": 3728.1,
+      "value": 3716.0,
       "previous": 3864.2,
-      "change": -136.1,
-      "change_percent": -3.5221,
+      "change": -148.2,
+      "change_percent": -3.8352,
       "unit": "USD/troy oz",
-      "observed_at_utc": "2026-12-17T20:20:56+00:00",
+      "observed_at_utc": "2026-12-17T23:41:03+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
       "symbol": "GC=F",
@@ -541,7 +541,7 @@
         },
         {
           "observed_at_utc": "2026-12-17T05:00:00+00:00",
-          "value": 3728.100098
+          "value": 3716.0
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -551,12 +551,12 @@
       "name": "Silver futures",
       "sector": "minerals",
       "tier": "indicative_futures",
-      "value": 43.85,
+      "value": 43.58,
       "previous": 47.288,
-      "change": -3.438,
-      "change_percent": -7.2703,
+      "change": -3.708,
+      "change_percent": -7.8413,
       "unit": "USD/troy oz",
-      "observed_at_utc": "2026-12-17T20:19:33+00:00",
+      "observed_at_utc": "2026-12-17T23:40:38+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
       "source_url": "https://finance.yahoo.com/quote/SI%3DF",
       "symbol": "SI=F",
@@ -649,7 +649,7 @@
         },
         {
           "observed_at_utc": "2026-12-17T05:00:00+00:00",
-          "value": 43.849998
+          "value": 43.580002
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -659,23 +659,19 @@
       "name": "Nickel · IMF monthly",
       "sector": "minerals",
       "tier": "monthly_reference",
-      "value": 15436.31909,
-      "previous": 16297.19136,
-      "change": -860.87227,
-      "change_percent": -5.2823,
+      "value": 15645.92286,
+      "previous": 15436.31909,
+      "change": 209.60377,
+      "change_percent": 1.3579,
       "unit": "USD/metric ton",
-      "observation_period": "2026-10",
-      "observed_at_utc": "2026-10-01T00:00:00+00:00",
+      "observation_period": "2026-11",
+      "observed_at_utc": "2026-11-01T00:00:00+00:00",
       "source": "International Monetary Fund primary commodity prices via FRED",
       "source_url": "https://fred.stlouisfed.org/series/PNICKUSDM",
       "symbol": "PNICKUSDM",
       "market": "IMF world monthly benchmark; historical period average",
       "refresh_class": "Monthly / delayed, NOT intraday",
       "history": [
-        {
-          "observed_at_utc": "2024-11-01T00:00:00+00:00",
-          "value": 15726.94762
-        },
         {
           "observed_at_utc": "2024-12-01T00:00:00+00:00",
           "value": 15438.65636
@@ -767,6 +763,10 @@
         {
           "observed_at_utc": "2026-10-01T00:00:00+00:00",
           "value": 15436.31909
+        },
+        {
+          "observed_at_utc": "2026-11-01T00:00:00+00:00",
+          "value": 15645.92286
         }
       ],
       "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution."
@@ -776,23 +776,19 @@
       "name": "Copper · IMF monthly",
       "sector": "minerals",
       "tier": "monthly_reference",
-      "value": 14507.97364,
-      "previous": 14473.05591,
-      "change": 34.91773,
-      "change_percent": 0.2413,
+      "value": 13108.5581,
+      "previous": 14507.97364,
+      "change": -1399.41554,
+      "change_percent": -9.6458,
       "unit": "USD/metric ton",
-      "observation_period": "2026-10",
-      "observed_at_utc": "2026-10-01T00:00:00+00:00",
+      "observation_period": "2026-11",
+      "observed_at_utc": "2026-11-01T00:00:00+00:00",
       "source": "International Monetary Fund primary commodity prices via FRED",
       "source_url": "https://fred.stlouisfed.org/series/PCOPPUSDM",
       "symbol": "PCOPPUSDM",
       "market": "IMF world monthly benchmark; historical period average",
       "refresh_class": "Monthly / delayed, NOT intraday",
       "history": [
-        {
-          "observed_at_utc": "2024-11-01T00:00:00+00:00",
-          "value": 9075.72714
-        },
         {
           "observed_at_utc": "2024-12-01T00:00:00+00:00",
           "value": 8909.90773
@@ -884,6 +880,10 @@
         {
           "observed_at_utc": "2026-10-01T00:00:00+00:00",
           "value": 14507.97364
+        },
+        {
+          "observed_at_utc": "2026-11-01T00:00:00+00:00",
+          "value": 13108.5581
         }
       ],
       "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution."
@@ -893,23 +893,19 @@
       "name": "Aluminium · IMF monthly",
       "sector": "minerals",
       "tier": "monthly_reference",
-      "value": 3060.88091,
-      "previous": 3277.42818,
-      "change": -216.54727,
-      "change_percent": -6.6072,
+      "value": 3091.64381,
+      "previous": 3060.88091,
+      "change": 30.7629,
+      "change_percent": 1.005,
       "unit": "USD/metric ton",
-      "observation_period": "2026-10",
-      "observed_at_utc": "2026-10-01T00:00:00+00:00",
+      "observation_period": "2026-11",
+      "observed_at_utc": "2026-11-01T00:00:00+00:00",
       "source": "International Monetary Fund primary commodity prices via FRED",
       "source_url": "https://fred.stlouisfed.org/series/PALUMUSDM",
       "symbol": "PALUMUSDM",
       "market": "IMF world monthly benchmark; historical period average",
       "refresh_class": "Monthly / delayed, NOT intraday",
       "history": [
-        {
-          "observed_at_utc": "2024-11-01T00:00:00+00:00",
-          "value": 2582.18857
-        },
         {
           "observed_at_utc": "2024-12-01T00:00:00+00:00",
           "value": 2540.88227
@@ -1001,6 +997,10 @@
         {
           "observed_at_utc": "2026-10-01T00:00:00+00:00",
           "value": 3060.88091
+        },
+        {
+          "observed_at_utc": "2026-11-01T00:00:00+00:00",
+          "value": 3091.64381
         }
       ],
       "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution."
@@ -1010,23 +1010,19 @@
       "name": "Tin · IMF monthly",
       "sector": "minerals",
       "tier": "monthly_reference",
-      "value": 51696.30591,
-      "previous": 53714.39545,
-      "change": -2018.08955,
-      "change_percent": -3.7571,
+      "value": 44150.91667,
+      "previous": 51696.30591,
+      "change": -7545.38924,
+      "change_percent": -14.5956,
       "unit": "USD/metric ton",
-      "observation_period": "2026-10",
-      "observed_at_utc": "2026-10-01T00:00:00+00:00",
+      "observation_period": "2026-11",
+      "observed_at_utc": "2026-11-01T00:00:00+00:00",
       "source": "International Monetary Fund primary commodity prices via FRED",
       "source_url": "https://fred.stlouisfed.org/series/PTINUSDM",
       "symbol": "PTINUSDM",
       "market": "IMF world monthly benchmark; historical period average",
       "refresh_class": "Monthly / delayed, NOT intraday",
       "history": [
-        {
-          "observed_at_utc": "2024-11-01T00:00:00+00:00",
-          "value": 29664.96857
-        },
         {
           "observed_at_utc": "2024-12-01T00:00:00+00:00",
           "value": 28860.54591
@@ -1118,6 +1114,10 @@
         {
           "observed_at_utc": "2026-10-01T00:00:00+00:00",
           "value": 51696.30591
+        },
+        {
+          "observed_at_utc": "2026-11-01T00:00:00+00:00",
+          "value": 44150.91667
         }
       ],
       "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution."
@@ -1127,23 +1127,19 @@
       "name": "Coal Australia · IMF monthly",
       "sector": "energy",
       "tier": "monthly_reference",
-      "value": 158.79536,
-      "previous": 153.84,
-      "change": 4.95536,
-      "change_percent": 3.2211,
+      "value": 157.66071,
+      "previous": 158.79536,
+      "change": -1.13464,
+      "change_percent": -0.7145,
       "unit": "USD/metric ton",
-      "observation_period": "2026-10",
-      "observed_at_utc": "2026-10-01T00:00:00+00:00",
+      "observation_period": "2026-11",
+      "observed_at_utc": "2026-11-01T00:00:00+00:00",
       "source": "International Monetary Fund primary commodity prices via FRED",
       "source_url": "https://fred.stlouisfed.org/series/PCOALAUUSDM",
       "symbol": "PCOALAUUSDM",
       "market": "IMF world monthly benchmark; historical period average",
       "refresh_class": "Monthly / delayed, NOT intraday",
       "history": [
-        {
-          "observed_at_utc": "2024-11-01T00:00:00+00:00",
-          "value": 150.57
-        },
         {
           "observed_at_utc": "2024-12-01T00:00:00+00:00",
           "value": 140.22429
@@ -1235,6 +1231,10 @@
         {
           "observed_at_utc": "2026-10-01T00:00:00+00:00",
           "value": 158.79536
+        },
+        {
+          "observed_at_utc": "2026-11-01T00:00:00+00:00",
+          "value": 157.66071
         }
       ],
       "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution."
@@ -1244,23 +1244,19 @@
       "name": "Palm oil · IMF monthly",
       "sector": "energy",
       "tier": "monthly_reference",
-      "value": 1087.36332,
-      "previous": 1133.12885,
-      "change": -45.76554,
-      "change_percent": -4.0389,
+      "value": 1013.63589,
+      "previous": 1087.36332,
+      "change": -73.72743,
+      "change_percent": -6.7804,
       "unit": "USD/metric ton",
-      "observation_period": "2026-10",
-      "observed_at_utc": "2026-10-01T00:00:00+00:00",
+      "observation_period": "2026-11",
+      "observed_at_utc": "2026-11-01T00:00:00+00:00",
       "source": "International Monetary Fund primary commodity prices via FRED",
       "source_url": "https://fred.stlouisfed.org/series/PPOILUSDM",
       "symbol": "PPOILUSDM",
       "market": "IMF world monthly benchmark; historical period average",
       "refresh_class": "Monthly / delayed, NOT intraday",
       "history": [
-        {
-          "observed_at_utc": "2024-11-01T00:00:00+00:00",
-          "value": 1132.873
-        },
         {
           "observed_at_utc": "2024-12-01T00:00:00+00:00",
           "value": 1127.77705
@@ -1352,6 +1348,10 @@
         {
           "observed_at_utc": "2026-10-01T00:00:00+00:00",
           "value": 1087.36332
+        },
+        {
+          "observed_at_utc": "2026-11-01T00:00:00+00:00",
+          "value": 1013.63589
         }
       ],
       "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution."
