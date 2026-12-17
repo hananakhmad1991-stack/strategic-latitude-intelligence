@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-17T08:49:11.959598+00:00",
+  "checked_at_utc": "2026-12-17T15:45:46.621104+00:00",
   "status": "ok",
   "market_data_notice": "Futures are INDICATIVE public Yahoo quotes (may be delayed, market closed, or upstream unavailable). Not licensed live LME prices. IMF/FRED series are monthly averages, NOT intraday quotes.",
   "license_notice": "Market-data redistribution, especially for commercial products, may require provider licences. Obtain a licensed data API before promoting this as real-time trading-grade market data.",
@@ -11,12 +11,12 @@
       "name": "Brent crude futures",
       "sector": "energy",
       "tier": "indicative_futures",
-      "value": 86.13,
+      "value": 86.91,
       "previous": 93.14,
-      "change": -7.01,
-      "change_percent": -7.5263,
+      "change": -6.23,
+      "change_percent": -6.6889,
       "unit": "USD/bbl",
-      "observed_at_utc": "2026-12-17T08:38:32+00:00",
+      "observed_at_utc": "2026-12-17T15:35:17+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
       "source_url": "https://finance.yahoo.com/quote/BZ%3DF",
       "symbol": "BZ=F",
@@ -109,7 +109,7 @@
         },
         {
           "observed_at_utc": "2026-12-17T05:00:00+00:00",
-          "value": 86.129997
+          "value": 86.910004
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -119,12 +119,12 @@
       "name": "WTI crude futures",
       "sector": "energy",
       "tier": "indicative_futures",
-      "value": 79.31,
+      "value": 80.49,
       "previous": 86.01,
-      "change": -6.7,
-      "change_percent": -7.7898,
+      "change": -5.52,
+      "change_percent": -6.4179,
       "unit": "USD/bbl",
-      "observed_at_utc": "2026-12-17T08:39:07+00:00",
+      "observed_at_utc": "2026-12-17T15:35:39+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
       "source_url": "https://finance.yahoo.com/quote/CL%3DF",
       "symbol": "CL=F",
@@ -217,7 +217,7 @@
         },
         {
           "observed_at_utc": "2026-12-17T05:00:00+00:00",
-          "value": 79.309998
+          "value": 80.489998
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -227,12 +227,12 @@
       "name": "US natural gas futures",
       "sector": "energy",
       "tier": "indicative_futures",
-      "value": 3.88,
+      "value": 3.648,
       "previous": 3.208,
-      "change": 0.672,
-      "change_percent": 20.9476,
+      "change": 0.44,
+      "change_percent": 13.7157,
       "unit": "USD/MMBtu",
-      "observed_at_utc": "2026-12-17T08:38:50+00:00",
+      "observed_at_utc": "2026-12-17T15:35:45+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
       "source_url": "https://finance.yahoo.com/quote/NG%3DF",
       "symbol": "NG=F",
@@ -325,7 +325,7 @@
         },
         {
           "observed_at_utc": "2026-12-17T05:00:00+00:00",
-          "value": 3.88
+          "value": 3.648
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -335,12 +335,12 @@
       "name": "Copper futures (COMEX)",
       "sector": "minerals",
       "tier": "indicative_futures",
-      "value": 5.448,
+      "value": 5.463,
       "previous": 5.976,
-      "change": -0.528,
-      "change_percent": -8.8353,
+      "change": -0.513,
+      "change_percent": -8.5843,
       "unit": "USD/lb",
-      "observed_at_utc": "2026-12-17T08:39:05+00:00",
+      "observed_at_utc": "2026-12-17T15:35:36+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
       "source_url": "https://finance.yahoo.com/quote/HG%3DF",
       "symbol": "HG=F",
@@ -433,7 +433,7 @@
         },
         {
           "observed_at_utc": "2026-12-17T05:00:00+00:00",
-          "value": 5.448
+          "value": 5.4625
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -443,12 +443,12 @@
       "name": "Gold futures",
       "sector": "minerals",
       "tier": "indicative_futures",
-      "value": 3694.7,
+      "value": 3688.9,
       "previous": 3864.2,
-      "change": -169.5,
-      "change_percent": -4.3864,
+      "change": -175.3,
+      "change_percent": -4.5365,
       "unit": "USD/troy oz",
-      "observed_at_utc": "2026-12-17T08:39:06+00:00",
+      "observed_at_utc": "2026-12-17T15:35:43+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF",
       "symbol": "GC=F",
@@ -541,7 +541,7 @@
         },
         {
           "observed_at_utc": "2026-12-17T05:00:00+00:00",
-          "value": 3694.699951
+          "value": 3688.899902
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -551,12 +551,12 @@
       "name": "Silver futures",
       "sector": "minerals",
       "tier": "indicative_futures",
-      "value": 43.3,
+      "value": 43.35,
       "previous": 47.288,
-      "change": -3.988,
-      "change_percent": -8.4334,
+      "change": -3.938,
+      "change_percent": -8.3277,
       "unit": "USD/troy oz",
-      "observed_at_utc": "2026-12-17T08:39:11+00:00",
+      "observed_at_utc": "2026-12-17T15:35:47+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
       "source_url": "https://finance.yahoo.com/quote/SI%3DF",
       "symbol": "SI=F",
@@ -649,7 +649,7 @@
         },
         {
           "observed_at_utc": "2026-12-17T05:00:00+00:00",
-          "value": 43.299999
+          "value": 43.349998
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
