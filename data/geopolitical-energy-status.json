@@ -1,16 +1,24 @@
 {
-  "checked_at_utc": "2026-12-17T00:03:31.222301+00:00",
-  "leads_found": 11,
+  "checked_at_utc": "2026-12-17T05:50:40.069567+00:00",
+  "leads_found": 7,
   "sector_counts": {
-    "oil_gas": 6,
+    "oil_gas": 4,
     "coal": 2,
-    "nre": 3,
+    "nre": 1,
     "electricity": 0,
     "cross_cutting": 0
   },
   "errors": [
     {
       "topic": "Hormuz and Gulf energy",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "Global solar PV and wind supply chains RSS",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "Geothermal and renewable financing RSS",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
