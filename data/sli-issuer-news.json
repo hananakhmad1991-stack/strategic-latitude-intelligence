@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-17T02:46:57.195879Z",
+  "updated_at_utc": "2026-12-17T09:39:53.425215Z",
   "status": "partial",
   "covered_tickers": [
     "MEDC",
@@ -36,11 +36,173 @@
     "INTP",
     "INKP"
   ],
-  "scanned_feeds": 28,
+  "scanned_feeds": 31,
   "requested_feeds": 32,
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_a6769fc68e5f95d8b92f83",
+      "title": "IHSG Terkoreksi 0,29% ke 5.061, Top Losers LQ45: BBNI, INKP, GGRM, Kamis (17/12) - kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVdtZGJfRnZ1bmJkbXYtNmZFS1B1WlNzSGY0aGFZTFdaT0pGN3ZfR05oWEEyeFpqWldYdzEydzhnMUl4UXZZSVB2d3haZmdocEN2bWxrTmJ3cjRRN2RwRjFfTVAyNnNhWlNZUnFHMjVTZWlybXg2bkhKRXRkVUVjWnhrUEwtRnJ0cDNQeFp3ZW5rNEtlcm9PY0dSUlVqc0N5UWFvUDFNOUbSAaABQVVfeXFMTlRDWDlrb0w0a09fbmc4YlpRQmJJNzNLT2Z6QnVhbU5tZTlLb05sZEVDWjhMN2FRRWNXSlVkYnExQUpuSU5aSDlzLXBQVEI1eUhzZGdPS2pNSEpPUzRkeUdadEswSnpOSTQ0N25YdElJZHAtTENKSXFINy1BcTlEblBsS0tSTjlJVUdya3ZPeFdLZUU4aHBDWk93alppUkt0dA?oc=5",
+      "publisher": "kontan.co.id",
+      "published_at_utc": "2026-12-17T09:10:18Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INKP"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_05d93a008cf60f7ddc7556",
+      "title": "Duet Grup Bakrie di Proyek Tambang Bukit Asam (PTBA) - Bloomberg Technoz",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZVVFZWdMVnVQeTdaYW95Z1MzMkRjRlI4WU50Zy1KcUpMSC10ZnRrVjZqajdUZ2tHYml4OUh1NTUwRXhsYXpjVlQ1WjcyRUx1VVExa3BnTy13YmhrVW5TUW5QbGRZVTNwTHVuTGQ5OVhZMTI0NE1UdEU1OWxENTNLYjIwM2RLdTEzLXZrUVlkSUd5QmVkclI2Zkt0TlNESWt3N1p0QQ?oc=5",
+      "publisher": "Bloomberg Technoz",
+      "published_at_utc": "2026-12-17T08:20:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PTBA"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_3475d8c3b9e6e068045fca",
+      "title": "Merger PTPP-ADHI Masih Dikaji, Target Kontrak Baru PTPP 2027 Rp 23 Triliun - kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRFNuc095YnBvMHB0UTJWTE9kbjBLYVJVZFgxOUphZ2FGM1JDT1M0TXN5YTk1R2VKb1hWRmQ5OFJZZklwLVJZR0NNMWFHTU1GSUU2SVYySjN2aFJDUHFieF9HUl9GenZEeXBIelpLQXhFY2E0c3dqUEtXSkJBWkhyd3JHd2k5X1huRWdVaTduOXZvSDR4M1NlSjdRTnd1XzJoaEh0R0ZBNEl0UTdG0gGmAUFVX3lxTE1qRE5yNUdGTFBzNk5yVmRsWDVTQ3JGc1JabU1Jd0hxeGw0RU03R1pzWDVHcXB2Q0dGdl9FQlh2ZFVwZXoxR3VzMnlVdk1VbUhyU1RoZnR1czFuUUZUU2JWNWk3dnpuM1NUb3NtVjlQNTk3Yjk4WlNHdTQza0RMcmlrZFJrUnpOSGltSzZvRXZjY2RCUjV0MWxTRnlVTzJQNmtCdnkwS3c?oc=5",
+      "publisher": "kontan.co.id",
+      "published_at_utc": "2026-12-17T07:31:55Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADHI",
+        "PTPP"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_8e36f0e36c78ede46687fe",
+      "title": "Foto : IHSG Sesi I Ditutup Merah, Terbebani Saham TLKM, BBNI, hingga BBRI Halaman 2 - Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRzlVc2FLSW5hVG83SmpPYUp2a25FeFlZYjRDdlhxQkFHYWxVZkkwNWdtV21xaVJTdEQ0b0hnM2tZcmV5Tmd0YU02LUR5bEpFV09VZlk4cUs0ZGVWTmtMcWNEdXd2TU43WVlzU2U4VExjQTBBZ2N5MmhMb1pKOUQ2QjZmT3FELVJxTlkzWllwX2JSM1FlOUhpQU5HVG44bjUyeVBMS1dpckVaTWpHc0YxalppUml1MTJHSnFWVHI3Yw?oc=5",
+      "publisher": "Kompas.com",
+      "published_at_utc": "2026-12-17T07:15:07Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "TLKM"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_a702e5ad5bc46564612113",
+      "title": "IHSG Sesi I Ditutup Merah, Terbebani Saham TLKM, BBNI, Hingga BBRI - Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWElNd2ZQTHZkWklIQXZSc2paTURqY01BbzhtWnhfMzFIVUdBb1NhSk9Oc0JXVUFodVRyY084WHFmRE4xRlJsb0NzVkI5VE45Y1VtYWhPVnF4dzBaN21qbTU2V3liU1NaU2p5VFQyY3V3T015eE53S3N2bFBJbUo5dy04cG9PYmo3U3lMUHBtVGJTWDlWU2ZtbkY3MXhlZFVxdjV6LXpxRENPZ2tzZ3p6V3RPZjk?oc=5",
+      "publisher": "Kompas.com",
+      "published_at_utc": "2026-12-17T07:07:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "TLKM"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_145c0ffe4c6a8846acbde4",
+      "title": "IHSG Melemah 0,18% ke 5.066 di Sesi I Kamis (17/12), TLKM, BBNI, INKP Top Losers LQ45 - kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMW5XMVc5OXRkOEdCODNEOXN6bDY5TmtPME1WM0ZsRjJ5WGhXbDEydEttOGU0RVZPdDd4QWhNQzJlMGdaV3dHYW00SXZ5aHlwQUdWOGZZelJSdFlIRS1nSzY1cXUwNUpJY3dYSTdGTDVpUFJ3eHdyZ3NsRF9qV1NjTDVjREUwSWp1ZUxsWW9xalNEY1I3bWtkN0tndkQ0WFRkYzJqVGdhNlJWeno5WjRF0gGnAUFVX3lxTE14eDVNSC0yVjRveDg0ZmhBZlpQUjdPdGZYaUJpc2RxbHZ6TUFIQ0M0QnNLSWV5VGp4OXBwaWQ5bFZHcGthMDd6NWNsOW80bnJhYkptT291UmxWQXNkSVhhZEhWcjVNbURVbzBmai1CelBXNEswTE16aGZuQWIwbFhNa05sWV9fOW1aOVdrUEk3MDFjNC0xaEkzZkV2SWNyOG5lWDhWcm5V?oc=5",
+      "publisher": "kontan.co.id",
+      "published_at_utc": "2026-12-17T05:09:10Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INKP",
+        "TLKM"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_76d936ae03f604f0db8a27",
+      "title": "Saham TLKM Jadi Pemberat Terbesar IHSG pada 16 Desember 2026 - Ajaib",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON25DUzhaQ2JzRWZQaDVoLU9STEZxM3V3bnVKcERzYUwxcVhuX3ZGSkxBc0tQOVdwejFjRGx5bVBWSnVEV2dEcEI5NGNXeTA1WmdoVGd0RkpzSEg2bUEyZndlb081V1luY2NFLXBmd1NmX3hmZVNmMFRHZ3ZlRE9Pcg?oc=5",
+      "publisher": "Ajaib",
+      "published_at_utc": "2026-12-17T04:07:30Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "TLKM"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_996e10df25d2b146bceb5c",
+      "title": "IHSG Melemah ke 5.088, Saham BBCA dan TLKM Tertekan, UNVR Justru Menguat - VIVA.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0RoN1pzRWp3Y3VFaURTUDlJN3daUHBVbkk5bDF4Z3RsbUFaWlN3NmxyVWx2YU5xVWh0aE5IZm5Bc0RhRnNfOXMzZEVFU3BYdkxWb2dCN0Y0MTVabU9YZm5HMkctUDlYWjdxNngzRVY2emxQWmcyZFM1LWgtT2JsQnZSOW8tQkdHbE5Vc1NCdjh4cG1SdFNxcFZlTHVtSkdCUmhfenVlWGtYN2fSAbABQVVfeXFMT1pfRlpGdVUxeElsdWpiU1djamdSSEpPdkJ1eEhvdHc0cFYtblY1bkE3bFdtUnBERWxjc1NmbVlKdl9vNWVVMHdVaFE3YURnSVU3UlpOVTI4UVp0SlRHTm1FNlVvb3hYLV9VOUtCMm01c0pGNGI5bWNiMWVrTEdTR05GM1pzWHBBcFpMdWtmQ1lUbUctbmtZUmRGVXdLS0JZbS1XblhWVkM3QTVkVk5kNmI?oc=5",
+      "publisher": "VIVA.co.id",
+      "published_at_utc": "2026-12-17T03:41:10Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "TLKM"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_13b0634718e47f8275ecba",
+      "title": "ADRO Datar di Area 2.320 di Hari Pembayaran Dividen | - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Nb2xoU1ZNRFFRekt3a1UzYVVvUi1La3FnZDlEY19TbFNyUzZBRUF6eUpGeTNYNjVkZVVQWC1KVVQyRWlkSFBoWEt4aGtlNVpsci1R?oc=5",
+      "publisher": "شبكة تواصل الإخبارية",
+      "published_at_utc": "2026-12-17T03:11:57Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_dc66e56bd990346b8e0366",
+      "title": "Rebound Wall Street Beri Peluang Pemulihan IHSG, KISI Cermati Saham GIAA, TEBE, dan TCPI - Stabilitas.id",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUjF2MlZ5cVhqNWs1WUNCRFdzaGE1NWVXRnViQTJrVUdHUG41SUdIdG1YX0pyZURUbUwtVkQ2ajJQd1MxYlV5dkZYSHV3Q0l0VkdmeUMxaDh5bUVmTWpRWDgzUmV5TnJjOGxvcldTSHFpVzhPdHhKYzd2VExEU3Nld081SFFXY01oZTlBVEZDT0xia19fTWJ5UVl1cFppZUZSLTNteE9rVlp1M1JlWUI0LUhB?oc=5",
+      "publisher": "Stabilitas.id",
+      "published_at_utc": "2026-12-17T02:58:31Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "GIAA"
+      ],
+      "sector": "transport",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_ec87d55de6be63eaf4b634",
       "title": "IHSG Menguat pada Perdagangan Kamis (17/12) Pagi, GOTO, MDKA, EMTK Top Gainers LQ45 - kontan.co.id",
@@ -896,6 +1058,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_f6466bd5706d6882fcf170",
+      "title": "Ciptadana Soroti BRPT MEDC PGEO dan TLKM pada 15 Desember - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rS1dnSHU3ak5YOGNSaGVlbE9jYms4SEdTNXhRNG9PLVJiNHVfdnAybFI5UEdyLUVUT3I3M091MTkxUDBDenhyeUs5MmpQRmN6MHRB?oc=5",
+      "publisher": "شبكة تواصل الإخبارية",
+      "published_at_utc": "2026-12-15T07:46:48Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PGEO"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_9e4cf1488adf9428b53739",
       "title": "Proyek Gas Baru Jadi Katalis Medco Energi (MEDC) di 2027, Simak Rekomendasi Sahamnya - kontan.co.id",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeHBqTEtqNnZwc1lQdGNsRzV4QjV6R0FxSUl6SDM2dEdkQXZxYkJlV1JrS2t5bk5uRGhTUll0NU5DaDlEQTZGYm9KNjlwMXloWF9QbU85X2JDMHZwV3cwcmI5dHVsWm9Vd19HZzlmWlA5QTdHRk1HdDdxWjFSQWZKeUxIRFRLNkk2TVRub2R2aHY3OXdVLXd3NTBtX3Z5dzhoUjhEd0lOZGJwNWc1a3I2d3F6UU9IS3pm0gGwAUFVX3lxTFBBRk5oQko4RmQyTTcxUS01bmt0UU00MmhUVDN6YUxZaEUyS3UwRHJTQ0F0Q2RGMGdKdDdKR2t2cFVsOUJLM2ZmN3FwZF9Bdy1iaWpfMnY0YmRoaVZNYWxwSm5RaFpQUHhMM1FnMTFLRzBkWUFZRFcxSjFBWDRVOFFVakdCMDhfQzFYUzRFOVBFRldkQ0ZvcEtJZVFpTXg2b1FWNk1pMEMydHVETUdrUC1o?oc=5",
@@ -1394,6 +1572,22 @@
         "JPFA"
       ],
       "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_86267f21742a0de844fd4c",
+      "title": "Kevin & Melisa Alihkan 4,36 Miliar Saham GOTO - Bisnis Indonesia e-Paper",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTjV5UEJnNkRNSy12cndTWGhMT3dXbjd0ZjNYZ0hhdGhCZ2N3RGNlbEEyUzZxVjEtM2JCQzBaNVNUSldHT183WTFpcHFmT3FpY2h4azF4bEN3VGxWNGZQQXJ0bEpzVWpjYWtiWmVUX3hLd0xmWjdwUF96ZGVyZkxnRF9kOGRiaUNDd0NfWXdTQUVPTEZiMlJySlhPT19jdGVodGNVdm13?oc=5",
+      "publisher": "Bisnis Indonesia e-Paper",
+      "published_at_utc": "2026-12-14T19:00:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "GOTO"
+      ],
+      "sector": "technology",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -4388,264 +4582,6 @@
         "MDKA"
       ],
       "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_555ac29da0004f90050bc2",
-      "title": "IHSG Ditutup Ambles 1,68% ke 5.262,6 Hari Ini, Top Losers LQ45: ADRO, BRPT, WIFI - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN2JNNDF3TnEtUTVUUHBNbENYc3p2V1hLdGJWUkFlMVNzX1ZuTXRsc0lJZjkzYWZlX2JhRUw1ZXJWekE5TXJFVHpLMmhHLXFsX3VwN2NKRU9ZdzlSclJsQ0t1bURKd3p3U2o1Ti1FWTFOM19ZWFVmSXN1ZnN4VVNMQnBPTkVQQWRaclRiZHNRaThYMy1NY2ptbFlHUEZXZ0JlbEdKY1dvMmwydW8x0gGkAUFVX3lxTE4zSnhaamhWTlVMQ0xlNkdmQ3YwRUxDQld4U3I4T3JRZnB6SV9UMlRaTUtjSEM0c2tfZVc3ZWJoZFA3YkZpTm1TTmNIMDdHNnhhTTlCNXc2Zk40MVg5WUhzOHZoRFJ3ZmlNQ2tXMXpOeHlLR2c0UHBValB0Yy1INTNuVkY0MV9RaTlTTHJQeWhYZEpuVlBlMzBpeXFybE9jODQtRjN1?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-09T09:27:01Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADRO"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_05972e3d68bda522b86bd1",
-      "title": "Indeks Bisnis-27 Ditutup Melemah, Hanya UNTR Tetap Cuan - Bisnis.com - Market",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLTkzMXBQTmVUSklLRmxMLWlNQVJiSUZlY1VQdTBaejcxRmh6NHI0WU9zUmFVd3A2elBzSDVWQmk3TWpGLWE5ajRsbW9lY203QXNSb2hvTEdvejFJNGk0ZkNUWnB6OVNUMXBBY0o1SEJFb0lqOXFjWDA4Nk90QmxoS2xwVm1NbmczRzNvSEtWb1V0YnZVbGxqN194SExUMGNReDdUWmhtbw?oc=5",
-      "publisher": "Bisnis.com - Market",
-      "published_at_utc": "2026-12-09T09:24:23Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "UNTR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_15fd6aad728159e43a4939",
-      "title": "ITMG Perluas Bisnis Mineral dan Jaga Prospek Kinerja - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZmg2S1JPNEJzekFaN1F2aUxyZjUyRmdOaEtzdGtMNmxSNUo0T0dMNV95RnRJNjNSWEdHY0dMMzBqZjBiRUttdVphWWdnYXdmenJFYmxYbzBVbkczVm95VkV1LVdacWVJUE15ZVg4bmh0S2dldzI0OXZ2Zi0tZU1TbjRPdw?oc=5",
-      "publisher": "Demokratis.co.id",
-      "published_at_utc": "2026-12-09T08:58:35Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ITMG"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_91b272c43f513a71e45bdb",
-      "title": "ITMG Perluas Bisnis Mineral dan Jaga Prospek Kinerja - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56eFB2YTFsRU0zNnhuU19MS1RtdjNjREhUaEtZUXByclB4Rzg5YXVKc0ZrWlBXRklvNFVfZG1qeGd5RkJHTEt4Sm9OTks2Vno4eVI0?oc=5",
-      "publisher": "شبكة تواصل الإخبارية",
-      "published_at_utc": "2026-12-09T08:55:47Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ITMG"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_8332b358252c8b72ef5fe7",
-      "title": "ITMG Ekspansi Bisnis Mineral, Ini Prospek Saham dan Target Harganya - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVUE4MHFCNXNlQkFLUmNpVm5jY3BBRm4tbkFrM0dCZ1NBZ3BuVlp5UUR3Zl9oclVSVEVwNDRhYmZzOVI2Wmd0ZV9tRzFicDhqRE9YMmQxWjVfRlRLTGRWcWxka3d6STdUbGw5d1h3dFFMUjZKZWpSclZPTHI1emFKQnBLaG9uREtRR0k1ZnlIMnh5dTJNVU5nX3JGSjZIZklTVG11YtIBnAFBVV95cUxOSFFkbkloQlZfVjJWUVhTdnVZekcwdDdKUzhQd1JUWFRoLVJvRERFemFOQmRQdF9zRUxkSzh1RnRrY3lQemoyUXJMRmlVal9FUnpndzRoN083STF1TURXamN6RGZack15RThLQkljT0tSNFFBZVViWXY2UUtOWDNOXzhvNnpBRURXNE1MNWdNV1VPR19DZGtNWG95dW4?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-09T08:50:19Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ITMG"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_9cdcf9f8bf2a192cd21196",
-      "title": "Medco Energi (MEDC) Siapkan Dana Rp 208,85 Miliar untuk Bayar Obligasi Jatuh Tempo - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcjN0LWNreTdXd3hySnZ6T04zMVFLSEFkajBKeFBvSE03UlpTZURrNjB5dUpfckZnMVRPS0hlYnVCX1EwempyTXU5YWV5WUp5RERHQmVQdkVrRHVFT21fQVhEVmpEcmJLdU1KSndiNm9kTXd5Z0NZMkNiMUxsY1E1eWdHNFVwOVBnUmF5ckVLYXI1b09iVldJckhpT3Z1TlBoSUN3bkt6Z25xb3ZzZm13YmJkS05od9IBrgFBVV95cUxNNnVjSmxyNVhpWFJqbVJGWUt2ZGhVdVFDRWc1M2VJWVBuVDlaTmgyZ0JJTXJTeEZfZ095dHZFVExBc09HU0MtV3lEMDJacF9SZE81UEtKam5KZktuZ29LOWtKZnBieHpsYkEtZkFlT3NjU1BEellNSVdRNVZPbzQ5ZnJEVGNCYVhJN3QwUU9GUnVvOG5POWFyQVc2Z2laLTJXeEFrSXpPMzU5aE5YS1E?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-09T05:18:12Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "MEDC"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_9117df8241e405e382191d",
-      "title": "IHSG Rontok, ADRO Terpukul Telak hingga ARB - investor.id",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVlktdWsxd1dNb3JTaXA4dHYwV1dUMHl1NTRsSWdlaW1zTjZKLXRaU2VJZTRvSUVkZ1R4eTVPQnRLOEhHZnEzaTVlcDlxZld2bndCajhrcWRQb1BOMlJoTlNqdE13RldZdmxZZHlzekdVY1l3T3ByQ2IzelpETDdYRmV3?oc=5",
-      "publisher": "investor.id",
-      "published_at_utc": "2026-12-09T05:14:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADRO"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_b93dfbe32e6897552110b9",
-      "title": "Saham ADRO vs AADI: Memahami Perbedaan Alamtri Resources dan Adaro Andalan Setelah Pemisahan Bisnis - Ajaib",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zN3hsRFlHbUZlNUs5SEUydktZVk5kMW01blVPUVVRZlJDb214X0k4clBJamRselRUaHZVdEdjZFRra3NyREpZWDRkQ2lCNmpJZ21YSnRzYlE1VURxTkZ2T2ZmNVRYaXZWcGtMLUEzNA?oc=5",
-      "publisher": "Ajaib",
-      "published_at_utc": "2026-12-09T05:00:10Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "AADI",
-        "ADRO"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_a440c1ad3ab652b1a9defc",
-      "title": "Saham MDKA Rp3,9 Triliun Topang Likuiditas Pelunasan Utang PALM - Lotus Andalan Sekuritas",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDdGbXVuSl9wOC04bEhrLWdJUGp0Y0RXVm5UWG11SUtUamtnUHV0d1RpQUlKWl9BUFVXRzJJY2JDQXJUbWFvNHowOGh0enpwbFdYSi1PRmc1bmZWRzZpX204QTh0Tnp6bEp2LTVZckJONnFlU3N1eThmZVkwQTRzbWFNUEFTeThUV0VIU3Ixc3N3NHhKeVZPdDF1NEdYWXJ3UTB3aw?oc=5",
-      "publisher": "Lotus Andalan Sekuritas",
-      "published_at_utc": "2026-12-09T04:24:49Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "MDKA"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_9053f6ba297209cca32fae",
-      "title": "20 Saham Ditinjau, Mencuat TPIA dan PTBA - investor.id",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKbzlMRlN6eHZjQlVub3pLY2pRM25VSnM0WnNCQ3VnZG5EQ21PRG1XdkRZVnJPR0JEWWtHaFVUSVNKS19Hb0kwZmVxZGczcWJqSmdUY1cwcWx1Rkt5alVsdTZCSTBjeDFYTmVKQS1Zblo5UUQ3QlEteFVGMldEZw?oc=5",
-      "publisher": "investor.id",
-      "published_at_utc": "2026-12-09T04:09:11Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "PTBA"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_6da0f745a5a340d0e270c1",
-      "title": "IHSG Dibuka Melemah, Saham ADRO, DEWA hingga BBCA Alami Tekanan - Infokini.id",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2lBcC1OMkE4Q1djN1Zia1p5WjhqaFNvZnpFUkIwb3RRejAtdTFUdXRVdVhlT0hrTS1RUWFXazZiN0ZqX3NKRkxJbVB0bGp1enFlckhZR2JxNFFsWGhqcjJoY0FQZFdLeThROHRqSThvSmZaS2lOTXFVYTBRLVVvR3h6ekdwODlSZkZpME9mekRDWkYxU2l6Ng?oc=5",
-      "publisher": "Infokini.id",
-      "published_at_utc": "2026-12-09T04:03:35Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADRO"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_0a335eac124d407ff1bac1",
-      "title": "Saham DEWA Melonjak 7,58% Setelah Darma Henwa Menangkan Kontrak Bukit Asam Senilai Rp4,2 Triliun - Ajaib",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mN3VjSTFfRGdlTThQMTV4ei1HRnpwZmJWbGdIRzJ3eTBYNDFXZ2JJejVwSm1vb3c2TERTazV0ZWpHaXQyTnZBMG1TQXY0WUl0NmhRODRoS2ZxbVdTMUJOeXdOb2cyTHZSLXFyMVZLWmNienVYdllKZ2xySGtBVXc?oc=5",
-      "publisher": "Ajaib",
-      "published_at_utc": "2026-12-09T03:41:12Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "PTBA"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_523d765acc42176a6af377",
-      "title": "Rekomendasi Saham 9 Desember 2026: BUMI, BRPT, PWON, INDY, AMMN,BUVA - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Kd0dhV29TeC04Xzdqd0FFVG8wZzhnZlV6VXJUNmFKQ3l2eVA1cEdWbXRMMUo5TUQ4SVZkbnBLb3phOE11cFNTWG5WMlB6T3I5cmZj?oc=5",
-      "publisher": "شبكة تواصل الإخبارية",
-      "published_at_utc": "2026-12-09T03:31:45Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "AMMN"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_ff17cd041bf1c9206c3ed7",
-      "title": "Rekomendasi Saham 9 Desember 2026: BUMI, BRPT, PWON, INDY, AMMN,BUVA - Liputan6.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT0NRdFl1ZFhBa2U4VVk3bV85MXhUa3VOZXhJdUp3aGp2M3pSYjNLbnAzanczS0JMQV9rNjNWeFMzNHF6R1l4Q2RXdDVEc2hsU1drOUJUeWZUdTdYN2dmRGpuemRUYjcxT3ZIT0R1NmROTmh5ZjRoVmI5ODgzUHVXcFEzODNyOXduWVlxdGh4TDZKb0NFX2NNTU1vS3E5NGIzSW5MTF95MmhlWVHSAaABQVVfeXFMTlplLXhDLUFLTGVVSWNiYy1adW9nUTUzN2x0dmNIcElTRzdad0Y0bjlCWVpKMHpxVnVqTC12RWlYZGd1R2hjWUNYay00QUtNdHZ2ZzhBekVlZmE0cE5iYmlVUmh0cEF6R3VCeXRuQWc5NVRnNEdaMlVSTWthTVJzbWtuVjVHVU5FSDFtRmtJOEhSZldnbmppTlBxWnVJMTlRTg?oc=5",
-      "publisher": "Liputan6.com",
-      "published_at_utc": "2026-12-09T03:29:31Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "AMMN"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_4027fef851084d5ab36651",
-      "title": "Merdeka (MDKA) Teken Kontrak Jumbo, Mulai Garap Tambang Bawah Tanah Tujuh Bukit - investor.id",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDJvYkZKdlRBeGp3UW9CT21CejNjQ1p6UHkzcUVieGdvQjBnUVFYTHg5ZEppQ0YxVWtlWHJHODhmNG1PdTROMHJRdU9DaW1hLWhqNm81eXlCMDJSc3dOOTgzWDk1WVVqNHE4S3RqRDhzQkIwY284eWtTdEtTcDFxcDR2NEhrdWlKNTJmQ25YV0R4Mk4zRElrdDBhSGt6b1cxaEhMcjZBdmY2WFJZRlJJ?oc=5",
-      "publisher": "investor.id",
-      "published_at_utc": "2026-12-09T02:52:26Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "MDKA"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_9ea1e693747e8c8ea7c465",
-      "title": "IHSG Berpeluang Rebound Rabu (9/12), Cek Rekomendasi Saham DKFT, INDF, UNTR - Inforiau",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOTIyT3NsOGhKa0NCUzJOdE9KRlo4RzFMMndTeXdDQWVGMzBQcmVIUTd1RUprbE4ydDV2S2JUUGRiSnlvSjZNSTQ1S0lYY0FJVG93MGdNZXlSZlRDU0pPUkRNdmV2RkhRMzQtUDdOYmRCb2hYOEVNVjJnM25IanpUQnR5bUtLTHdzV3ZlcHdSZ0cwdEhwX2t4S2hCWFk2UHd4VlE?oc=5",
-      "publisher": "Inforiau",
-      "published_at_utc": "2026-12-09T02:48:47Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "INDF",
-        "UNTR"
-      ],
-      "sector": "manufacturing",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
