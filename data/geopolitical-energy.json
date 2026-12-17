@@ -1,55 +1,38 @@
 {
-  "checked_at_utc": "2026-12-17T05:50:40.069567+00:00",
+  "checked_at_utc": "2026-12-17T13:01:24.642203+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
     {
-      "topic": "Russia and energy sanctions",
-      "topic_id": "oil_sanctions",
-      "type": "Geoeconomic",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "general",
-      "title": "Russia Resumes Crude Shipments to Syria Even as Total Flows Fall - Bloomberg",
-      "publisher": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUjFfbWZCSmxDWmlLMkxQR3puTkp2b2ttRElBaDNpblNfV3NzdnJGdmtIUE1wYmx0bFdKREFua2dTUkhpWjVmT25iOVFJYUVsS0RLc0ZyR2VEYTg3R254ZkljMmRZLVUxbFg1aUUxMzBzQkVQdW0tVGRDNURzeFF6ck5PdjRMRG5fVTFXcHA5aS1FX0ppRUgteFA2Y3VreGhPQUE0YmpzcnAyZjlCeVdINFRUUFVPMTg?oc=5",
-      "indexed_at_utc": "2026-12-15T13:51:42+00:00",
-      "impact_pathway": "Export restrictions/physical damage -> trade flow rerouting -> Asia energy prices",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Russia and energy sanctions",
-      "topic_id": "oil_sanctions",
-      "type": "Geoeconomic",
+      "topic": "Red Sea and Bab el-Mandeb",
+      "topic_id": "oil_shipping",
+      "type": "Maritime chokepoint",
       "sector": "oil_gas",
       "sector_tags": [
         "oil_gas"
       ],
       "subsector": "downstream",
-      "title": "Detained shadow tanker to remain in Weymouth Bay - BBC",
-      "publisher": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8taExpZzctV3lSVTVaMlZ5RXNPemdzUFExUXQ0Q18wMllmMFNzOG5zbEZGalNXSzdxSzFSLURMaEhmSml5N0NaQlNSQlM1cHZsdGdqYU1pdG1jbFk?oc=5",
-      "indexed_at_utc": "2026-12-15T11:24:15+00:00",
-      "impact_pathway": "Export restrictions/physical damage -> trade flow rerouting -> Asia energy prices",
+      "title": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing - AP News",
+      "publisher": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYWhBdzlxV1Z2UWVIRThycnl4U1dPOEd6ZElVTE1PZHh0SHVfMXhQRjhfZUNGWlhUZG9lM19MRUxkbklKUVZwck5fMGZITDI0X0xSLXlwVklZdkhRQmcyX1p6cG12OHZrR3dxQ24xaUdUUExqd20xUzZCSWhuOVFiYklRWmJ4dnpaeEFVUHEybjZiOVRVTnFuY2pwMFR4ajNrSjZvaEU4aG1sMEF2NWEzaTZfcmFFWkM3anlUekkzYTlqeVRwOVZtU0ljZFJzWXc?oc=5",
+      "indexed_at_utc": "2026-12-17T08:20:00+00:00",
+      "impact_pathway": "Routing changes -> transit time and shipping insurance -> delivered commodity cost",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
     {
-      "topic": "Global coal and energy policy",
-      "topic_id": "coal_markets",
-      "type": "Coal markets",
-      "sector": "coal",
+      "topic": "Red Sea and Bab el-Mandeb",
+      "topic_id": "oil_shipping",
+      "type": "Maritime chokepoint",
+      "sector": "oil_gas",
       "sector_tags": [
-        "coal"
+        "oil_gas"
       ],
-      "subsector": "general",
-      "title": "War-driven LNG squeeze drives up Asian coal power even as China uses less - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVE0tS2Y2OXJkWnJGUWRjaW1mclkzeWlSdXZvRTYxNDdzeWdHNlllNEU3a24waDgyQWZRUWxfVl8zNUF2WlZ2cEs3WllHWkFnd3lFZ3pQeTRuSk5DY2RCUGFmQTQ1ZUpzMnNGSTRkVkxUVk9PczVoZkZCLVpJbDM0Mi01V2UzcUZvWDFQNmJ5MEstOHVESktPeWRoNHlKWGhscnM0blRhazlRcXM5WllMbC1XREdIQXdEY2hrVlZUNA?oc=5",
-      "indexed_at_utc": "2026-12-16T06:48:43+00:00",
-      "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
+      "subsector": "downstream",
+      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast - BBC",
+      "publisher": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zUnJoQkRYWXA5UjVNeGE5Z2tBT2MtbWJZQ3dCNlBmTl9MRXN2dVBNOWRTTm5xSHV6RlA5dEJ3OUxKWkhDcHhidktRMkNBSzZlSllXdUFDc05sZnQ1X0E?oc=5",
+      "indexed_at_utc": "2026-12-17T11:22:57+00:00",
+      "impact_pathway": "Routing changes -> transit time and shipping insurance -> delivered commodity cost",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -61,11 +44,11 @@
       "sector_tags": [
         "oil_gas"
       ],
-      "subsector": "general",
-      "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters",
+      "subsector": "downstream",
+      "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
       "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
-      "indexed_at_utc": "2026-12-15T19:30:24+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+      "indexed_at_utc": "2026-12-17T11:18:37+00:00",
       "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -79,10 +62,10 @@
         "oil_gas"
       ],
       "subsector": "downstream",
-      "title": "Oil prices rise 3% on Middle East tanker attacks - CNBC",
+      "title": "Oil prices rise as Middle East tanker attacks revive supply concerns - CNBC",
       "publisher": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vdDIyanNxM1hHUHVZWGwzRTZvNlAtaWhrU2RyQ2hDX2tqempSN3h4UmIxeDFVeHhjTko3RFluVG5wSndxV0NKMUVkMjdfajZNeGIwWnBmRzZPd2NzTEpPa2x0a0oxTE9qNnZQNm1HckVzMXVSV1N30gF8QVVfeXFMUHIwc3ZIaUNVMktyOGR2ai1DUS1vM2RzV3B0ekJCSDJQa181TFBCMW1ZeUJTVk1JeThyNkhSeVMyeTVweEN4QkJsVm1qeDNyVl9BbWJYc1g2TGgtd014cm84WW82MkFCSVgwMkZqbkhBUFZoRXZ4TVFCaXIxaw?oc=5",
-      "indexed_at_utc": "2026-12-16T03:32:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dd0RjX2xVVXQyQ0pHcjFiQy1ULVhPZGZoSlZPOGE1WDlyb1E1ZTVyUjh3ay1Ic0FlbE1lemNocURYb2NOLWgzVklPamZSSlNvRU5hVVpQNHpCbG1jcTk5TUhNNThEczBQRmV1VDhYZkwwbGxQejRoatIBfkFVX3lxTE1OVTBHWGRkUEJJQW1FanVOVnM2UTFnN21hVnZzMmRWcDZIRlF2anY5YWxyVGFweTl5WmRzYmlmcGpCTDg2WjM5UzhQZE4zdFZfZEI4VHJwZzlUcFB0Q1VtRktpS1dKcGMzSGZuclpTc0ZsM0N2cVRDdDYtbUM2UQ?oc=5",
+      "indexed_at_utc": "2026-12-17T02:37:00+00:00",
       "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -96,10 +79,10 @@
         "coal"
       ],
       "subsector": "general",
-      "title": "Asian Coal Hits Three-Year High as China Cold Snap Boosts Demand - Bloomberg",
-      "publisher": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV3FYOTdySVhsdGpobjhUMUxZaGllSzBoTlNwMUxNQ3hWYTVHSHQxdmZUOTIxU3ZoMEppNklmR0VKbVNwWHFLalRmcDVFcHBGVTRPaEV3MVVIaENrdW80eTgxb0tQblZBc3FHdlpMcTk0WHZsNTNxOEd2QUtkT2dva1k2WW9HR0REWC1mcUpIU0czNnB3eVVlNm1nUFRULW1HRzRjUE01d1p2NVFQNm9fbjFiWjcwQQ?oc=5",
-      "indexed_at_utc": "2026-12-16T02:06:00+00:00",
+      "title": "Executive summary - Coal 2026 - IEA - International Energy Agency",
+      "publisher": "IEA - International Energy Agency",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zTTA2WW1GVGxJbm9MNXVIaURZT0pYb3ZBVjJyMDBWamtLYlZodFgtbW51c0lZOElNZ1laWjhTM0RpcGdtbGNSbUtrTlhGalJqdndyZVpTVVI4MjVaRFZpTXZXbFNkUQ?oc=5",
+      "indexed_at_utc": "2026-12-17T08:13:47+00:00",
       "impact_pathway": "Asian coal import shifts -> Indonesian exporter revenues, DMO opportunity cost and benchmark prices",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -120,12 +103,46 @@
       "impact_pathway": "Battery and grid procurement policy -> Indonesia renewable integration and investment costs",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Geothermal and renewable financing",
+      "topic_id": "nre_geothermal",
+      "type": "NRE investment",
+      "sector": "nre",
+      "sector_tags": [
+        "nre"
+      ],
+      "subsector": "general",
+      "title": "Societe Generale expects renewable energy dealmaking boom extending into 2027, SocGen says - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSFV2ZllyZGFHNUNURXZXdGlOUlhnVkF4ODBNWXRqaUpreHc5cVhnQ2ZqU2FwM0FNNTVpRDRsMTJ2dl9VeXBCWlVNMk9lV2xWUF9TM2dxck05aW1SSTZDNE9hbTNWQVF5OWVKbHdHVl9mRi1XSW1hMm5LYXJxU1pxN0VjUnMtS1lCSm5WLTZIQ1VvWlFRVUxNV0xTdWUyYnN1eGRLMWFFakNXOXhwNWpoNU9Yek9XQlNGakVOSUZBR0tSWDF2UDlfUw?oc=5",
+      "indexed_at_utc": "2026-12-16T15:43:16+00:00",
+      "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Geothermal and renewable financing",
+      "topic_id": "nre_geothermal",
+      "type": "NRE investment",
+      "sector": "nre",
+      "sector_tags": [
+        "nre"
+      ],
+      "subsector": "hydro_geothermal",
+      "title": "Trump administration backs Fervo geothermal project with $4.8 billion loan - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbUhwZnhRMzVnX256VUVGenJ4d2tINGJZLXhaUGhETGRSV0pEUnNxZU1ONGJKVnpzSVFIb1BYRTJMZl9XU2c1UG13dXV0VE1xU2lZdU1JYmlqTjIyV3NwQnF1TFppZllZVnRfYnY0bFdIR0VfTjRUd0ltYmthQkJxY2JrRThsU3BIZzNRblY4RlJ1U0dFbDhtQmtCcTBnTVM2VDlSdmpqTFJCNFJQVUlUc2xMa2l0Zw?oc=5",
+      "indexed_at_utc": "2026-12-17T00:20:21+00:00",
+      "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
     }
   ],
   "sector_counts": {
     "oil_gas": 4,
-    "coal": 2,
-    "nre": 1,
+    "coal": 1,
+    "nre": 3,
     "electricity": 0,
     "cross_cutting": 0
   },
@@ -136,11 +153,11 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "topic": "Global solar PV and wind supply chains RSS",
+      "topic": "Asian LNG and gas RSS",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "topic": "Geothermal and renewable financing RSS",
+      "topic": "Global coal and energy policy RSS",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
