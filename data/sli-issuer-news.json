@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-18T17:53:20.538722Z",
+  "updated_at_utc": "2026-12-18T21:53:26.641606Z",
   "status": "ok",
   "covered_tickers": [
     "MEDC",
@@ -41,6 +41,22 @@
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_8c77da63497f43a3dd883b",
+      "title": "Foto : Saham Telkom (TLKM) “Dihantui” Investigasi SEC, Investor Asing Berpotensi Kabur - Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUl9jdkRZa3laNXdoOVhpTGZBaHEyUXBsbVBiUjZyNEktM1JIWlIzNWwzVXBpeUtTa0NQbjBIMGlGM0U5YktmX00zSnhzQnBDZi10WkZLc1VNRkVuaTBXVGpsS1dkczkyUGFKS0FjZ210RGtYVzh4azZ2SkM5SmJTRFQ3SHB6NklFQ0JyS2pyc2tnN3JGWjVpMHM3aHhWWlRxaGgxcjhISlp2SHFyZEh0UUFVRzdNaEZmd09vR1NpOTdXUV9w?oc=5",
+      "publisher": "Kompas.com",
+      "published_at_utc": "2026-12-18T15:45:31Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "TLKM"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_4f4d406d74b91023e70a77",
       "title": "BEI Lanjutkan Suspensi Saham WIKA - Emitennews.com",
@@ -1266,6 +1282,22 @@
         "MEDC"
       ],
       "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_1a0ed62378e21a29d12b30",
+      "title": "IHSG Anjlok 0,97% ke Level 5.120, Saham BBCA hingga AMMN Jadi Pemberat - digtara.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOHc3aHMxNzdLWlpiRTUwVzE3UVBWSmJ1djZiQ1RIWDB5SEZzX1lpSWF3UTJoVGxtUmFqczVOckQ5eVBOU1hBT3NKVFVjRTU0dnJZcEVZSnY3Z044Um1xUGFKYmdSWkhKQkxoeFlUQW9XWFJsTXdwRXViX2k2MWNpbmFPbjU1SnRZYzdnOGtYb3RpMk42Q25tRU83YVpLWW8tTTVDWFZ4SFVIX3pSN2hN0gGqAUFVX3lxTFBUb0pGUlV2RS1uMVJ3R2p3NjM1enZrNUk1SmV5M25mdURuU1paUUJZQmR3NFJDNHlNRXdGM09kWEZOTDZ4bzgzZlhwbGtXRWdOUVVqMHFjZlRKSjdRdlRybmM1X0R1RjBuQkZ6eS0wOEhORi0tdDY1R1BJWjdiTVV0cWFMWkFueVlTYjBqcjRfZmpORkhaNlhzY2hfSjNLUm1RLXkwVnIwdVdR?oc=5",
+      "publisher": "digtara.com",
+      "published_at_utc": "2026-12-16T01:30:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "AMMN"
+      ],
+      "sector": "minerals",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
