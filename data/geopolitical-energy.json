@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T16:14:44.816367+00:00",
+  "checked_at_utc": "2026-12-18T21:08:36.434824+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
     {
@@ -28,10 +28,10 @@
         "oil_gas"
       ],
       "subsector": "downstream",
-      "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-      "indexed_at_utc": "2026-12-17T20:01:35+00:00",
+      "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong - Bloomberg",
+      "publisher": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFJQZ2hsVlFveTMwRWwtWXVxdENuSWlUbkFuUWMyUks3UmQzZW5felJIRHVnZEFTeFRfR0F6SHNURDlkUHJhV2hpbjRfcVlyeTZMMHdJVW1yMXhsMFpSSmlYWFdTaXJFVEd5MTdKcGJJMTJpR2ZHVEJiajI0WUsyX1FSdnFKdHRWTFM1QUJIWEdqWk03TmNzWFB0V2k0cXpEMFZoQVlCUm1FQUR6SnNCSjd3?oc=5",
+      "indexed_at_utc": "2026-12-17T10:39:15+00:00",
       "impact_pathway": "Potential shipping disruption -> freight/insurance -> Indonesian fuel import costs",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -88,19 +88,19 @@
       "status": "Unverified aggregated news lead"
     },
     {
-      "topic": "Global coal and energy policy",
-      "topic_id": "coal_markets",
-      "type": "Coal markets",
-      "sector": "coal",
+      "topic": "Asian LNG and gas",
+      "topic_id": "lng_asia",
+      "type": "Gas supply",
+      "sector": "oil_gas",
       "sector_tags": [
-        "coal"
+        "oil_gas"
       ],
-      "subsector": "mining",
-      "title": "50 workers trapped in Indian coal mine - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WQ1pPdHZwSm05cXlNaEFTSWxDazhhNGdhSEwxOHNMc2wwVlRVb1BRQXV0Y0lYX0QwLWxqRTVoeEtQQUJPRVJKZnpaMGZxNXNrZVR5dm9aYXhZTV9a?oc=5",
-      "indexed_at_utc": "2026-12-15T08:00:00+00:00",
-      "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
+      "subsector": "gas_lng",
+      "title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter - Bloomberg",
+      "publisher": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzlfZzJXbnRTVkZEWmEySG80eWpCbzVYNXkxRHZLLTRQWnZDTUFaeFlGaEVzTXducTJ6aUhhNEZnbVkxaHdjMXlHVE9CWG40UmI1cWVtZ1lwYm5JQ1Z6dndLSFUwbDY0VjVzTjJtcWF2d3UycjM2a2szUTBxb2lEdV9hRUdfVmh4MlQ2cWZzclB3V3J4b3AweXBDNmVqR3lUZkpsNzhBYVJIWVFTSWViTnM3WQ?oc=5",
+      "indexed_at_utc": "2026-12-18T08:27:58+00:00",
+      "impact_pathway": "Gas supply changes -> Asian LNG pricing -> power and industrial costs",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -118,6 +118,57 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVE0tS2Y2OXJkWnJGUWRjaW1mclkzeWlSdXZvRTYxNDdzeWdHNlllNEU3a24waDgyQWZRUWxfVl8zNUF2WlZ2cEs3WllHWkFnd3lFZ3pQeTRuSk5DY2RCUGFmQTQ1ZUpzMnNGSTRkVkxUVk9PczVoZkZCLVpJbDM0Mi01V2UzcUZvWDFQNmJ5MEstOHVESktPeWRoNHlKWGhscnM0blRhazlRcXM5WllMbC1XREdIQXdEY2hrVlZUNA?oc=5",
       "indexed_at_utc": "2026-12-16T06:48:00+00:00",
       "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Global coal and energy policy",
+      "topic_id": "coal_markets",
+      "type": "Coal markets",
+      "sector": "coal",
+      "sector_tags": [
+        "coal"
+      ],
+      "subsector": "mining",
+      "title": "India coal mine rescue grows grimmer; mine safety concerns rise - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QcUV0eWNwT1lJTkZFdVRzUzlkbkJrZVl6QUlOYzF6eGtRZUM5RlJmUU4yRmJOd2JYLWxRT0ozZWF1dW9tWTlUOVZSLS04MG5ET1Y2aGlzR0lnQURU?oc=5",
+      "indexed_at_utc": "2026-12-17T16:24:47+00:00",
+      "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Global crude oil & OPEC supply",
+      "topic_id": "oil_supply",
+      "type": "Oil markets",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "downstream",
+      "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+      "indexed_at_utc": "2026-12-17T20:01:35+00:00",
+      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Global crude oil & OPEC supply",
+      "topic_id": "oil_supply",
+      "type": "Oil markets",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "downstream",
+      "title": "Oil slips but Middle East tanker attacks reboot risk premium - CNBC",
+      "publisher": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QMUJKaVdOeEdpYVdBaGRhWjdKN2dsa0RQYTZhaFVBZ1NVSUlPTEJ0SnJUbmRveXBjRTdGTktsYjZaZWRjVUhlNEJRdnZrSHBleXFtLUZNUGxUai0tczBOVWxSUy1sQU1UVkJjazR2RUpIVjdrQTJuWdIBfkFVX3lxTE5WazFOd1AxZXpLMUtRRDZSS2tzaGx4bWJTaTZmNV85dTNLWV9OdWVFVGZWamRHTllwYnZlTmhNem9Ed2VnNWwyWk1SQTBqZnVqTEVKbUVIX3JNU3JxY1A3eE5EbFJlb2N1T3ZvZThEN2VFVzBKRGpZZjlmSjVGQQ?oc=5",
+      "indexed_at_utc": "2026-12-18T02:11:00+00:00",
+      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -174,7 +225,7 @@
     }
   ],
   "sector_counts": {
-    "oil_gas": 5,
+    "oil_gas": 8,
     "coal": 3,
     "nre": 2,
     "electricity": 0,
@@ -183,7 +234,7 @@
   "sector_taxonomy_version": "2026-10-15",
   "errors": [
     {
-      "topic": "Red Sea and Bab el-Mandeb",
+      "topic": "Hormuz and Gulf energy",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
