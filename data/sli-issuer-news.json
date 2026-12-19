@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-19T01:14:10.696485Z",
+  "updated_at_utc": "2026-12-19T06:56:18.829262Z",
   "status": "ok",
   "covered_tickers": [
     "MEDC",
@@ -41,6 +41,38 @@
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_c63c9e8f4bc507edae7df1",
+      "title": "Anak Usaha Semen Indonesia (SMGR) Alihkan Saham SMOR kepada BUMDes dan KWSG - KabarBursa.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSlMtZnRNak5IRGRya3phVDNKQmkybXp1QTY4dzZIekZmV0RvcXNOR20tTkhLcGdzeUVIdEEzWGZKRGM2aFZGWDc2U0FsM1JuNkdJVXRXUGIyalBoc1RRWExfcjBHX3NWem5yU29LaTJEUWVVTGxwSE1UT3M2b2gtamhQMWRwQ1FHSHExUVBESi1JUmwyUU1PWFkzOHRIbkVFbW1UbUdySlMwVDZGQXBjOXJrRHc4NkU?oc=5",
+      "publisher": "KabarBursa.com",
+      "published_at_utc": "2026-12-19T04:40:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMGR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_1c3536e7fd1d42d66fb9d7",
+      "title": "UNTR Turun Tangan Topang Likuiditas Acset (ACST) - investor.id",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS1p2SGJuUWVoQ2EtNGRpcGlZeGNUSGRkdHoyM3BXOG1RVmU2bXUtY1JiRC14em4xNERleGdEMWttREJhU2R3Yi1zM1kzbHU0Y0F4OTNyRTFRWk8taXN3OERTWThIWjMzWTdRRlFYQTc4RkJjOUk0aXZGSzhJdXNmRjd5OUljRDA?oc=5",
+      "publisher": "investor.id",
+      "published_at_utc": "2026-12-19T03:50:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "UNTR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_112261e86bc5b72f8464f5",
       "title": "Telkom (TLKM) Jual Tiga Hotel ke Hotel Indonesia Natour, Nilainya Rp 394,67 Miliar - kontan.co.id",
@@ -1668,6 +1700,22 @@
         "AMMN"
       ],
       "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_f3e630244b8fb272fb2b5e",
+      "title": "Kinerja Mentereng, Begini Prospek Medco Energi (MEDC) - kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcGhzYmx5TTB6V0ZVZFdMV3Ftekh6N09GVEd6Ylg1QWJnRVo3VmctSkFqYzh0Z1dRRHZlTGtFeTU1VC1oNndWbEx0RWExdll1UTRHa1hZampJd1VRLVZZazloOU9HbWVXbldCYkFTVElUY1g3TFZtbmU1ZjdKNFZnMHRWTjZaNi1UOXd4UGFnQdIBhwFBVV95cUxOcUFCa0hNTG5QSndIVVhGaWVMdW5kMnBaLVl2SXZ3Y21RSUdsZ3ZXV2tYYjNzRUZhVFVxRUlVQ3JFRGxERS1XMUFoa2ZiMzl5R19pV1BMMlB5U3d6UGU1cU1CMlpFVnNWLWh4X2ROTWxwODMzSXRtVVAwMDBPQ3pHZ1FzcGZpYUE?oc=5",
+      "publisher": "kontan.co.id",
+      "published_at_utc": "2026-12-15T08:38:51Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "MEDC"
+      ],
+      "sector": "energy",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -3657,278 +3705,6 @@
         "GOTO"
       ],
       "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_ee2758a5d4b287a8997e60",
-      "title": "Adhi Karya (ADHI) Pinjam Rp723 Miliar dari Danantara, buat Anak Usaha? - KabarBursa.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY3NNVEpfZ0txLTVueE5qWTlXa0tPN0RLV2w4Q0RPT2ZpMF82UjNBOWtwR1BhazBhYTdnVGtxa0M0RUpuYUJuSnluSlBBa0lvRUE5YVpsdmJ6Z1B6NGdVay1seUZXSzZ6TUQ3THZZamZkLXNrWEV4d0dhdndJLXg3Q1phdUNwcFdpVmtuWjlhNFk0WXhKYkZEUGxfcllBMVNhQkJhUFVnXzBSWUQ0ekE?oc=5",
-      "publisher": "KabarBursa.com",
-      "published_at_utc": "2026-12-11T06:26:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADHI"
-      ],
-      "sector": "infrastructure",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_3f6a1968c8d9bc05885cb8",
-      "title": "Asing Mulai Borong TLKM Usai Tekanan Jual Sejak September, Harga Masih Sideways - KONTAN",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWG9JTWwyazdDQ1BIUm5OYXZuYWQ0VmRMUHI2Y3R1Wjc1cTd6U3l5SzNaOG54b09yMG0zV3lLTjFVNnYwMm03bnZTUDBrVEd6eE1yaG9EM2l5Q1FQZ1Z6NmVFbUFEVVBrMUFhdmZmT3BHZWU0VXNBVDdHd3NoSU5weU1BaFNxNm4tTUN1UHR0NWZGeGJCNE0ySTd2NkNhOTh3dndCZm9QMmJSZENEd3JjbkhB?oc=5",
-      "publisher": "KONTAN",
-      "published_at_utc": "2026-12-11T06:24:33Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "TLKM"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_927a5048f7edee07578a43",
-      "title": "Asing Mulai Borong TLKM Usai Tekanan Jual Sejak September, Harga Masih Sideways - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81N1hMd0E3d241TWVPd1I4YWpDT1QwaFVBSEhWdi00Qm5CSzQtVEFJc19Vblk2aEk5UXc3by1RdnoxcWNWdXl0dXFiS0RaeGZMRHBRQ3MxWk1PcndXcDBBdDF5Q1hnUQ?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-12-11T06:24:33Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "TLKM"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_e19f209d8c7195c3ce9c8a",
-      "title": "Pendiri Gojek Kevin Aluwi Jual Seluruh Saham GOTO Miliknya, Ada Apa? - CNBC Indonesia",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeEVLU244SFFSb3ZNRUNVN1lwa2d0cElINVFFZXJJTVVnVWg3YWdxbEhFdk03OXg1M01wNzdITnh1YzJ5SEdnU1UtR2ViZFFUOEFfY25KeElPNENCUXY0cFY2UTA3Rm53T3JPYTRuV3BleklDTG1GVmlRd21NeENSNkVybW9CYmQ1Yjl1SkUxTnBLbWg5T2VDMGIxMi1fck4xOXVTNVp6VUJRWW40eXNZNHZHdFluSkZiT2xicDNhZl_SAcYBQVVfeXFMT0hUaEE2UFByRFpBNkxBWkVfUzNlNVJMbnNwRTlSdWFaN3RSTVVLbVZKa2V6elBFZlcxV211M210QjJBVlB6RldnbXBWNkRaY0pleERLUldXY2dvYkNqeUd3RVdzQTR5dTdKd0l5aS1TZXl4RkNCbDYySUZsaFFubUNxYW13X2hNOWFfU1NwTzBxcWJFQ3FxbnNpVXd4dk5KcXF1ajRGN0dKNXc3UkRpSmV2WjNyc01RS2ZwR2hycW82R2Z1VFFB?oc=5",
-      "publisher": "CNBC Indonesia",
-      "published_at_utc": "2026-12-11T06:17:28Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_c9c00081a5057b7958284d",
-      "title": "AADI Bagikan Dividen Interim Rp9,2 Triliun kepada Pemegang Saham - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHUGtOWGF2X2UwendvLXpaRFZzWHJpTm5uWGJhaWRhUzFVM19URXFQZG9xVE1Lc0hvQXFUR0poNXh2U3BQX1dZRVo3cDAyNGxsdFgtREtaZW4wRGVrblJ0c3ZGWQ?oc=5",
-      "publisher": "Demokratis.co.id",
-      "published_at_utc": "2026-12-11T06:06:35Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "AADI"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_87dd5109067316813a053d",
-      "title": "Adhi Commuter (ADCP) Raih Pinjaman Rp 173 Miliar dari Induk, Ini Peruntukannya - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObGNkYmdGd1NNOGFSdFJidTljelNYOHRRVVpJVU1TbjRYOVRGT2g3WUtoMWF5TXZGN3ItRzFNYUlwVXRMak5YbzMzUmdhbHM5RDFPN0NKSTVfYlVkWEV3UU5sV3Z6R25BWndGaTVBcWhxRGRhNkNCVWdEWDU2dFcwT0Y3SGxDMS04Z2c1OTNWUm9yeE0zbEtRZ0NyOFJBNUtiMG9PTFlxekZ1bnU5bWRYStIBqAFBVV95cUxOTDU4Z2pXUDhoRTlQbFh1ZTY2MmRlT2RiQzB6ZWJFa3JDMFNDUVAxNzg5Z0NNbWpzQXNjSWVBNnpRNTFMdFdBUHA4Q1JlcDJqYTFHZHZFWUI1cWxxUUs1Q3FKUVFRck96LV8tN2VYQkV5THNqdnY2MFQyb0ZNaHpvR1ZseUtDUHliUGtTY3JaUVdYMHcxNnlPT3IyeXFyQ1BNbFZrZnRmRlk?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-11T05:39:45Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADHI"
-      ],
-      "sector": "infrastructure",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_b9fd458eaca5c53db7f045",
-      "title": "ADHI Salurkan Pinjaman Rp 723 Miliar untuk Selamatkan ADCP - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FZ3BRa3l1eTlZMTZhS2lnZGpqOHU3OXZ1dmxNb0tYamwxMGdYaFY0T21zTGw3ZEg5MkFQbFZtdG5MSFE1elRfRTN1d09VdEJGWUM2aGtPNFlPeTU5bEt4a1ZoTUo?oc=5",
-      "publisher": "Demokratis.co.id",
-      "published_at_utc": "2026-12-11T04:46:36Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADHI"
-      ],
-      "sector": "infrastructure",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_0d9f20373da8be5b838dc2",
-      "title": "Adhi Karya (ADHI) Suntik Pinjaman Rp 173 Miliar ke Adhi Commuter (ADCP) - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGNmdGxOOVFmZ0tqUDlnX3RqMUVWaFpBb3h1YWxXNTlrVmhUQjdXLWZlV0lOR0lxZ2VWdkx5RkpsVl9TWmhtbEw0RlpfSWFiamREUUZhRGEwMG9tVmZOTHRxYnhiS1lhdEtKZVA2Q1V4SUZTRGtpREV5SkRCaWxUaFdjZTc5SlQ5dGpMeC1ha0lzRWczOG1fNHZOdmVadFdIZVZfWFl30gGeAUFVX3lxTE1qSnBmanRHd1lNd3Zvc0hEUDEtc21wbllfN3MtNTNsQXRlS3lQTmZTUHRuTWlSN01GZmJRSlJ5NXJKNmVwZlMyczBjb05oVmY3aDRGRTZtemJvMFg1eG9hWDc3SzdleUN6dG0ySlRFVjlGbC1rVlI2d29VS1J2TF9nR1lUUDYyUVpoa1JUYjJwLTZpdW1sMFdkaVg4WlFn?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-11T04:31:15Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADHI"
-      ],
-      "sector": "infrastructure",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_781f91851dbdc080ab66fd",
-      "title": "ADRO Tetapkan Dividen Interim Rp223,5 per Saham, Total Rp6,4 Triliun - Lotus Andalan Sekuritas",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVDB5azZWZFY1TEp2ZjY2V3NjdFhtVTBSTDdTR1gyTGY0b2NjTTRIS3RlZWNWWVI4aXhNc3VOem9YOEJ1VUpLbEZVWHJZeUpGV0Y1dDdSSHhMUGVTUU1CWHFOUXNwY2RGUWVVUnVQLXVZc092VXVfQVlMVXhjNkszZTZQMm1ESXZmWk83a2VoZTQ4UzVERUVrM2xLQkx1Y2N3eUptR0tmcFJiaEk?oc=5",
-      "publisher": "Lotus Andalan Sekuritas",
-      "published_at_utc": "2026-12-11T04:26:07Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADRO"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_dd96332a86591afc15e732",
-      "title": "ADRO Tetapkan Dividen Interim Rp223,52 per Saham, Total Pembagian Capai Rp6,43 Triliun - Industry.co.id",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc2N5eWE1VkNtbzI2OUFPS0daTjdHdWRMMHRqNVlOWS1VeFotTmpvcElHUHBJQWFveVZ3cldyVnhWdm1xTzZ0VmlNbFRwcnN2S2hQM1QwbjJoZUM4dkdLR2xjTWNjeFEzcjEwa1VyYUhyOG02bW1iVllENFB3RG9VTGZrRUlJcng2TU8zMWtSSmluN1BLdkNzQzhQUXJFRDYtY3N0YlBzME1NallQNkUydm5HR3psazVpZWRVNVZLRQ?oc=5",
-      "publisher": "Industry.co.id",
-      "published_at_utc": "2026-12-11T04:01:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADRO"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_4d814d6e4a6d8bb4171ecf",
-      "title": "BREN Siapkan Buyback Saham Rp2 Triliun, Patok Harga Maksimal Rp4.200 - Industry.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1Q5R2tpRWVPYU1TZ1ZaZ2hOSzJYdC1mQ01vQl9YNWNlUlNQSzF4V2RhaDIyXzdWVDlrYngwUlFRZk53UTIxTWxRN0NTNl82X0NscG1randxRnB3QU1fOVN3cTRvenBHS2NaU2V3NWpqcXdpS0dXS1FDX2VZUTZKOWoxelY2SkZsZWpPdnByY1pOSmlySk41Wk1VQmtSSzBUdUhHcjJla0Y?oc=5",
-      "publisher": "Industry.co.id",
-      "published_at_utc": "2026-12-11T03:54:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "BREN"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_9819b8d8f4b41791dd004f",
-      "title": "GoTo Catat Transaksi Saham Multipel Rp123 Miliar di BEI - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54RWtIbE1TalVZcWRlS2Q5dzUycTVzaVhmcmwwWVA2UWZoNjZBRTBoVFBMaks3Rk9IRzgxUDQxMlJsQ0YzcjFhZWFQc2NzV3JIUzFuNk91TjJ4YzM4VkdnZ3pXMHpFclFDOHc?oc=5",
-      "publisher": "Demokratis.co.id",
-      "published_at_utc": "2026-12-11T02:47:30Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_5beb14432672a60ad38170",
-      "title": "Ada Nego Saham Spesial GOTO - investor.id",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBleTZ4UG85bW5KbmlJVWdnZkJqSHlFdExFR0JrYm45S056YVZLTmZGNG93d29nWFdFRHJrQ05TandtVGg3RFM1dE4za1gtZm9TN2QtQU5qUXg0bEpCRmdfQVFrTm85dThkdkxQMVlR?oc=5",
-      "publisher": "investor.id",
-      "published_at_utc": "2026-12-11T02:43:40Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_77dd72726880bbdef72eb5",
-      "title": "Indeks Bisnis-27 Dibuka Melemah, Saham BRMS–TLKM Pimpin Koreksi - Bisnis.com - Market",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT0ViV3Z0a1FhWWFMS05XRldWV1l4cXV6R1Ztd1Q4R1VUUFpqZ3B4VW96RlBpWnRJYndqR2RjY0xCa1FVU2RTa0w0a1ZqaERBTXRqTjlFc3YyWkVjVEk0RlduRGxXWS1HSjZRckdqZU9oUGpWbHVzVlNpR0ZCYzRmbGUxM2VqR2FELWI5UHVxSFpLRmFWZkt6UDYzZ21PLWJ4M3pFbFJoY3JXSFd4S2doRXR3?oc=5",
-      "publisher": "Bisnis.com - Market",
-      "published_at_utc": "2026-12-11T02:19:21Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "TLKM"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_e4c8c8f01827dde9a79370",
-      "title": "IHSG Melemah pada Perdagangan Jumat (11/12) Pagi, GOTO, HRTA, WIFI Top Losers LQ45 - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONlo5dEUzcE45LVVQRGlTd2ItRG5CeEJ3Z0J1Z245WWE1cVpOcXloRUxvM204VjhaSjUtLXJqVFEyblpKdXdKVEhnbVlDVVEyUnZrcEN6WFZoUE8xTURKVm5DanhJd0cxLWFPenV4d3ktZl9CMllXazJCR0lfbGk3RTJEMEtQRUR0Z3JSbjRDTUxfaGEyVTR4eEVublVfRkxRREJlWU5ZT3dLOGhwdFVYWVV30gGqAUFVX3lxTE56U294amxBMmF1bmtVOENiMzFrOXVrNkhraU5RcHFYUUhOOEZPYjNMbS0xd3pPZmpJcmxPZ3pEbEV2T3VyVEhFVnlkdGJWa0dITmtPazhXQjlDVzcydldzSHpncm9zQ2ItWlFEZHp5TzR4cDlNalo2cmNYSU5qVDBFN1ZiaGhCVjNQcU1wVXptNzNrYUZXVVRxVFZ0bEVUZDJCcF9yM0ZwYl93?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-11T02:06:50Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_452d332a66a74ca13acb64",
-      "title": "ADHI Salurkan Pinjaman Rp173 Miliar kepada ADCP - Limapagi",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzNUlaYzhkS0pfN1VHR0RIOFJWNzEyTGRjRE5WMGFsT1hlc0tZaHNCb1lTNUkyZTBxWnlzUjVxYmFrQzZKUEdfN3ZJZWJBRmxGQ0V1ZUxTZFd5T292eDJ5VEV2Nktpdw?oc=5",
-      "publisher": "Limapagi",
-      "published_at_utc": "2026-12-11T01:58:45Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADHI"
-      ],
-      "sector": "infrastructure",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_3aabb0a2979421ef8fa3cb",
-      "title": "Reliance Sekuritas Jagokan 4 Saham Jelang Akhir Pekan Ini, Ada AADI hingga TINS - InvestorTrust",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX040Vlg5OThjZFpjM0F4c093R3puOGJLdzlKeHBaeUFOUzdzYTBsR2pNaUpPY2hVOEs2LU5fSjJHMk04amJQZGh0UHJ5Umk0TXM5MEJ3LTdEcm9TLVFFM2dUZktxLV9GVjFPQXZqYzhQb1JUMWYwbk5Nbi1VRWczcTlTcnE2MmZNcGNLYXA4dlRyLVJ1Nmp2ZUhVY296MG1XbUJNUUprVVY2QmZwYUY1cmlCU19kMnUw?oc=5",
-      "publisher": "InvestorTrust",
-      "published_at_utc": "2026-12-11T01:36:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "AADI"
-      ],
-      "sector": "coal",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
