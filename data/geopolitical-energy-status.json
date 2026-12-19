@@ -1,16 +1,20 @@
 {
-  "checked_at_utc": "2026-12-18T21:08:36.434824+00:00",
-  "leads_found": 13,
+  "checked_at_utc": "2026-12-19T00:29:35.665426+00:00",
+  "leads_found": 10,
   "sector_counts": {
-    "oil_gas": 8,
+    "oil_gas": 4,
     "coal": 3,
-    "nre": 2,
+    "nre": 3,
     "electricity": 0,
     "cross_cutting": 0
   },
   "errors": [
     {
       "topic": "Hormuz and Gulf energy",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "Global crude oil & OPEC supply RSS",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
