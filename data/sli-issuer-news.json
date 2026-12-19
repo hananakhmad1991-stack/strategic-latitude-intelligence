@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-19T13:09:42.729633Z",
+  "updated_at_utc": "2026-12-19T17:53:30.213901Z",
   "status": "ok",
   "covered_tickers": [
     "MEDC",
@@ -41,6 +41,22 @@
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_5667d5ca8911b3048314f2",
+      "title": "Fokus Kinerja Jangka Panjang, SIG Kaji Opsi Buyback Saham SMGR - IDX Channel",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWpIc3ljWFdwZmZldmN0dmJ5bXRxWUVqX1ctTGNiYjQya1g0Wkg5aEZ6QzlKRkdFc3I0UF9RQjd3SjVOTktNVW5RRWNqUGtwQk1XeGRUTUhBWU9sWTlQbnNWbk11UTdhZFYwV1hGeUdRUmNJSWVwUWJPY180QXVjTkdMdmUzajFXQmhYUi1LWVR0dnZadUZWV3VkSVRCa1k?oc=5",
+      "publisher": "IDX Channel",
+      "published_at_utc": "2026-12-19T13:02:33Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMGR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_c63c9e8f4bc507edae7df1",
       "title": "Anak Usaha Semen Indonesia (SMGR) Alihkan Saham SMOR kepada BUMDes dan KWSG - KabarBursa.com",
@@ -3546,38 +3562,6 @@
         "ADHI"
       ],
       "sector": "infrastructure",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_bb7c2eb9e3d1bd0b74c6f4",
-      "title": "Kevin Aluwi dan Melissa Siska Juminto Akan Alihkan 4,36 Miliar Saham Seri B GOTO ke Andre Soelistyo - SWA.co.id",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSjNDRFh1T1JIN3dQeXAxbnJqOEw0aWVUTGNRQXRiakw1MUlwV1A3aXNuM3pHd3FxTURrREVJa3VPVGJZY2Vtbk8tMTdaaTc5RHNUNlppcjE3RG15MmU1WkkwVUZ1bmZCRXpMbFMxQ3V0OHZQdmMzMS1oTk5kaU1VbV9lU054TlNmSDdyZWdTSjFZTFViOVkwR2hLWWEzdGlHWjE1ZXl5S01LU3V6NkUwamJTaG5KNjZtSmdwcEk5RUdQcXBOSFVZ?oc=5",
-      "publisher": "SWA.co.id",
-      "published_at_utc": "2026-12-11T14:24:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_804c71337a7b786d49a82f",
-      "title": "Morgan Stanley Akumulasi Saham GoTo Gojek (GOTO) di Bawah Harga Pasar - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KOV9zTjhyOWdLaXpBZTlmQmg2aFJKVDlGNGs5U1Fpb0pLcTNGbEtnWHp3dGFycXpyeGJKeDhYckZBYUpXMlA5b0hSMTZ0YVBnaUxnWUxQb25fQjUyd3NOUnIxYy0wUQ?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-12-11T14:00:43Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO"
-      ],
-      "sector": "technology",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
