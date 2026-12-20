@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T21:16:33.244657+00:00",
+  "checked_at_utc": "2026-12-20T00:56:15.246862+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
     {
@@ -49,6 +49,23 @@
       "publisher": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVE0tS2Y2OXJkWnJGUWRjaW1mclkzeWlSdXZvRTYxNDdzeWdHNlllNEU3a24waDgyQWZRUWxfVl8zNUF2WlZ2cEs3WllHWkFnd3lFZ3pQeTRuSk5DY2RCUGFmQTQ1ZUpzMnNGSTRkVkxUVk9PczVoZkZCLVpJbDM0Mi01V2UzcUZvWDFQNmJ5MEstOHVESktPeWRoNHlKWGhscnM0blRhazlRcXM5WllMbC1XREdIQXdEY2hrVlZUNA?oc=5",
       "indexed_at_utc": "2026-12-16T06:48:00+00:00",
+      "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Global coal and energy policy",
+      "topic_id": "coal_markets",
+      "type": "Coal markets",
+      "sector": "coal",
+      "sector_tags": [
+        "coal"
+      ],
+      "subsector": "mining",
+      "title": "50 workers trapped in Indian coal mine - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WQ1pPdHZwSm05cXlNaEFTSWxDazhhNGdhSEwxOHNMc2wwVlRVb1BRQXV0Y0lYX0QwLWxqRTVoeEtQQUJPRVJKZnpaMGZxNXNrZVR5dm9aYXhZTV9a?oc=5",
+      "indexed_at_utc": "2026-12-15T08:00:00+00:00",
       "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -158,7 +175,7 @@
   ],
   "sector_counts": {
     "oil_gas": 3,
-    "coal": 3,
+    "coal": 4,
     "nre": 3,
     "electricity": 0,
     "cross_cutting": 0
