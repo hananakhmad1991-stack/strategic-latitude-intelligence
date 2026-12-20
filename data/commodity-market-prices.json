@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-20T08:42:39.340093+00:00",
+  "checked_at_utc": "2026-12-20T15:12:26.924758+00:00",
   "status": "partial",
   "market_data_notice": "Futures are INDICATIVE public Yahoo quotes (may be delayed, market closed, or upstream unavailable). Not licensed live LME prices. IMF/FRED series are monthly averages, NOT intraday quotes.",
   "license_notice": "Market-data redistribution, especially for commercial products, may require provider licences. Obtain a licensed data API before promoting this as real-time trading-grade market data.",
@@ -101,7 +101,7 @@
         },
         {
           "observed_at_utc": "2026-12-18T05:00:00+00:00",
-          "value": 90.019997
+          "value": 87.800003
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -201,7 +201,7 @@
         },
         {
           "observed_at_utc": "2026-12-18T05:00:00+00:00",
-          "value": 81.25
+          "value": 80.690002
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -401,7 +401,7 @@
         },
         {
           "observed_at_utc": "2026-12-18T05:00:00+00:00",
-          "value": 5.383
+          "value": 5.45
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -601,7 +601,7 @@
         },
         {
           "observed_at_utc": "2026-12-18T05:00:00+00:00",
-          "value": 42.745998
+          "value": 43.139
         }
       ],
       "licensing_note": "For commercial real-time redistribution obtain a licensed market-data feed."
@@ -721,7 +721,8 @@
           "value": 15645.92286
         }
       ],
-      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution."
+      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution.",
+      "availability": "last_good_source_unavailable"
     },
     {
       "id": "copper_monthly",
@@ -1073,7 +1074,8 @@
           "value": 44150.91667
         }
       ],
-      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution."
+      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution.",
+      "availability": "last_good_source_unavailable"
     },
     {
       "id": "coal_australia",
@@ -1307,14 +1309,21 @@
           "value": 1013.63589
         }
       ],
-      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution."
+      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution.",
+      "availability": "last_good_source_unavailable"
     }
   ],
   "errors": {
-    "copper_monthly": "HTTPError: HTTP Error 403: Forbidden"
+    "nickel": "HTTPError: HTTP Error 403: Forbidden",
+    "copper_monthly": "HTTPError: HTTP Error 403: Forbidden",
+    "tin": "HTTPError: HTTP Error 403: Forbidden",
+    "palm_oil": "HTTPError: HTTP Error 403: Forbidden"
   },
   "fallback_ids": [
-    "copper_monthly"
+    "nickel",
+    "copper_monthly",
+    "tin",
+    "palm_oil"
   ],
   "official_indonesia_reference": [
     {
