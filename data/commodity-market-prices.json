@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-20T19:33:41.095246+00:00",
+  "checked_at_utc": "2026-12-20T22:47:27.676717+00:00",
   "status": "partial",
   "market_data_notice": "Futures are INDICATIVE public Yahoo quotes (may be delayed, market closed, or upstream unavailable). Not licensed live LME prices. IMF/FRED series are monthly averages, NOT intraday quotes.",
   "license_notice": "Market-data redistribution, especially for commercial products, may require provider licences. Obtain a licensed data API before promoting this as real-time trading-grade market data.",
@@ -721,8 +721,7 @@
           "value": 15645.92286
         }
       ],
-      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution.",
-      "availability": "last_good_source_unavailable"
+      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution."
     },
     {
       "id": "copper_monthly",
@@ -957,8 +956,7 @@
           "value": 3091.64381
         }
       ],
-      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution.",
-      "availability": "last_good_source_unavailable"
+      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution."
     },
     {
       "id": "tin",
@@ -1075,8 +1073,7 @@
           "value": 44150.91667
         }
       ],
-      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution.",
-      "availability": "last_good_source_unavailable"
+      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution."
     },
     {
       "id": "coal_australia",
@@ -1315,17 +1312,11 @@
     }
   ],
   "errors": {
-    "nickel": "HTTPError: HTTP Error 403: Forbidden",
     "copper_monthly": "HTTPError: HTTP Error 403: Forbidden",
-    "aluminium": "HTTPError: HTTP Error 403: Forbidden",
-    "tin": "HTTPError: HTTP Error 403: Forbidden",
     "palm_oil": "HTTPError: HTTP Error 403: Forbidden"
   },
   "fallback_ids": [
-    "nickel",
     "copper_monthly",
-    "aluminium",
-    "tin",
     "palm_oil"
   ],
   "official_indonesia_reference": [
