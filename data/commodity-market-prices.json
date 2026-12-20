@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-12-20T02:19:25.566808+00:00",
+  "checked_at_utc": "2026-12-20T08:42:39.340093+00:00",
   "status": "partial",
   "market_data_notice": "Futures are INDICATIVE public Yahoo quotes (may be delayed, market closed, or upstream unavailable). Not licensed live LME prices. IMF/FRED series are monthly averages, NOT intraday quotes.",
   "license_notice": "Market-data redistribution, especially for commercial products, may require provider licences. Obtain a licensed data API before promoting this as real-time trading-grade market data.",
@@ -12,9 +12,9 @@
       "sector": "energy",
       "tier": "indicative_futures",
       "value": 87.8,
-      "previous": 91.95,
-      "change": -4.15,
-      "change_percent": -4.5133,
+      "previous": 92.57,
+      "change": -4.77,
+      "change_percent": -5.1529,
       "unit": "USD/bbl",
       "observed_at_utc": "2026-12-18T21:59:30+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
@@ -23,10 +23,6 @@
       "market": "ICE Brent continuous",
       "refresh_class": "Indicative / may be delayed",
       "history": [
-        {
-          "observed_at_utc": "2026-11-19T05:00:00+00:00",
-          "value": 91.980003
-        },
         {
           "observed_at_utc": "2026-11-20T05:00:00+00:00",
           "value": 92.57
@@ -116,9 +112,9 @@
       "sector": "energy",
       "tier": "indicative_futures",
       "value": 80.69,
-      "previous": 83.26,
-      "change": -2.57,
-      "change_percent": -3.0867,
+      "previous": 83.98,
+      "change": -3.29,
+      "change_percent": -3.9176,
       "unit": "USD/bbl",
       "observed_at_utc": "2026-12-18T21:59:53+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
@@ -127,10 +123,6 @@
       "market": "NYMEX WTI continuous",
       "refresh_class": "Indicative / may be delayed",
       "history": [
-        {
-          "observed_at_utc": "2026-11-19T05:00:00+00:00",
-          "value": 83.209999
-        },
         {
           "observed_at_utc": "2026-11-20T05:00:00+00:00",
           "value": 83.980003
@@ -220,9 +212,9 @@
       "sector": "energy",
       "tier": "indicative_futures",
       "value": 3.571,
-      "previous": 3.372,
-      "change": 0.199,
-      "change_percent": 5.9015,
+      "previous": 3.411,
+      "change": 0.16,
+      "change_percent": 4.6907,
       "unit": "USD/MMBtu",
       "observed_at_utc": "2026-12-18T21:59:59+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
@@ -231,10 +223,6 @@
       "market": "NYMEX Henry Hub continuous",
       "refresh_class": "Indicative / may be delayed",
       "history": [
-        {
-          "observed_at_utc": "2026-11-19T05:00:00+00:00",
-          "value": 3.268
-        },
         {
           "observed_at_utc": "2026-11-20T05:00:00+00:00",
           "value": 3.411
@@ -324,9 +312,9 @@
       "sector": "minerals",
       "tier": "indicative_futures",
       "value": 5.45,
-      "previous": 5.66,
-      "change": -0.21,
-      "change_percent": -3.7102,
+      "previous": 5.477,
+      "change": -0.027,
+      "change_percent": -0.493,
       "unit": "USD/lb",
       "observed_at_utc": "2026-12-18T21:59:45+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
@@ -335,10 +323,6 @@
       "market": "COMEX HG; not LME copper",
       "refresh_class": "Indicative / may be delayed",
       "history": [
-        {
-          "observed_at_utc": "2026-11-19T05:00:00+00:00",
-          "value": 5.625
-        },
         {
           "observed_at_utc": "2026-11-20T05:00:00+00:00",
           "value": 5.477
@@ -428,9 +412,9 @@
       "sector": "minerals",
       "tier": "indicative_futures",
       "value": 3677.9,
-      "previous": 3741.9,
-      "change": -64.0,
-      "change_percent": -1.7104,
+      "previous": 3515.4,
+      "change": 162.5,
+      "change_percent": 4.6225,
       "unit": "USD/troy oz",
       "observed_at_utc": "2026-12-18T21:59:56+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
@@ -439,10 +423,6 @@
       "market": "COMEX GC",
       "refresh_class": "Indicative / may be delayed",
       "history": [
-        {
-          "observed_at_utc": "2026-11-19T05:00:00+00:00",
-          "value": 3685.5
-        },
         {
           "observed_at_utc": "2026-11-20T05:00:00+00:00",
           "value": 3515.399902
@@ -532,9 +512,9 @@
       "sector": "minerals",
       "tier": "indicative_futures",
       "value": 43.139,
-      "previous": 44.999,
-      "change": -1.86,
-      "change_percent": -4.1334,
+      "previous": 41.035,
+      "change": 2.104,
+      "change_percent": 5.1273,
       "unit": "USD/troy oz",
       "observed_at_utc": "2026-12-18T21:59:56+00:00",
       "source": "Yahoo Finance public chart endpoint (unofficial; unlicensed redistribution)",
@@ -543,10 +523,6 @@
       "market": "COMEX SI",
       "refresh_class": "Indicative / may be delayed",
       "history": [
-        {
-          "observed_at_utc": "2026-11-19T05:00:00+00:00",
-          "value": 44.318001
-        },
         {
           "observed_at_utc": "2026-11-20T05:00:00+00:00",
           "value": 41.035
@@ -862,7 +838,8 @@
           "value": 13108.5581
         }
       ],
-      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution."
+      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution.",
+      "availability": "last_good_source_unavailable"
     },
     {
       "id": "aluminium",
@@ -979,8 +956,7 @@
           "value": 3091.64381
         }
       ],
-      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution.",
-      "availability": "last_good_source_unavailable"
+      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution."
     },
     {
       "id": "tin",
@@ -1331,17 +1307,14 @@
           "value": 1013.63589
         }
       ],
-      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution.",
-      "availability": "last_good_source_unavailable"
+      "licensing_note": "IMF/FRED publisher terms apply; cite original series; verify before commercial redistribution."
     }
   ],
   "errors": {
-    "aluminium": "HTTPError: HTTP Error 403: Forbidden",
-    "palm_oil": "HTTPError: HTTP Error 403: Forbidden"
+    "copper_monthly": "HTTPError: HTTP Error 403: Forbidden"
   },
   "fallback_ids": [
-    "aluminium",
-    "palm_oil"
+    "copper_monthly"
   ],
   "official_indonesia_reference": [
     {
