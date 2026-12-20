@@ -1,7 +1,12 @@
 {
-  "checked_at_utc": "2026-12-20T05:22:11.622930+00:00",
-  "found": 37,
-  "errors": [],
+  "checked_at_utc": "2026-12-20T12:40:49.416979+00:00",
+  "found": 35,
+  "errors": [
+    {
+      "topic": "NRE · solar and wind",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "topic_counts": [
     {
       "topic": "Oil & Gas · upstream / SKK Migas",
@@ -18,10 +23,6 @@
     {
       "topic": "Coal · DMO, PLN & PLTU supply",
       "found": 0
-    },
-    {
-      "topic": "NRE · solar and wind",
-      "found": 3
     },
     {
       "topic": "NRE · geothermal and hydropower",
@@ -61,14 +62,14 @@
     },
     {
       "topic": "Floods and infrastructure disruption",
-      "found": 0
+      "found": 1
     }
   ],
   "sector_counts": {
     "oil_gas": 15,
     "coal": 3,
-    "nre": 12,
-    "electricity": 7,
+    "nre": 9,
+    "electricity": 8,
     "cross_cutting": 4
   }
 }
