@@ -1,19 +1,27 @@
 {
-  "checked_at_utc": "2026-12-19T06:51:12.922315+00:00",
+  "checked_at_utc": "2026-12-20T06:57:51.291545+00:00",
   "source": "FRED (EIA energy series), downloaded from public FRED graph CSV",
   "data": {
+    "brent": {
+      "value": 83.33,
+      "date": "2026-12-15",
+      "unit": "USD/bbl",
+      "series": "DCOILBRENTEU",
+      "label": "Brent spot",
+      "age_days": 5,
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+    },
     "wti": {
       "value": 77.73,
       "date": "2026-12-15",
       "unit": "USD/bbl",
       "series": "DCOILWTICO",
       "label": "WTI spot",
-      "age_days": 4,
+      "age_days": 5,
       "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO"
     }
   },
   "errors": {
-    "brent": "HTTPError: HTTP Error 403: Forbidden",
     "henry_hub": "HTTPError: HTTP Error 403: Forbidden"
   },
   "disclaimer": "Delayed historical observations, not real-time executable quotes; date is the observation date."
