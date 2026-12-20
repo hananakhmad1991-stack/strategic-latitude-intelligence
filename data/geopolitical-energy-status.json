@@ -1,16 +1,20 @@
 {
-  "checked_at_utc": "2026-12-20T00:56:15.246862+00:00",
-  "leads_found": 10,
+  "checked_at_utc": "2026-12-20T06:18:40.902201+00:00",
+  "leads_found": 7,
   "sector_counts": {
-    "oil_gas": 3,
+    "oil_gas": 2,
     "coal": 4,
-    "nre": 3,
+    "nre": 1,
     "electricity": 0,
     "cross_cutting": 0
   },
   "errors": [
     {
       "topic": "Hormuz and Gulf energy",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "Geothermal and renewable financing RSS",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
