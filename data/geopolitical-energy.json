@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-21T02:01:58.239665+00:00",
+  "checked_at_utc": "2026-12-21T08:52:04.364925+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
     {
@@ -20,53 +20,19 @@
       "status": "Unverified aggregated news lead"
     },
     {
-      "topic": "Global coal and energy policy",
-      "topic_id": "coal_markets",
-      "type": "Coal markets",
-      "sector": "coal",
+      "topic": "Global crude oil & OPEC supply",
+      "topic_id": "oil_supply",
+      "type": "Oil markets",
+      "sector": "oil_gas",
       "sector_tags": [
-        "coal"
+        "oil_gas"
       ],
       "subsector": "general",
-      "title": "War-driven LNG squeeze drives up Asian coal power even as China uses less - Reuters",
+      "title": "Oil prices up as Middle East attacks stoke supply uncertainty - Reuters",
       "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVE0tS2Y2OXJkWnJGUWRjaW1mclkzeWlSdXZvRTYxNDdzeWdHNlllNEU3a24waDgyQWZRUWxfVl8zNUF2WlZ2cEs3WllHWkFnd3lFZ3pQeTRuSk5DY2RCUGFmQTQ1ZUpzMnNGSTRkVkxUVk9PczVoZkZCLVpJbDM0Mi01V2UzcUZvWDFQNmJ5MEstOHVESktPeWRoNHlKWGhscnM0blRhazlRcXM5WllMbC1XREdIQXdEY2hrVlZUNA?oc=5",
-      "indexed_at_utc": "2026-12-16T06:48:00+00:00",
-      "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Global coal and energy policy",
-      "topic_id": "coal_markets",
-      "type": "Coal markets",
-      "sector": "coal",
-      "sector_tags": [
-        "coal"
-      ],
-      "subsector": "mining",
-      "title": "India coal mine rescue grows grimmer; mine safety concerns rise - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QcUV0eWNwT1lJTkZFdVRzUzlkbkJrZVl6QUlOYzF6eGtRZUM5RlJmUU4yRmJOd2JYLWxRT0ozZWF1dW9tWTlUOVZSLS04MG5ET1Y2aGlzR0lnQURU?oc=5",
-      "indexed_at_utc": "2026-12-17T16:24:47+00:00",
-      "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Coal exports and Asian import demand",
-      "topic_id": "coal_markets",
-      "type": "Coal trade",
-      "sector": "coal",
-      "sector_tags": [
-        "coal"
-      ],
-      "subsector": "general",
-      "title": "Asian Coal Hits Three-Year High as China Cold Snap Boosts Demand - Bloomberg",
-      "publisher": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV3FYOTdySVhsdGpobjhUMUxZaGllSzBoTlNwMUxNQ3hWYTVHSHQxdmZUOTIxU3ZoMEppNklmR0VKbVNwWHFLalRmcDVFcHBGVTRPaEV3MVVIaENrdW80eTgxb0tQblZBc3FHdlpMcTk0WHZsNTNxOEd2QUtkT2dva1k2WW9HR0REWC1mcUpIU0czNnB3eVVlNm1nUFRULW1HRzRjUE01d1p2NVFQNm9fbjFiWjcwQQ?oc=5",
-      "indexed_at_utc": "2026-12-16T02:06:00+00:00",
-      "impact_pathway": "Asian coal import shifts -> Indonesian exporter revenues, DMO opportunity cost and benchmark prices",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+      "indexed_at_utc": "2026-12-21T04:49:18+00:00",
+      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -140,8 +106,8 @@
     }
   ],
   "sector_counts": {
-    "oil_gas": 1,
-    "coal": 4,
+    "oil_gas": 2,
+    "coal": 1,
     "nre": 3,
     "electricity": 0,
     "cross_cutting": 0
@@ -149,7 +115,7 @@
   "sector_taxonomy_version": "2026-10-15",
   "errors": [
     {
-      "topic": "Hormuz and Gulf energy",
+      "topic": "Red Sea and Bab el-Mandeb",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
