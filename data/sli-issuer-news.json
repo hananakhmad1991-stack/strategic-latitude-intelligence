@@ -1,7 +1,7 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-21T10:25:19.194600Z",
-  "status": "ok",
+  "updated_at_utc": "2026-12-21T19:56:33.883289Z",
+  "status": "partial",
   "covered_tickers": [
     "MEDC",
     "PGAS",
@@ -36,11 +36,110 @@
     "INTP",
     "INKP"
   ],
-  "scanned_feeds": 32,
+  "scanned_feeds": 31,
   "requested_feeds": 32,
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_7e740d4ff7784ecc16b07b",
+      "title": "Semen Indonesia Siapkan Buyback Saham Rp250 Miliar - Lensa Hukum",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR085cm1UQk40Ui1ETURMVWYwUzNrSEo1MlFFVjBMWlBaQlRDQ0t2MElvd1Ixb2dKNFM2VkJ0bms0eGtwNy1KOXN2M09Mbk9JTTJGXzV3NGNxYThaUGR4WjNXa25ZcFp2ZW9lT3lMVHk5UjRRZENzek9FeVVyZnV6TGhOd3lVVHVNVFREMXN3Yw?oc=5",
+      "publisher": "Lensa Hukum",
+      "published_at_utc": "2026-12-21T17:22:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMGR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_96b8e2a623a60039325545",
+      "title": "TLKM Divestasi 70% Saham Collega ke Vela Indonesia Senilai Rp304,9 Miliar - Berita Moneter",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHJTU0RWeTlpZHhEcEhkRnRNRHFUcVluN05hajRrWTRxUlJrZGJSZl9GM3QyeW9qUFNJRDJaR01BenN1Qy1HeXhaWDFBd1ZxR04yZlZWWFpJWXVEOU92YnRSZVh0c293ZnVKSFZseVk1SjlFTjBfdDhYOW1TNmdBSzJvS2FibF9LZWUyZmN4SG92RW9ZYlJLSDRRcVRvT1k?oc=5",
+      "publisher": "Berita Moneter",
+      "published_at_utc": "2026-12-21T14:16:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "TLKM"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_fa9b60a307428fdc3cc3d1",
+      "title": "Saham ADRO AADI INDF dan ICBP Tawarkan Valuasi Rendah - Limapagi",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvOHFkdU9DQ1h0U2w5SXBmcU9CMEZibGVKWElqdXU2OENkRDdyNE5wM1g5WEo4ODUydW5YQWVES2l5MnJyYTByOWxHRXNOcDk2UXo5WmdNcHhCSHEwOU5vMA?oc=5",
+      "publisher": "Limapagi",
+      "published_at_utc": "2026-12-21T14:10:01Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "AADI",
+        "ADRO",
+        "ICBP",
+        "INDF"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_ff4bca84b761b19ce69026",
+      "title": "Net Sell Berlanjut Rp 238,13 Miliar, Saham GEMS hingga BREN Diobral - InvestorTrust",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT05iejdlMkRVWXZ5RGNPN05PX3lMSDFwQnU1cTlDTjFMM1ZPandvMzgzR0x3NjZRZFlldElMeGFOV3A3eVdpMTJObUxBQWVnT2kwaUxNSmo0Sm42MDVsbHBGbjI4cEJFeHFqc2dpNDJnbE1KUTRqdldId3lCdGgtVFlvQ1pMbmI1dzdkbG05aUZHZmZiLUVjZWxSZHZZLVl6YjRidF9YVFE?oc=5",
+      "publisher": "InvestorTrust",
+      "published_at_utc": "2026-12-21T11:01:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "BREN"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_ac62c4aa303394dd893f72",
+      "title": "United Tractors (UNTR) Ambil Alih Piutang Acset (ACST) Senilai Rp 1,21 Triliun - kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVRscFhLYjhyT1FYbXluVnlrSG8tX0VubVdZM0hxby03cHhtNTlZQmNmd2NYMC1WX1p0X1hCajA0eUNWckRtalJzTEEySURjc1I5WEVpOTRQNEdqNFl4cVhpQURTdXRfUklOdmdlQ3lLVE1jUTBvS3gtMktmSlMxTVJZT0ZZYmt0a2JHY2RQZ2taX3lOSGloVDNDMHphbHBBWXJPX2FqLTlGYUFmcVHSAaYBQVVfeXFMTnlLX2VXV1ZFMFl3OG1NODBXck9MeW9YTUFEWVlZN3ZHN3Z1bnpObTlSTDV4eHkzVDFyYzNmNHk3RkJsR3BibTJPWENaZUlWblBxMy1rZzgtWUp3QnA2SWRlTGxTRjlDa3BRYlpMdko4QmZodGRzN0taelhCam5ENVVZTlNWV2ppa0hRLU9wWF92ZlBDMmFBMUYxaE9YVkhfMkVCOG1tZw?oc=5",
+      "publisher": "kontan.co.id",
+      "published_at_utc": "2026-12-21T10:33:40Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "UNTR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_f863f469efae1e5b7c19e7",
+      "title": "IHSG Ditutup Menguat ke 5.191, Saham BREN, PANI, dan KOTA jadi Top Gainers - Infobanknews",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0EyeG9TN0JRekFISjl3SFB5aXpibzQ2N004WlNubTdwZjJLa0Vqd1Ztek12TjZEUkwteU9JRlAxekMwVVRHYUZIVTRENExFWjRzb0c0a25HUFBHZU15eGhoOUE4YUJZZGtRMDZEYnpueEM0RUd3bFZEbVZSNGtoYW1maDlvVG9jMkJLY0JLWVROelhzN3RtYTV6aVY?oc=5",
+      "publisher": "Infobanknews",
+      "published_at_utc": "2026-12-21T09:45:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "BREN"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_6bd70f76fb56220f93c43e",
       "title": "Indeks Bisnis-27 Ditutup Menguat, Saham UNTR dan AMRT Kompak Melonjak - Bisnis.com - Market",
@@ -380,6 +479,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_0915d669129e418f17c2a9",
+      "title": "Fokus Bisnis Inti, SMGR Divestasi Saham SMOR Rp3,52 Miliar - FORTUNE Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRjNsbW1mVlNKMmVTZ1lrd3B1VGtOVUZDX1l0Z1ppMHBiWVNxTGZVa3NValBXYzlvWDRfN1UwRWFBS00tb0FzRFdGQzNxZmlTZVozM3ZfZzM5VmdOWk1ZYk5Pelo3S2VXbm9mWlpSSDBiVzVCNUFuTEIyRmJxM3R2ampYRFpQNFUtS0gwX1JkcHFHYllqTlQ5LVF4bHdxOGY2OFBsc1Ixc2NCc19IRUtFazJRQTNaVDhGWmp1ZFRUTnpRWXZENkHSAcsBQVVfeXFMTjQyRlRmTDM3T01FQm5PdGR6T2NTUXFKeW9IVUZuMlRpNldna2RWQ2ZUTWs0Q25PTERLODJiTmp4Nk9obzVYSEtkOTFYcTE4ZzZSM1ZQdWVnOWR4RlhZX0dZcXRpSkhOQkxqbmw5b1pFRFg1amxzaDFMY09IZS1iV21qRWRVSG9XQnVhbXhmY1FsRURya1hjTFpjeVE1MjQtMUw3dndpbnhYYUJrcVgtemhvT2ZsaVVsYlpqTXZsbUdiMFd4Rk4zbW0tN2c?oc=5",
+      "publisher": "FORTUNE Indonesia",
+      "published_at_utc": "2026-12-21T01:42:06Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMGR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_291ca1e797da0a73c8f27c",
       "title": "IHSG Lanjut Menguat, Serap Saham BBCA, TLKM, dan BMRI - Emitennews.com",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVG1VOU5nTEMtTFhYdzVzYXNKUHdROHZJVDJyRGI0ZlJGNmhGcjRrd1VUVndWVVFFUnBTSm5rWVRyQXJWX0V6Q0dZeFd2VFpHVmo2el9kdFIzaUtjRWZmZ2MtVW1UNVIyYnFLRW82WW95X0RsSXNkVWl2LXpkTlk5LXQ3WXZfVzRGYWc?oc=5",
@@ -438,6 +553,22 @@
         "SMGR"
       ],
       "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_04b5dc0fd1d73d0bb2ad0a",
+      "title": "Volume Transaksi Paling Banyak, Saham GOTO Mentas dari Harga Bottom - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sSkpxV0hjZjJSV2M1ZjF2MGktQThNWm9Rei1PREVhejY2Q25zNlhyb2dwUk9nd0lBM2tUS3Z6b19FUXRYNTZnSmdDaVFrMjlrTnlPUlRCQlBZdWUtc2tBSjhDVGhLUQ?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2026-12-21T00:45:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "GOTO"
+      ],
+      "sector": "technology",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -943,6 +1074,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_21300a4400b1502ea38cdb",
+      "title": "Saham LQ45 17 Desember 2026: MBMA Melesat 4,74%, AMMN Menguat, SMGR PBV 0,22x - Inforiau",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRE9wczlEM3JCVElvREd4QzB1cVROa1otd2Y5MGc0czJnQmdIeW9xN1FyQkYzZkFlQ2ZnWTBQTEprQU0wSU93US12RlhCZHFVakxzR3p1OGpOQzF2UWZudXZhOWlKdEp2TU1nalZzbVlBVmgyTU1ja2Y1bXdLUlZtN1EySWx1dEJJNHE0TWlrUzFnY1lSWGJUbkF3dU1PM0JOdUtV?oc=5",
+      "publisher": "Inforiau",
+      "published_at_utc": "2026-12-18T05:52:02Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMGR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_55b373c66481d1b4324863",
       "title": "IHSG Melonjak 2,1% ke 5.167,4 di Sesi Pertama, BBCA, GOTO, EMTK Jadi Top Gainers LQ45 - kontan.co.id",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcHk1VVBjd1FfZm53bHJJSS1WRjV5Um1iSjg3SGpMWlhjR0RIXzlWczJINEV2Tk4yRGxuZFUxd3NVUnNBeVp2Qjlid1JHSHNCbjFzY3RUSU5yT0pMMzN6eHlmN0loRnNLb3RVM0tjV0NDSzVqXzJ4SENXZWRqRWMwMnpjNlVDbWNJc1dxZ0tGVERIRzRfNkt2dzdRUGRpekd6UDZvMmo3MG11UHo3SFR6dmNYcHbSAawBQVVfeXFMT01hZWlNX1VMamYtR01TYlcxZVZVLTZrVWd3VnJmYURiSDh2M3ZvQ3JCS1BlaDdidG5reHpYZmdvZjBlSHFpQTg5NjBoVU5iUS1UcUx6U1NGQV9PbzVkWlMzM3NCQUNRN2ttcno1T0VIMmoyY0VxU3dEWWZXTE1IM0Y1TmJMd3lqSDJQRHl0b3JuZF9ieXFHdmVmQi1vSlBUTEM0eW0tTmRaT1M1WQ?oc=5",
@@ -1261,6 +1408,38 @@
         "MDKA"
       ],
       "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_05cd2275178f005365d56f",
+      "title": "Rekomendasi Teknikal Saham SMGR, ITMG, MBMA Jadi Panduan Trader di Perdagangan Jumat (18/12) - Inforiau",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzZnUU5tT0lnTjQ2ajNxcXc5ajJPVU1ZY2dVTDFDYkt4Nkp2NGlGdXFLajhIeGhweG5ZcFROZklYVTk4QTFUNnVuUzBjVzZZV0doa3R6MU03a1ZjYmhNNzRzcWwwSTdncjZQQmhreHd0U3ptMW1fbUotOE95bERIanRXWC0zNmFZaVFLMnd3b3U1Zk5NNTdleTAxZHVqZ19HdVdsVlM4eEFKaC1iOXBOTTNJZlpYaktXTnc?oc=5",
+      "publisher": "Inforiau",
+      "published_at_utc": "2026-12-17T18:21:38Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMGR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_e639c2570e3d68769ebcb3",
+      "title": "IHSG Melemah 0,29 Persen, SMGR dan ITMG Jadi Sorotan - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nYTFvU3hzSDlIRXNGNzVJRHlHeC04VFhXbDFHOXhRdFphV3ZUbHlRVkpIZVlWWWxlbHl2WHQ3aFFaaVJCX1lncWlOeG5aSHVfeXZKR0ZNVERwYk1LeXVWdVluQQ?oc=5",
+      "publisher": "Demokratis.co.id",
+      "published_at_utc": "2026-12-17T12:17:22Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMGR"
+      ],
+      "sector": "manufacturing",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -3743,6 +3922,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_e062a83132ec33e2e208a7",
+      "title": "Harga Emas Antam (ANTM) Logam Mulia Senin Stagnan, Emas Dunia (XAUUSD) Pagi Ini Diperdagangkan di Zona Merah - Sinar Harapan - Sinar Harapan",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSUYwWjA0QTE3UUd5clZtTGxxT2liWktnNXZub0k3LUx1QWl3M29YbWZwWldrb2hORVBWRVdUSHkyc0Q1c3BCNDdOakJvaFlXa0dGRjloYnBjcExxX05SSXRaemRIUUhJSk5pcTgtWTRyaEdvUGthdDlUQXJoTDh6dmI3UGxNamlWc0ZxaEtibFJPdV9UNEJZOVdwMWVjX29KaUVtQm5oTE1UMURzZ1RiZl9YVmt0dWowOVdDcjhqUU5VaTRMNXc2SEpGVU0ySy1TZ0RIR292S0NHaS10ZVNMTllGNXZld9IB6wFBVV95cUxNZ1ZQb3J1SEtEb3hKTWlabEVpRk1OUWMzYkpRM3IyUG9HVktrQm5zWkdYTUZtUlR2T0JNTTg2SnJCRzBrZXVRV3RvZkdVcERFRXpDOTBpaEs3QW5jTnJzOXBrclFCTERyamh2RTNjUkw2TWhSRXlCUG4wb3RxUnd6YlVhb3FtaHkyc0VrQVR6LUhIdUluVG9GckRSSkpWa3JybHRFTHhqcnFGcXB5M0RJZXdLdWNmbldQY0R6VFdQOFR6Tmw1d1NYX1plMi11Y2VVekh2Z2s3SW1pWFk1T0VZUUJqN1pKTnNBSE8w?oc=5",
+      "publisher": "Sinar Harapan",
+      "published_at_utc": "2026-12-14T01:54:25Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ANTM"
+      ],
+      "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_ec62a13f3d9afea197e0ee",
       "title": "IHSG Turun, Efek Likuiditas Tipis! Potensi BDMN & BREN, Momentum TEBE Menghilang - Maybank Trade ID",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU3doT2ZkTy1pa09fcHVoeHQtT0Q5YWdraTVkOU5NOHhXWXVmYVdnLUs2ZGJlaGwyZTRvbGhzbTR5RzlvTGNiMnVHRWM2Mkpjdl9RTC1UUHZUSE5jV3RiaWhEWWdteV80SzNYdVYzNHNzdHpSdHlnaFNBTE1XRlo0VGlkcXBDTzV0QW8tbFJtNVBDNk9IS2tCQ3hVY2QxUDBsQXN0Qm54d0RJeTlJYkhSc2F1TDZVUQ?oc=5",
@@ -4062,38 +4257,6 @@
         "MDKA"
       ],
       "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_6d9d8b567d50cd6aac9602",
-      "title": "Harga Emas Dunia Anjlok dan Tekan Saham ANTM serta ARCI - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1elBvZkN2dUtFRE1XV1VuVTcyR2Y4bnlBVnRISHJxSVB5MkRFZU02STFFZDFJR082bi1jNGhyVEZWUWRxX2lSYzVfRmZKT1dHMl9Z?oc=5",
-      "publisher": "شبكة تواصل الإخبارية",
-      "published_at_utc": "2026-12-13T17:06:41Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ANTM"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_fbf80561a5016a53aee6de",
-      "title": "Hadapi Investigasi SEC, Telkom (TLKM) Rekrut Ahli Akuntansi hingga Perkuat Pengawasan - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ0llemtJX0lsaHExRDh4VmNZMVMtaklVdTRJWExZN2ttVG5VOWZ2XzVEVzFoR2dhd1BnSnN2TnVDbDNkM2xQMGlGNER5QlJmM0oyRkNyS3Y4cWFBWEZUS3J0SFBVNllsVGhLQWZUMEYtMUl6YW9JU2dicVV2NUt2bVAxdFl5ZjJMdVdKZG85WHpjWlR4SExvVWtZc0xHNDRacjdJZVBZWGc5RDN2czN1XzliWlBaRVFaQ3fSAbIBQVVfeXFMT3FCYUJkOTlfQXYtZllQc1FBaHZEdEduU256Sm5TbnNmNDg2NmhZMjhUSElYdHl0NUxLZVAzalhRNFFVZ0JmUHRWMUhudzMySVhlWUhubmlUZHdHV2xTbFlzRzhtSE5PbnZvcUkwRHB1Q0lSalRmWlJ6b01vVlVyNC10UFZBZXFtSXVIRThodVZYUUdWQXVMTUl6TEJzSXNyeUt2dUdRQkM4YUN4X2IwX2F4UQ?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-13T11:22:17Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "TLKM"
-      ],
-      "sector": "technology",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
