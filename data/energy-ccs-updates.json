@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-21T16:15:53.042182+00:00",
+  "checked_at_utc": "2026-12-22T01:00:52.540334+00:00",
   "updates": [
     {
       "track": "Abadi Masela",
@@ -74,18 +74,6 @@
       "project_stage_not_confirmed": true
     },
     {
-      "track": "National CCS regulation",
-      "title": "Mengubah Tumpukan Draf Regulasi Menjadi Jejak Karya, Cerita di Balik \"Tamasya ke Perpus\" Ditjen Migas - Ditjen Migas ESDM",
-      "publisher": "Ditjen Migas ESDM",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY0JUdWV0Y2V6QWQ5dGE3UWs0Uy1PeS1SQTFuWkN6aUhnSnJaNmlJbjJBdUYyUzJ2MzB6WkVxRDBucFE0aVhYWmF2MWRfZFpqZFh3S2hpNlJkdHRjMWpXcXZONUdCbmYzN1U1cEZjX1JFSC1Kd2oxN0VfSUxua3Z5ajFoTDl3OGxsMENTem1TeWtLUmo0bWhfWWtZbnF4RWVULWJkU2ZhZmZPWjA0VnpzaEpkcVo5UVBqbWVFWENqZVEyUTNmblNJ?oc=5",
-      "published_at_utc": "2026-12-01T08:00:00+00:00",
-      "status": "Unverified source lead",
-      "requires_review": true,
-      "investment_not_confirmed": true,
-      "injected_tonnes_not_confirmed": true,
-      "project_stage_not_confirmed": true
-    },
-    {
       "track": "Tangguh UCC",
       "title": "Lima PSN Hulu Migas Berpeluang Sumbang 36% Produksi Gas dan 12% Produksi Minyak 2030 - kontan.co.id",
       "publisher": "kontan.co.id",
@@ -134,7 +122,12 @@
       "project_stage_not_confirmed": true
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "track": "Gundih",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
   "stale_previous_results": false,
   "disclaimer": "Discovery is automatic, but CCS/CCUS FID, operational status, measured tonnes injected, commercial storage and booked investment are NOT automatically inferred from headlines. Original dated company and regulator evidence is required for changing verified project baselines."
 }
