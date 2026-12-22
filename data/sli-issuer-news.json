@@ -1,7 +1,7 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-22T16:40:59.617707Z",
-  "status": "partial",
+  "updated_at_utc": "2026-12-22T21:54:33.434414Z",
+  "status": "ok",
   "covered_tickers": [
     "MEDC",
     "PGAS",
@@ -36,11 +36,27 @@
     "INTP",
     "INKP"
   ],
-  "scanned_feeds": 26,
+  "scanned_feeds": 32,
   "requested_feeds": 32,
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_011321386add2715329f7b",
+      "title": "Saham HSC 22 Desember 2026: Kapitalisasi Naik 0,13% Ditopang BREN - kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX0JZSEtaZHRVVjFZWTM0cnVOal9razhjdHdmc1owYVBPYmg3RE1WMGpxT3BKQ3I4SUV1T3lMbGNwZF9NTVJ0QlZsM1hxdmY1aHUyZXMyS3Q2LTN2RnItaGZDRnBYZWFMUXBkclZVS2JDdXNUMXNKYWNabjdWZW9LN2ZEUWpnelpSRDVZNlVUT0lhSjdqTUZLV3hlbmlhYzjSAZcBQVVfeXFMTnFQQko1LXduLXYtcFhWbXlVeXJNMzNhQlphWGt5QS03eElxWEJ6SUZQNmNZX09wMFVsT19RX0pyeWlFSWttamlHS0NEc0lCZDc1OV81dTlwY1gyY1l4Rno2U0RYM0VKV1BLTGIxS2VTUTR1aHJYanVIQU00LWx1NTJnR2dHOUYzMkx5T0FySEtvV2RwZDc2cw?oc=5",
+      "publisher": "kontan.co.id",
+      "published_at_utc": "2026-12-22T21:04:34Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "BREN"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_48ba67607f3dc87dcb0e16",
       "title": "Kinerja Menguat dan Valuasi Menarik, Simak Rekomendasi Saham PTBA - TradingView",
@@ -129,6 +145,7 @@
       "published_at_utc": "2026-12-22T10:01:00Z",
       "date_type": "rss_pubdate",
       "tickers": [
+        "ISAT",
         "TLKM"
       ],
       "sector": "technology",
@@ -1273,6 +1290,22 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcWtiMDNGNlNTaHRXRGJpbm1ia0xKQXVfS3dlMFJnOE9oNkRBUmtLNGhfc2tuS0hrbmQzdEFzbnBfWGlNZHVyWUJiSkludHZfb1AteDJ3Q2dnUkdya0pIbEpydjdTSEZKanZhU256cnRZdUxseG9ZRHJUN2tjR1l0emxTRlNiY1p1c2UyQzNKLU9oeExuejBVVFBrQ0xhQUZyMWhpcHQ1cG5TSTdoOXZpWTNJS2dzbFhv?oc=5",
       "publisher": "KabarBursa.com",
       "published_at_utc": "2026-12-20T13:52:30Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "GIAA"
+      ],
+      "sector": "transport",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_14dc6bbaf29c37527375df",
+      "title": "Sophia Wattimena Masuk Direksi Garuda Indonesia (GIAA), Ini Susunan Pengurus Terbaru - IDX Channel",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMlJfemNtSEQ2TDNfV3V2bjdwZ19vYnRiY0hZeXlod2h6VEFGR1JLeEQwd0FFVEVORDM0NjM3S1ZBOU9qVDJLT3BEWmNVTWZLcm9QdUFTeHJVZndCVXAyM0VBazQwRVFNSE9BSTA1bHhkTmhPa3c3dWtCQ256MlVNQVFXTkZNZ3RDWGNodWxsazZYSnlETDR6d2ZBQ1IwejI2TFJlWTBKdDZOaHdWRGt5ZVIwTnhfQWJhamc?oc=5",
+      "publisher": "IDX Channel",
+      "published_at_utc": "2026-12-20T12:51:47Z",
       "date_type": "rss_pubdate",
       "tickers": [
         "GIAA"
@@ -3959,38 +3992,6 @@
         "INDF"
       ],
       "sector": "food",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_269f90ef7aa06dfeebf081",
-      "title": "Saham LQ45 dengan PER Terendah Tertinggi (14 Desember 2026), JPFA Menguat 1,50% - KONTAN",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZl9BakNtN0hLQ1E2SFBxaHZfcFdVd1hQaWg4am1Tbl9PSzJmMzhJLVR6OFFSX3N2Q25DdXdRMF80NkxtWFpCbVdRS193RlhZcU91UVlYNDVjc0t0TjZaSDZwVVRhVEJBYThjN29fVmFCOGh6c0VGQlp4Q1JpbEhfbjNIZTJGaTBTdE05RERtSXhLZzNNc1ZIa2swWS1CcjZONnVUaEFjeGJjU2hj?oc=5",
-      "publisher": "KONTAN",
-      "published_at_utc": "2026-12-14T21:48:38Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "JPFA"
-      ],
-      "sector": "food",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_86267f21742a0de844fd4c",
-      "title": "Kevin & Melisa Alihkan 4,36 Miliar Saham GOTO - Bisnis Indonesia e-Paper",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTjV5UEJnNkRNSy12cndTWGhMT3dXbjd0ZjNYZ0hhdGhCZ2N3RGNlbEEyUzZxVjEtM2JCQzBaNVNUSldHT183WTFpcHFmT3FpY2h4azF4bEN3VGxWNGZQQXJ0bEpzVWpjYWtiWmVUX3hLd0xmWjdwUF96ZGVyZkxnRF9kOGRiaUNDd0NfWXdTQUVPTEZiMlJySlhPT19jdGVodGNVdm13?oc=5",
-      "publisher": "Bisnis Indonesia e-Paper",
-      "published_at_utc": "2026-12-14T19:00:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO"
-      ],
-      "sector": "technology",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
