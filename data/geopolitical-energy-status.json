@@ -1,71 +1,19 @@
 {
-  "checked_at_utc": "2026-12-21T18:56:13.398100+00:00",
-  "leads_found": 0,
+  "checked_at_utc": "2026-12-22T01:24:02.052043+00:00",
+  "leads_found": 9,
   "sector_counts": {
-    "oil_gas": 0,
-    "coal": 0,
-    "nre": 0,
+    "oil_gas": 4,
+    "coal": 2,
+    "nre": 3,
     "electricity": 0,
     "cross_cutting": 0
   },
   "errors": [
     {
-      "topic": "Red Sea and Bab el-Mandeb",
+      "topic": "Hormuz and Gulf energy",
       "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Hormuz and Gulf energy RSS",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "topic": "Red Sea and Bab el-Mandeb RSS",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "topic": "Middle East energy infrastructure RSS",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "topic": "Russia and energy sanctions RSS",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "topic": "Asian LNG and gas RSS",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "topic": "Global coal and energy policy RSS",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "topic": "Global crude oil & OPEC supply RSS",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "topic": "Coal exports and Asian import demand RSS",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "topic": "Indonesian coal in global trade RSS",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "topic": "Global solar PV and wind supply chains RSS",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "topic": "Battery storage and clean-energy grids RSS",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "topic": "Geothermal and renewable financing RSS",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Biofuels and international mandates RSS",
-      "error": "HTTP Error 503: Service Unavailable"
     }
   ],
-  "status": "no_verified_leads_or_source_unavailable",
+  "status": "published",
   "note": "A successful workflow does not mean news leads were available. Review source errors."
 }
