@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-22T08:52:41.748714+00:00",
+  "checked_at_utc": "2026-12-22T16:44:52.575467+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
     {
@@ -20,23 +20,6 @@
       "status": "Unverified aggregated news lead"
     },
     {
-      "topic": "Hormuz and Gulf energy",
-      "topic_id": "oil_shipping",
-      "type": "Maritime chokepoint",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "gas_lng",
-      "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027 - CNBC",
-      "publisher": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmxUN3JOSnhVekFjWWdYUXJyYnNSaE1vQlFHaW92TFgwSVVZbFhqRktiZEZ3dnJTNEg2M1o2azREcjFYVHpFZlhuckR2SG1USVA4SkN0RE9ZM3NGT0JYZUhPaGpJbTR5RTU0eHNZNDhSRGc5ZUtvbXZXSDFBZHNmUDdkU25zRHFVeERWNTYyYTV4Q3N5NVlIWU5ZUERpTDVIMS1JVE1R?oc=5",
-      "indexed_at_utc": "2026-12-20T12:33:47+00:00",
-      "impact_pathway": "Potential shipping disruption -> freight/insurance -> Indonesian fuel import costs",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
       "topic": "Middle East energy infrastructure",
       "topic_id": "oil_supply",
       "type": "Infrastructure",
@@ -48,7 +31,7 @@
       "title": "Saudi crude oil exports hit eight-month high in October, data shows - Reuters",
       "publisher": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSm1mWHF5WVVDSkJoWC0xQ2JweWM2dUlHZnF4X1dQSWdMdHg2bzQ3aXgxX0F5ck9RREt1LTVDTkx2QldnQXdSdV9aV2g4XzVxU2J5aVNRVDlYWS1zUGFlZm9fUGtNTnlnOTF0WWhFRjhSb0JRY05DYVpiYTJWTGF2NnM3Qm5rajY5elNMcC1OR2tBUThYNkQ2dnR4R3otbk5ULVYxcUVJSGgzdkdCSWFiZVVpak5odw?oc=5",
-      "indexed_at_utc": "2026-12-22T05:35:18+00:00",
+      "indexed_at_utc": "2026-12-21T15:09:00+00:00",
       "impact_pathway": "Verified production/export outage -> supply balances -> global crude and ICP exposure",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -88,6 +71,23 @@
       "status": "Unverified aggregated news lead"
     },
     {
+      "topic": "Global coal and energy policy",
+      "topic_id": "coal_markets",
+      "type": "Coal markets",
+      "sector": "coal",
+      "sector_tags": [
+        "coal"
+      ],
+      "subsector": "general",
+      "title": "Indonesias Danantara unit to vet coal, palm oil exports from 2027 - ANTARA News",
+      "publisher": "ANTARA News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUprYWhaTHRmVVV3enl1WVpqMUxubVlsUmtSc3NaNkNtd2swVG1ONXdTZ2t3MjRVTE81M2h1SE1keXh2d3Q4OGI5ZThqcXRBeHpFUktpYnJVRXotYnVoaXpZN3NTU0x4S0JZZzlfZHY0alVPNWZGTnZnNEFOY041MlozLXVydG9NYVBtaWtSbHVjeHc5OEN0d3NlWXg4Mk55bEhBNU82WmkzUdIBqgFBVV95cUxPLUprYWhaTHRmVVV3enl1WVpqMUxubVlsUmtSc3NaNkNtd2swVG1ONXdTZ2t3MjRVTE81M2h1SE1keXh2d3Q4OGI5ZThqcXRBeHpFUktpYnJVRXotYnVoaXpZN3NTU0x4S0JZZzlfZHY0alVPNWZGTnZnNEFOY041MlozLXVydG9NYVBtaWtSbHVjeHc5OEN0d3NlWXg4Mk55bEhBNU82WmkzUQ?oc=5",
+      "indexed_at_utc": "2026-12-22T12:31:10+00:00",
+      "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
       "topic": "Global crude oil & OPEC supply",
       "topic_id": "oil_supply",
       "type": "Oil markets",
@@ -96,10 +96,10 @@
         "oil_gas"
       ],
       "subsector": "general",
-      "title": "Oil prices little changed as rising supply in Middle East offsets shipping risks - Reuters",
+      "title": "Oil prices jump 3% on escalating Middle East attacks - Reuters",
       "publisher": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-      "indexed_at_utc": "2026-12-22T07:34:14+00:00",
+      "indexed_at_utc": "2026-12-22T14:43:54+00:00",
       "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -122,19 +122,19 @@
       "status": "Unverified aggregated news lead"
     },
     {
-      "topic": "Battery storage and clean-energy grids",
-      "topic_id": "nre_grid_storage",
-      "type": "Renewable grid",
+      "topic": "Geothermal and renewable financing",
+      "topic_id": "nre_geothermal",
+      "type": "NRE investment",
       "sector": "nre",
       "sector_tags": [
         "nre"
       ],
-      "subsector": "storage_grid",
-      "title": "COMMENTARY: Charting the US battery storage build-out - Reuters",
+      "subsector": "hydro_geothermal",
+      "title": "Trump administration backs Fervo geothermal project with $4.8 billion loan - Reuters",
       "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVFFvZjk3cEhfTkJWVHBGVElmczJINWhGTlpkc0JFTkRZRE9JVF9aXzRSdXpiVDgxOXBfaGY1TWRHVGNRZ2hyREtfTXcxd0h1X21hQWtPUS1hRGtOanFOWmRfOEVDYm5SZDk5RDBycW52QUltMEhoYXJjcFZjVVhsLXNyRXFZR3ZHbDVzQVh1MVZMaDNWZkpHYWpRdjNxNENBRExMOE91X0VYUQ?oc=5",
-      "indexed_at_utc": "2026-12-15T14:03:09+00:00",
-      "impact_pathway": "Battery and grid procurement policy -> Indonesia renewable integration and investment costs",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbUhwZnhRMzVnX256VUVGenJ4d2tINGJZLXhaUGhETGRSV0pEUnNxZU1ONGJKVnpzSVFIb1BYRTJMZl9XU2c1UG13dXV0VE1xU2lZdU1JYmlqTjIyV3NwQnF1TFppZllZVnRfYnY0bFdIR0VfTjRUd0ltYmthQkJxY2JrRThsU3BIZzNRblY4RlJ1U0dFbDhtQmtCcTBnTVM2VDlSdmpqTFJCNFJQVUlUc2xMa2l0Zw?oc=5",
+      "indexed_at_utc": "2026-12-16T14:46:00+00:00",
+      "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -154,36 +154,19 @@
       "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Geothermal and renewable financing",
-      "topic_id": "nre_geothermal",
-      "type": "NRE investment",
-      "sector": "nre",
-      "sector_tags": [
-        "nre"
-      ],
-      "subsector": "general",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots - BBC",
-      "publisher": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WT2dXY3lZOG9OVHhpem9ZLXdoWG5ucTE4MWlsUmdYdmM1V0J4ZWVLWkZiX1RyWmI1NHZ0NS0wYmhORkNqeGtUeTVGMVNOS0x1bk9pTTU5X3ZQOWM?oc=5",
-      "indexed_at_utc": "2026-12-21T23:06:49+00:00",
-      "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
     }
   ],
   "sector_counts": {
-    "oil_gas": 5,
-    "coal": 2,
-    "nre": 3,
+    "oil_gas": 4,
+    "coal": 3,
+    "nre": 2,
     "electricity": 0,
     "cross_cutting": 0
   },
   "sector_taxonomy_version": "2026-10-15",
   "errors": [
     {
-      "topic": "Hormuz and Gulf energy",
+      "topic": "Red Sea and Bab el-Mandeb",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
