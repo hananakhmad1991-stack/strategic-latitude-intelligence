@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-23T16:32:47.659941Z",
+  "updated_at_utc": "2026-12-23T21:32:46.340714Z",
   "status": "ok",
   "covered_tickers": [
     "MEDC",
@@ -41,6 +41,22 @@
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_0c30c1a049188d9d43bfab",
+      "title": "Daftar Saham LQ45 PER Terendah & Tertinggi (23 Desember 2026), GOTO Naik 4,17% - kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRWowRWJWdmhIdXlUc1J6TWdJdDBWb1hhZ1JDUjdNaGxkVnFuMlhDWmp2SXdMWEk1TWdGNEFrZkJhc2FMTUpXZlhVSVo0MlNDS3drRWx4VkZ4U1hMbS1QWFhyN3dHS2JvbjladFp3RzI0Mnh2LXh3VFQ4ckl6SVhXLWFUWGh2YTZOTHd3cF9CUnlYVmZrWGtoR1dpam42RjQ4LXdaWkZIenNaT1nSAaMBQVVfeXFMTlZxSDlCcnowYnVuTzdVSnFJVHgtdnpIbzJ2YXo4T2xkbnBNVmdoWFpoWVM4Z0REUXZKQlBfOE10RTBheDRURjdkWFUtcjFjTzl2cHpwTkxyWVBTOFZWWmpnZDVHMDk3X2xPVExnUVI0OEhLYll1WFpTUkp5TkJrbnhyQ0JqRy1xVHZqWkVwWE9TVjdMTE1aU0paLWZqaVAzZVBDMA?oc=5",
+      "publisher": "kontan.co.id",
+      "published_at_utc": "2026-12-23T21:22:27Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "GOTO"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_68d83b174c5a6c5f9848b3",
       "title": "Saham vs Obligasi MEDC: Saat Dividen Nihil, Kupon Tetap Berjalan - Emitennews.com",
