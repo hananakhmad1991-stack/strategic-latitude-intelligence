@@ -1,109 +1,7 @@
 {
-  "checked_at_utc": "2026-12-23T09:57:26.045808+00:00",
+  "checked_at_utc": "2026-12-23T17:16:06.072969+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
-    {
-      "topic": "Hormuz and Gulf energy",
-      "topic_id": "oil_shipping",
-      "type": "Maritime chokepoint",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "gas_lng",
-      "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market - Bloomberg",
-      "publisher": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVDZTQ2NWbXhKakJSSHZRN1g0WGNpU2hfby1WdlFMMFRKNFJiSzgtblJlSFFMZ2N6cDNYdEhmMlpseTdNWWhIdjFvaVFVSFRlRElvQWYwZWlIVjRQOFJpcnBHVWgwQ1BhV19icXF5OE1VQ2E5V0dGbXA5am1zV1pNLUNjaWNBQzRuTXFXLVRkYVVZUENOOE5jd3B2eG01OVkwcUtvT1RXdGRNQng2ZkRicXNzTEo?oc=5",
-      "indexed_at_utc": "2026-12-23T02:34:00+00:00",
-      "impact_pathway": "Potential shipping disruption -> freight/insurance -> Indonesian fuel import costs",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Hormuz and Gulf energy",
-      "topic_id": "oil_shipping",
-      "type": "Maritime chokepoint",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "general",
-      "title": "Strait of Hormuz ship attacks reach new weekly record - BBC",
-      "publisher": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?oc=5",
-      "indexed_at_utc": "2026-12-21T14:02:10+00:00",
-      "impact_pathway": "Potential shipping disruption -> freight/insurance -> Indonesian fuel import costs",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Middle East energy infrastructure",
-      "topic_id": "oil_supply",
-      "type": "Infrastructure",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "general",
-      "title": "Saudi crude oil exports hit eight-month high in October, data shows - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSm1mWHF5WVVDSkJoWC0xQ2JweWM2dUlHZnF4X1dQSWdMdHg2bzQ3aXgxX0F5ck9RREt1LTVDTkx2QldnQXdSdV9aV2g4XzVxU2J5aVNRVDlYWS1zUGFlZm9fUGtNTnlnOTF0WWhFRjhSb0JRY05DYVpiYTJWTGF2NnM3Qm5rajY5elNMcC1OR2tBUThYNkQ2dnR4R3otbk5ULVYxcUVJSGgzdkdCSWFiZVVpak5odw?oc=5",
-      "indexed_at_utc": "2026-12-21T15:09:00+00:00",
-      "impact_pathway": "Verified production/export outage -> supply balances -> global crude and ICP exposure",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Russia and energy sanctions",
-      "topic_id": "oil_sanctions",
-      "type": "Geoeconomic",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "general",
-      "title": "Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low - Bloomberg",
-      "publisher": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3NWZ2lmZEdUemNWNWNXZzFZOHVVUzJaTVpFWTlpZnJmZndBMGp2cmptbjZHTWgzd3J4eTZ1bHJ4TVZYLWhsa21KdzZiNnZmdmZNd2VkbjJjeV9Rd0VqcDFYdmFSbGllX1lwdzR4VXRwVU8zbzNTLTlEdmdZbi0ycE41WVg5cHZTQzVwb1pMNkEyNG5ZR200T2cyNmJmSkRBVXh1cTdWQ3QybmhxQ1RQOEx5NA?oc=5",
-      "indexed_at_utc": "2026-12-21T12:57:48+00:00",
-      "impact_pathway": "Export restrictions/physical damage -> trade flow rerouting -> Asia energy prices",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Russia and energy sanctions",
-      "topic_id": "oil_sanctions",
-      "type": "Geoeconomic",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "general",
-      "title": "Russia Ships Least Crude in Six Weeks as Refinery Strikes Ease - Bloomberg",
-      "publisher": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX3E0VldacjdJUHlDa2tZRlpjZzRXMGV1ZWduT1NQeU5qSTdXVExWbm5mOEZQeUZxYm9QSkhsMlozaXAxOXNQeWczRHNhZ2g2c0ZSV1hFRWxtYVB0Q2hfS3dPRkx5c3FhcVhNdFJZZUo2UEtQZmdJUHhBOEFHMmpiTmJ0WjNiZ01aMWRDNnVoR3NUc29UZGRJdWVQMVBHTTl3S2YxanZPRktmUk5oamVIR1BQd3UwTTh5LUVzdmZPNi0xdmtOaG8w?oc=5",
-      "indexed_at_utc": "2026-12-22T11:50:56+00:00",
-      "impact_pathway": "Export restrictions/physical damage -> trade flow rerouting -> Asia energy prices",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Asian LNG and gas",
-      "topic_id": "lng_asia",
-      "type": "Gas supply",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "gas_lng",
-      "title": "Qatar Signs Second LNG Portfolio Supply Contract - Energy Intelligence",
-      "publisher": "Energy Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NYXBOcDVoLU9QSEhGOXZjemhGRGxmcGpoSVp4VTQ1eXl2dHNBcnhJSzJiMmptZUkyWkUzZmZWSVd5c1J3dnE5X3J6N2VhUHVhNC1VRE8wVVRDU2RMUlFnVkxHYTB6M0Nra2ZoOEZ5djE1UQ?oc=5",
-      "indexed_at_utc": "2026-12-22T22:44:24+00:00",
-      "impact_pathway": "Gas supply changes -> Asian LNG pricing -> power and industrial costs",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
     {
       "topic": "Asian LNG and gas",
       "topic_id": "lng_asia",
@@ -117,6 +15,23 @@
       "publisher": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOEluYnRMTWhtUmlKM290QjgycjltWEVad2M1bzN4UVVmYVBFM1J5cG5uV1FSSDJLS2IxeUZ3YzFXVmw4a0hsRUFscFRJa0d3MUNNQWVZWTZEVzdJNWF6d0N0WDc2ZnBFTGx6SWFVWm9jWm1hOHBhd0RCUmYtSnllczdqQ1ZWaVRZbmEycHE0QUdPdGs4SE1pQ080dTVkTjhMN0FpNjlUMkJMbjc3?oc=5",
       "indexed_at_utc": "2026-12-22T07:36:14+00:00",
+      "impact_pathway": "Gas supply changes -> Asian LNG pricing -> power and industrial costs",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Asian LNG and gas",
+      "topic_id": "lng_asia",
+      "type": "Gas supply",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "gas_lng",
+      "title": "Qatar Inks Second Portfolio LNG Deal, This Time With Korea - Energy Intelligence",
+      "publisher": "Energy Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NYXBOcDVoLU9QSEhGOXZjemhGRGxmcGpoSVp4VTQ1eXl2dHNBcnhJSzJiMmptZUkyWkUzZmZWSVd5c1J3dnE5X3J6N2VhUHVhNC1VRE8wVVRDU2RMUlFnVkxHYTB6M0Nra2ZoOEZ5djE1UQ?oc=5",
+      "indexed_at_utc": "2026-12-22T22:44:24+00:00",
       "impact_pathway": "Gas supply changes -> Asian LNG pricing -> power and industrial costs",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -149,7 +64,7 @@
       "subsector": "general",
       "title": "Indonesias Danantara unit to vet coal, palm oil exports from 2027 - ANTARA News",
       "publisher": "ANTARA News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzVtNnpMVlE2LWlMdWdCbHd6M0RfdDlfMHREWEpYZnZzSy1Fa0FKNGN1WjdVYmwyZ2p6WGlfaUxpZHl0bU91Yi1YNWxmSms2SEM3dGZWV016Qjh5LVMwLXlVa2V0bDBVeE1KZkFJYTRsTGlBeVpad0F3MkwtVlFmQkNRM29nSmdYRVJjNTYwazhZQlItRGxFenN2dVp3dDRyc1VsbtIBqgFBVV95cUxPLUprYWhaTHRmVVV3enl1WVpqMUxubVlsUmtSc3NaNkNtd2swVG1ONXdTZ2t3MjRVTE81M2h1SE1keXh2d3Q4OGI5ZThqcXRBeHpFUktpYnJVRXotYnVoaXpZN3NTU0x4S0JZZzlfZHY0alVPNWZGTnZnNEFOY041MlozLXVydG9NYVBtaWtSbHVjeHc5OEN0d3NlWXg4Mk55bEhBNU82WmkzUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUprYWhaTHRmVVV3enl1WVpqMUxubVlsUmtSc3NaNkNtd2swVG1ONXdTZ2t3MjRVTE81M2h1SE1keXh2d3Q4OGI5ZThqcXRBeHpFUktpYnJVRXotYnVoaXpZN3NTU0x4S0JZZzlfZHY0alVPNWZGTnZnNEFOY041MlozLXVydG9NYVBtaWtSbHVjeHc5OEN0d3NlWXg4Mk55bEhBNU82WmkzUdIBqgFBVV95cUxPLUprYWhaTHRmVVV3enl1WVpqMUxubVlsUmtSc3NaNkNtd2swVG1ONXdTZ2t3MjRVTE81M2h1SE1keXh2d3Q4OGI5ZThqcXRBeHpFUktpYnJVRXotYnVoaXpZN3NTU0x4S0JZZzlfZHY0alVPNWZGTnZnNEFOY041MlozLXVydG9NYVBtaWtSbHVjeHc5OEN0d3NlWXg4Mk55bEhBNU82WmkzUQ?oc=5",
       "indexed_at_utc": "2026-12-22T12:31:10+00:00",
       "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
@@ -163,11 +78,11 @@
       "sector_tags": [
         "oil_gas"
       ],
-      "subsector": "downstream",
-      "title": "Asia fuel oil faces downside risk in early 2027 as supplies improve - Reuters",
+      "subsector": "general",
+      "title": "Oil prices fall after Trump rules out immediate military action against Iran - Reuters",
       "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEQwNlRYbDZkUzd0VWwxNFhZT3UzUF9TdG4yREFSQ2dNVzdwcWwwUkZkRDk2YTBua1R1cGI4SUNqVUR6Rm5aNmtScVQ3cnJFd2FvTS1jZFNqR08xQnROb3g0b25hak1Zb21uelprOTNfQUlQYzBIenYwU3M3dVVmcGx6bEhhLXoyS29VeVg4U01qa0QzMExUcFpnYlluei1YdGg3Z2tWRGFxX3I1LWpVTmtnWQ?oc=5",
-      "indexed_at_utc": "2026-12-23T08:47:57+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+      "indexed_at_utc": "2026-12-23T14:36:35+00:00",
       "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -181,28 +96,11 @@
         "oil_gas"
       ],
       "subsector": "general",
-      "title": "Gold edges higher as oil prices ease; US inflation data eyed - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-      "indexed_at_utc": "2026-12-23T09:44:12+00:00",
+      "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast - Financial Times",
+      "publisher": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVVpBVXItdUZYNFA4X2dCVUZGM0ZIX1I1WndhLTdwWEgxTGpXU1FCSVlTRExLcF9ycndaOUxLTkdpUjJKRHNOSF9ZZGtaUUc0YURkYjA5Y3lyM2FiR0FZOUlSU2xnYUd4ektxLUxSZEhjeklZY2VTM2NZN2hVWnRuLU1vbDQ?oc=5",
+      "indexed_at_utc": "2026-12-23T12:00:07+00:00",
       "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Coal exports and Asian import demand",
-      "topic_id": "coal_markets",
-      "type": "Coal trade",
-      "sector": "coal",
-      "sector_tags": [
-        "coal"
-      ],
-      "subsector": "general",
-      "title": "Indonesia imposes 0.5% additional fee on coal, CPO, nickel exports - The Jakarta Post",
-      "publisher": "The Jakarta Post",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU9iMFd3c2FwQl84U3pHaXJ0d0ZOWFhmYU90c3RoQVFleFBHWm0wQXpmYlktdkZEME1iZ193RnFGMVE0VXNzTk9uT1h3WUo0dFF2OEhtSTJrcmd0cVVwbzBaSFI4bWFiY1lfVkdmY0hKTF9wY09rcjkxSzVqSENHQ05OWkRkVzZrX045MkZJYTRkQWVUQWQ1NWQxN1RwX1Y4djBRVldZM3lKUm0wS2lfQzl3bw?oc=5",
-      "indexed_at_utc": "2026-12-22T03:27:26+00:00",
-      "impact_pathway": "Asian coal import shifts -> Indonesian exporter revenues, DMO opportunity cost and benchmark prices",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -215,10 +113,10 @@
         "nre"
       ],
       "subsector": "general",
-      "title": "Societe Generale expects renewable energy dealmaking boom extending into 2027, SocGen says - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSFV2ZllyZGFHNUNURXZXdGlOUlhnVkF4ODBNWXRqaUpreHc5cVhnQ2ZqU2FwM0FNNTVpRDRsMTJ2dl9VeXBCWlVNMk9lV2xWUF9TM2dxck05aW1SSTZDNE9hbTNWQVF5OWVKbHdHVl9mRi1XSW1hMm5LYXJxU1pxN0VjUnMtS1lCSm5WLTZIQ1VvWlFRVUxNV0xTdWUyYnN1eGRLMWFFakNXOXhwNWpoNU9Yek9XQlNGakVOSUZBR0tSWDF2UDlfUw?oc=5",
-      "indexed_at_utc": "2026-12-16T15:43:16+00:00",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots - BBC",
+      "publisher": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WT2dXY3lZOG9OVHhpem9ZLXdoWG5ucTE4MWlsUmdYdmM1V0J4ZWVLWkZiX1RyWmI1NHZ0NS0wYmhORkNqeGtUeTVGMVNOS0x1bk9pTTU5X3ZQOWM?oc=5",
+      "indexed_at_utc": "2026-12-22T12:25:25+00:00",
       "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -231,19 +129,19 @@
       "sector_tags": [
         "nre"
       ],
-      "subsector": "hydro_geothermal",
-      "title": "Trump administration backs Fervo geothermal project with $4.8 billion loan - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbUhwZnhRMzVnX256VUVGenJ4d2tINGJZLXhaUGhETGRSV0pEUnNxZU1ONGJKVnpzSVFIb1BYRTJMZl9XU2c1UG13dXV0VE1xU2lZdU1JYmlqTjIyV3NwQnF1TFppZllZVnRfYnY0bFdIR0VfTjRUd0ltYmthQkJxY2JrRThsU3BIZzNRblY4RlJ1U0dFbDhtQmtCcTBnTVM2VDlSdmpqTFJCNFJQVUlUc2xMa2l0Zw?oc=5",
-      "indexed_at_utc": "2026-12-16T14:46:00+00:00",
+      "subsector": "general",
+      "title": "Japan plans rapid renewable buildup to power AI data centers - Nikkei Asia",
+      "publisher": "Nikkei Asia",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUlfZGJmSk9vTTU4bmZvTzUyc0FFdWZUdDhzSkwyYm1abWRXQmxySFJRZFo0bXE2T0wxM1NHaE9BMGRxWWtGR2JMZ1hEYWFhbHZMRlV0R3daUnhBYmRUNDIwY2dEVnNTT2FyNy1QYUZJUjBvakZXUWl1emhPYWg0UlktLU93VmgxTEE0STFJbW5seWZvZVJzRElVaTNGS0FyNUE?oc=5",
+      "indexed_at_utc": "2026-12-21T18:31:00+00:00",
       "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     }
   ],
   "sector_counts": {
-    "oil_gas": 9,
-    "coal": 3,
+    "oil_gas": 4,
+    "coal": 2,
     "nre": 2,
     "electricity": 0,
     "cross_cutting": 0
