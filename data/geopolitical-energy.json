@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-22T21:56:49.334591+00:00",
+  "checked_at_utc": "2026-12-23T02:18:51.105737+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
     {
@@ -20,19 +20,19 @@
       "status": "Unverified aggregated news lead"
     },
     {
-      "topic": "Middle East energy infrastructure",
-      "topic_id": "oil_supply",
-      "type": "Infrastructure",
+      "topic": "Asian LNG and gas",
+      "topic_id": "lng_asia",
+      "type": "Gas supply",
       "sector": "oil_gas",
       "sector_tags": [
         "oil_gas"
       ],
-      "subsector": "general",
-      "title": "Saudi crude oil exports hit eight-month high in October, data shows - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSm1mWHF5WVVDSkJoWC0xQ2JweWM2dUlHZnF4X1dQSWdMdHg2bzQ3aXgxX0F5ck9RREt1LTVDTkx2QldnQXdSdV9aV2g4XzVxU2J5aVNRVDlYWS1zUGFlZm9fUGtNTnlnOTF0WWhFRjhSb0JRY05DYVpiYTJWTGF2NnM3Qm5rajY5elNMcC1OR2tBUThYNkQ2dnR4R3otbk5ULVYxcUVJSGgzdkdCSWFiZVVpak5odw?oc=5",
-      "indexed_at_utc": "2026-12-21T15:09:00+00:00",
-      "impact_pathway": "Verified production/export outage -> supply balances -> global crude and ICP exposure",
+      "subsector": "gas_lng",
+      "title": "Qatar Signs Second LNG Portfolio Supply Contract - Energy Intelligence",
+      "publisher": "Energy Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NYXBOcDVoLU9QSEhGOXZjemhGRGxmcGpoSVp4VTQ1eXl2dHNBcnhJSzJiMmptZUkyWkUzZmZWSVd5c1J3dnE5X3J6N2VhUHVhNC1VRE8wVVRDU2RMUlFnVkxHYTB6M0Nra2ZoOEZ5djE1UQ?oc=5",
+      "indexed_at_utc": "2026-12-22T22:44:24+00:00",
+      "impact_pathway": "Gas supply changes -> Asian LNG pricing -> power and industrial costs",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -61,11 +61,11 @@
       "sector_tags": [
         "coal"
       ],
-      "subsector": "dmo_power",
-      "title": "Global met coal trade to rise despite China supply disruptions: IEA - S&P Global",
-      "publisher": "S&P Global",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT2ZEb0hyUkhuNUxWbmNmaVJ3cW9reDZXVm8xNHE0aDczd1VEbDRpcmtlTGRTUjMxMnk1MVJnUWpGczlJc1hXcGE2dU9vZW9JMGU5MTBveEdINE9iR1RUMTJmNHdZV0M0bktELTBZUVFfbEFtNkFuZVA1Wkg4ZUExT185eVZaVVN5T0pmYzBrY29lUWZsbDFpX2E5QTFrbDFyUF9CUWZaQm9zYVJJRFl0dHljRC1oR2RhaEgxcnB3WmZCM0kxSzhNb29waWFtdmx5cHFhZmhldXI?oc=5",
-      "indexed_at_utc": "2026-12-18T04:48:31+00:00",
+      "subsector": "general",
+      "title": "Trade Ministry introduces new rules for coal, CPO, ferroalloy exports - ANTARA News",
+      "publisher": "ANTARA News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3RZWUZKU0REVGY2NENWSEFKdnNGTVlUd1poTWh6ck94Q3dMYXp3TU0tMElPekM0WDNQNGk0eVdPdFVIdVdod1RZT3J0RFFGRFZ1VzJjZkNUUWYzS2E1X3AyaW5XUVEtR0htdXI4X1pqR0VBV0xQY3JHaDBaaVcyOEVtNGRmSkNlTjdYcThsb05YWDZMaTdseGl5SnpZTUsxNlN2ZFhvbjnSAa4BQVVfeXFMTWZSZm5weWNyWEF2VGx5R0RJR25PVWFJTzdRaVlodG05QkdkdmRtbEtxUW1uOFVwNURSVEJxYmVnUzBVV0hWOTRrZkJsdHFaREZnY0JlMGhxZmVMQVFwaG1kam4tclJHTkswUE03SUdFOW1uRUpSMDNsSGpKSVdIb3pITk1yMWw0TVBRWW9KcVJrM1RyUW9zUFZxN2F2eDFseXVIU3VrVEpOZ2h6SlpR?oc=5",
+      "indexed_at_utc": "2026-12-22T06:43:03+00:00",
       "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -79,10 +79,10 @@
         "coal"
       ],
       "subsector": "general",
-      "title": "Trade Ministry introduces new rules for coal, CPO, ferroalloy exports - ANTARA News",
+      "title": "Indonesias Danantara unit to vet coal, palm oil exports from 2027 - ANTARA News",
       "publisher": "ANTARA News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3RZWUZKU0REVGY2NENWSEFKdnNGTVlUd1poTWh6ck94Q3dMYXp3TU0tMElPekM0WDNQNGk0eVdPdFVIdVdod1RZT3J0RFFGRFZ1VzJjZkNUUWYzS2E1X3AyaW5XUVEtR0htdXI4X1pqR0VBV0xQY3JHaDBaaVcyOEVtNGRmSkNlTjdYcThsb05YWDZMaTdseGl5SnpZTUsxNlN2ZFhvbjnSAa4BQVVfeXFMTWZSZm5weWNyWEF2VGx5R0RJR25PVWFJTzdRaVlodG05QkdkdmRtbEtxUW1uOFVwNURSVEJxYmVnUzBVV0hWOTRrZkJsdHFaREZnY0JlMGhxZmVMQVFwaG1kam4tclJHTkswUE03SUdFOW1uRUpSMDNsSGpKSVdIb3pITk1yMWw0TVBRWW9KcVJrM1RyUW9zUFZxN2F2eDFseXVIU3VrVEpOZ2h6SlpR?oc=5",
-      "indexed_at_utc": "2026-12-22T06:43:03+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzVtNnpMVlE2LWlMdWdCbHd6M0RfdDlfMHREWEpYZnZzSy1Fa0FKNGN1WjdVYmwyZ2p6WGlfaUxpZHl0bU91Yi1YNWxmSms2SEM3dGZWV016Qjh5LVMwLXlVa2V0bDBVeE1KZkFJYTRsTGlBeVpad0F3MkwtVlFmQkNRM29nSmdYRVJjNTYwazhZQlItRGxFenN2dVp3dDRyc1VsbtIBqgFBVV95cUxPLUprYWhaTHRmVVV3enl1WVpqMUxubVlsUmtSc3NaNkNtd2swVG1ONXdTZ2t3MjRVTE81M2h1SE1keXh2d3Q4OGI5ZThqcXRBeHpFUktpYnJVRXotYnVoaXpZN3NTU0x4S0JZZzlfZHY0alVPNWZGTnZnNEFOY041MlozLXVydG9NYVBtaWtSbHVjeHc5OEN0d3NlWXg4Mk55bEhBNU82WmkzUQ?oc=5",
+      "indexed_at_utc": "2026-12-22T12:31:10+00:00",
       "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -99,7 +99,24 @@
       "title": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
       "publisher": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-      "indexed_at_utc": "2026-12-22T19:04:58+00:00",
+      "indexed_at_utc": "2026-12-22T20:54:20+00:00",
+      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Global crude oil & OPEC supply",
+      "topic_id": "oil_supply",
+      "type": "Oil markets",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "general",
+      "title": "Saudi crude oil exports hit eight-month high in October, data shows - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSm1mWHF5WVVDSkJoWC0xQ2JweWM2dUlHZnF4X1dQSWdMdHg2bzQ3aXgxX0F5ck9RREt1LTVDTkx2QldnQXdSdV9aV2g4XzVxU2J5aVNRVDlYWS1zUGFlZm9fUGtNTnlnOTF0WWhFRjhSb0JRY05DYVpiYTJWTGF2NnM3Qm5rajY5elNMcC1OR2tBUThYNkQ2dnR4R3otbk5ULVYxcUVJSGgzdkdCSWFiZVVpak5odw?oc=5",
+      "indexed_at_utc": "2026-12-21T15:09:00+00:00",
       "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -113,10 +130,10 @@
         "coal"
       ],
       "subsector": "general",
-      "title": "Indonesia imposes 0.5% additional fee on coal, CPO, nickel exports - The Jakarta Post",
-      "publisher": "The Jakarta Post",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU9iMFd3c2FwQl84U3pHaXJ0d0ZOWFhmYU90c3RoQVFleFBHWm0wQXpmYlktdkZEME1iZ193RnFGMVE0VXNzTk9uT1h3WUo0dFF2OEhtSTJrcmd0cVVwbzBaSFI4bWFiY1lfVkdmY0hKTF9wY09rcjkxSzVqSENHQ05OWkRkVzZrX045MkZJYTRkQWVUQWQ1NWQxN1RwX1Y4djBRVldZM3lKUm0wS2lfQzl3bw?oc=5",
-      "indexed_at_utc": "2026-12-22T03:27:26+00:00",
+      "title": "COMMENTARY: Writing coal's obituary? Asia's three biggest users say not so fast - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNC1HUHFwVU8zZTBzdTBDQjUtRW9EV3hmLWV1eHpIcWxPYURVbDE2SkRyanQ3WjEwUFBjX0dZajBEUmxVcHRfMzNBaVhVSzNqV3ZZSVlsWUVRMXpCVnhvRUI4SVM5d0djNlpWWDVQNmlCTzFQaXhyaFlLR1dUQnJ5VTJTWmxHaVhieHJ0QTEtMzJfODdyWEtjZS1iRTJYRVNIMFZjX1RLcldXSlEwUUlBb0JodGJEUEw5WHFYMnlnb2VOaU9meXRvSnM4VGJtZw?oc=5",
+      "indexed_at_utc": "2026-12-23T01:03:49+00:00",
       "impact_pathway": "Asian coal import shifts -> Indonesian exporter revenues, DMO opportunity cost and benchmark prices",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -130,10 +147,10 @@
         "coal"
       ],
       "subsector": "general",
-      "title": "Indonesias Danantara unit to vet coal, palm oil exports from 2027 - ANTARA News",
-      "publisher": "ANTARA News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzVtNnpMVlE2LWlMdWdCbHd6M0RfdDlfMHREWEpYZnZzSy1Fa0FKNGN1WjdVYmwyZ2p6WGlfaUxpZHl0bU91Yi1YNWxmSms2SEM3dGZWV016Qjh5LVMwLXlVa2V0bDBVeE1KZkFJYTRsTGlBeVpad0F3MkwtVlFmQkNRM29nSmdYRVJjNTYwazhZQlItRGxFenN2dVp3dDRyc1VsbtIBqgFBVV95cUxPLUprYWhaTHRmVVV3enl1WVpqMUxubVlsUmtSc3NaNkNtd2swVG1ONXdTZ2t3MjRVTE81M2h1SE1keXh2d3Q4OGI5ZThqcXRBeHpFUktpYnJVRXotYnVoaXpZN3NTU0x4S0JZZzlfZHY0alVPNWZGTnZnNEFOY041MlozLXVydG9NYVBtaWtSbHVjeHc5OEN0d3NlWXg4Mk55bEhBNU82WmkzUQ?oc=5",
-      "indexed_at_utc": "2026-12-22T12:31:10+00:00",
+      "title": "Indonesia imposes 0.5% additional fee on coal, CPO, nickel exports - The Jakarta Post",
+      "publisher": "The Jakarta Post",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNd21HeVQ1UEdSZEtidVpzRHhqRnhFbjhlUGxOdGxycUdlOFNPeVZNbzRtNzUtREV6UHJUSW9WcDhXRDQtc3RXVUs0bnh6LS1fOGFHVUJuQTBxbjJwN3ZBbHNFNmZlQkcwcTNlR19xU0VvQVJ5VmZWbTd1VkQ5bUYxaFBaS0g3R0dMOG5mOElKbVVtVnd1SWJ5cndtWjkxV1QwN2k2QjhrTDhHRzgwTzc3LXFGX0FkRS0yMTRWUWJiSV9tSVlrR1JjX1gwOTExUnlQNUhaMGdQYTBXOGZaeXNnZVd3eGgzamJ2R3l1WA?oc=5",
+      "indexed_at_utc": "2026-12-22T03:27:26+00:00",
       "impact_pathway": "Foreign buyer, sanctions and energy-security policy -> Indonesia coal exports and coal state-revenue exposure",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -174,7 +191,7 @@
     }
   ],
   "sector_counts": {
-    "oil_gas": 4,
+    "oil_gas": 5,
     "coal": 4,
     "nre": 2,
     "electricity": 0,
@@ -184,6 +201,10 @@
   "errors": [
     {
       "topic": "Hormuz and Gulf energy",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "Middle East energy infrastructure RSS",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
