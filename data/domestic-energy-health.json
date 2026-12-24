@@ -1,16 +1,7 @@
 {
-  "checked_at_utc": "2026-12-24T01:35:52.589520+00:00",
-  "found": 34,
-  "errors": [
-    {
-      "topic": "NRE · regulation, financing and grid",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Biofuels · B50 & E10",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "checked_at_utc": "2026-12-24T10:43:06.232702+00:00",
+  "found": 40,
+  "errors": [],
   "topic_counts": [
     {
       "topic": "Oil & Gas · upstream / SKK Migas",
@@ -34,6 +25,10 @@
     },
     {
       "topic": "NRE · geothermal and hydropower",
+      "found": 1
+    },
+    {
+      "topic": "NRE · regulation, financing and grid",
       "found": 3
     },
     {
@@ -42,6 +37,10 @@
     },
     {
       "topic": "Refinery operations & capacity",
+      "found": 3
+    },
+    {
+      "topic": "Biofuels · B50 & E10",
       "found": 3
     },
     {
@@ -54,11 +53,11 @@
     },
     {
       "topic": "Energy project commissioning",
-      "found": 2
+      "found": 3
     },
     {
       "topic": "Energy regulations and permits",
-      "found": 1
+      "found": 2
     },
     {
       "topic": "Floods and infrastructure disruption",
@@ -66,10 +65,10 @@
     }
   ],
   "sector_counts": {
-    "oil_gas": 11,
+    "oil_gas": 14,
     "coal": 5,
-    "nre": 8,
-    "electricity": 7,
-    "cross_cutting": 6
+    "nre": 13,
+    "electricity": 8,
+    "cross_cutting": 7
   }
 }
