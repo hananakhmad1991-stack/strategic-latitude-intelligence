@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-23T21:32:46.340714Z",
+  "updated_at_utc": "2026-12-24T01:52:03.583196Z",
   "status": "ok",
   "covered_tickers": [
     "MEDC",
@@ -41,6 +41,22 @@
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_56bb4263b4276c74246c21",
+      "title": "Saham HSC Susut Kapitalisasi hingga 0,88% pada 23 Desember, Tertekan BREN - kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTGJZa3BOWm1rbE1pckczSThQTUlremJ2QVE5WU9NR2c1OFRobG5yTktsTElhVWdzYWtXTGZFMVBqU2NnNkx4NjRkbmNMTmhxUlBBbFJsNUc2bU9EU05HamRUQ3RqNGJQMDFWQzloY0E3bUpXQXNYMFZ6M1N3akNmNHBYMWkwZFJYOHI0U1U0TnE5VmdZYmpLakZOMGNoemNjYUM1Y2xTbkdMQdIBogFBVV95cUxQem11VEdhZWxqT3RmZzN3enVlNmlBZjFXaldUVXlXR1R5QU5MUG5ULTV3NHBadkNicVdNR3lONm9ydTA4U1pJaDc2OFFRZm45bW9FVlRzS3hyUXpQU2wxeHVaNDhpOEU4QS1Ec3lWRE9LNHJRY2pyV2xpUV95MXFsamxFYWhOVlBUczdacldPSGNQY3JZNWxSOXFkTnIzZEtaNlE?oc=5",
+      "publisher": "kontan.co.id",
+      "published_at_utc": "2026-12-23T21:56:30Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "BREN"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_0c30c1a049188d9d43bfab",
       "title": "Daftar Saham LQ45 PER Terendah & Tertinggi (23 Desember 2026), GOTO Naik 4,17% - kontan.co.id",
@@ -3288,6 +3304,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_af9d69df9be7d3f3bc5ae4",
+      "title": "Garuda Indonesia (GIAA) Bidik 139 Pesawat Laik Operasi pada 2027 - Market - Bloomberg Technoz",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc2JjTmozNHRqekNCUUV3eXVmMjAxa3d1X3d4SzNPc1htd2E2QjJmVTgzOTltQnVOOE1wQkVIa1RtQzRLNFdBVUctbEFGLXFRVW5YY19lYU1NVjNoZU1yUXRHYy13V3pYNFhyMDZzMGZnMnZSNk0wMkF0dVpzX2hLdllLbWF5YTZZdU9UeFA1Zm0xVnZGek1tZjE1S29TVEoxcmdBNFBQdEJzSkJtNTVaZU9HeEtkX3M?oc=5",
+      "publisher": "Bloomberg Technoz",
+      "published_at_utc": "2026-12-16T10:55:12Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "GIAA"
+      ],
+      "sector": "transport",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_2879277171d8ee7a95c3a2",
       "title": "Simak Rekomendasi Saham GGRM, ESSA, dan PGAS untuk Perdagangan Kamis (17/12) - kontan.co.id",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbmJEcU95UDkxX1BJbUtZR1RYd0JFX3JfN25oTVFoNDRlVkpfZkxKb21OZEc1Z3BrMmVPU19Bd0ljSDBURVZOc1FMVG9mX1UzS3ZrSnNaQi1IbWNrUXVla3lETWhQTEhWY2xhQ2pGLVhtcmtnWXhhXzRaOS05MkFKQWc0Uk1TeFc4ZXZfdkNZUFA1a3E0NHJKYUhHZld5TFllVXVHeW4xSlBFT3PSAaMBQVVfeXFMUDNqZlBGVFNMY3FuRml1dS1jQ3J5eG1paDFyYWVkSzZkR0l5a1J6d3Q0VU1QRzZsblVDanRBb3dRa1UzWmJGMzZmUW1jX3FUODExY0RqNzJ3aFMtRW9xRnZRRWpvR0tIXzBPUms1TF9MZnA0U0x4NnNTZXkzRzhWRzRkcjE4bzhmYXEtZW8zbE45alFCZjJDNXZKZWViQm1DQW5uYw?oc=5",
@@ -3477,198 +3509,6 @@
         "GOTO"
       ],
       "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_21bac058bacaf789008db2",
-      "title": "PTPP Dapat Proyek Gas Rp 4,19 T, Laba PTRO Melonjak 997% - detikFinance",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMkxXeXp2Sm9ZeVYtOWNaMzJBaTVObHpWNVlNN0lIczdlejhxUDQyOVFEcnpMakpNYlVMZWlEcUZmcC0tT1lCb2ZDY0hhQnI4TEE1dWxHaHNYMWx2UXdKajFBZlJhcHltZ2c5ZHEzcE5wVDJ3Y1ZUQkxNYmo3UUJvc09Mel90elJUVlVyZThfaGRxMnlob2VDLTh2VHFZWGcxTEN6bFU1Rmtmd9IBrwFBVV95cUxPM28zdlpRcWVNMWxRNFlmQlMxLXBPcmdYNF9HWVRuRDBZd0JzOEo5amFiYmpPTDBVRmo4N2hOaUxpQjhsZy1ic3dzZHdPdUpLVVpJOEUyZG9ybXBRZHp0X3ZsYWRCVlhoV0s2ZlFXZkc2UTZuYXNvY0pjNGZJZFY1TThoU0VtRW9mbDVQbEFaUjEyeXkybTk4LVEtbmZQYVN6ODdmeUhHQ1Z3a0dGc3Nz?oc=5",
-      "publisher": "detikFinance",
-      "published_at_utc": "2026-12-16T01:47:04Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "PTPP"
-      ],
-      "sector": "infrastructure",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_1c653ba961d871e161f85d",
-      "title": "Kans Lanjutkan Pelemahan Sambut BI Rate, Empat Saham Ini Layak Buy: BMRI, EXCL, INCO, MBMA - TopBusiness.id",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaXBxekdwZ0VIdjdRdkN0RkxWamg2VWdBN0ttYVI2RkpvRnl1N1JidHZpdk9JbVVDanlmLWtQOHQ5bDJCYl80RXR4d19RV0tGSXk0OVFCa2dSR2xieDZLWVo4MTRjZDhjTm5pcUg5Y25DdjNHa0VETms0cEtqMmF2YmNPUWZVMmc0RDBlY0J2b3JCb19rVkZzZGotanl0dnVWT0hDWFV3ZDFUWmRvM1VxaDBOcWZubktvSlF1ZlJ5WEoyUQ?oc=5",
-      "publisher": "TopBusiness.id",
-      "published_at_utc": "2026-12-16T01:46:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "INCO"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_c9435b140965739c7e69be",
-      "title": "Garuda Indonesia GIAA Lakukan PMHMETD III dengan Inbreng Saham GMFI Senilai Rp5,66 Triliun - PintarSaham",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2JGOXhYMmw1cDd5ZWdxbGpNdE9uZVdnaWZLdU0xQ0d6bVlISmZPUHhYdXJBQVZzOW1KdERvSE9YZk9nRzk4bkZDSWlVSjVaMGd2c3JGX3EtNkVHMHRrXzdDRktUSnQ0MHN3N0RsSzlSMWRldEJBakFxdkFMUUZxdFZCOWtGaHJBMlFyeElaNm1iZ1JqTnNXbUJ3QlpwWG5OSlBYa3ZsSURFdGlCanRPNFA0TQ?oc=5",
-      "publisher": "PintarSaham",
-      "published_at_utc": "2026-12-16T01:32:03Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GIAA"
-      ],
-      "sector": "transport",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_65013e7d5b8a1c22572a62",
-      "title": "Harga Minyak Melandai Diperkirakan Hingga Q1, Simak Prospek Saham MEDC dan ENRG - KONTAN",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR2xBNXAtaUdGZjFqbVRZcjJYbUIxcHNvc0dPQ0lhcXY0bVRIRlA2a1pWUUlRQWk5aFEyM2txb0phMTZmMTl4M0kwOVd6V0JyaGdFLWczcVViVld1WnZMSWE0NTR4cnRKa1lubkFURE5DQXRQZ1ZfV2g5ZVMwNmZ5N21JbXp2akdOSE5UaHpFLWtaWnFGMU93SzRBbWpfLVBJTWJzZnRUMk5oNUFHOWdZczZ3?oc=5",
-      "publisher": "KONTAN",
-      "published_at_utc": "2026-12-16T01:30:44Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "MEDC"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_94e9261ad23c4a8e2a9265",
-      "title": "Harga Minyak Melandai Diperkirakan Hingga Q1, Simak Prospek Saham MEDC dan ENRG - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qNk15V2FvTFp6X1ZZZUdBT3ZFVkVHNWNhd3BqVm83TWU5RDFrNzlyUVBmQmxHLTlfdG1kbHFzc3haZlJidnpUdENtNWRaSVMtT3hvTVdYWFAwRXcwZVNKQUppSFBHbkk?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-12-16T01:30:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "MEDC"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_1a0ed62378e21a29d12b30",
-      "title": "IHSG Anjlok 0,97% ke Level 5.120, Saham BBCA hingga AMMN Jadi Pemberat - digtara.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOHc3aHMxNzdLWlpiRTUwVzE3UVBWSmJ1djZiQ1RIWDB5SEZzX1lpSWF3UTJoVGxtUmFqczVOckQ5eVBOU1hBT3NKVFVjRTU0dnJZcEVZSnY3Z044Um1xUGFKYmdSWkhKQkxoeFlUQW9XWFJsTXdwRXViX2k2MWNpbmFPbjU1SnRZYzdnOGtYb3RpMk42Q25tRU83YVpLWW8tTTVDWFZ4SFVIX3pSN2hN0gGqAUFVX3lxTFBUb0pGUlV2RS1uMVJ3R2p3NjM1enZrNUk1SmV5M25mdURuU1paUUJZQmR3NFJDNHlNRXdGM09kWEZOTDZ4bzgzZlhwbGtXRWdOUVVqMHFjZlRKSjdRdlRybmM1X0R1RjBuQkZ6eS0wOEhORi0tdDY1R1BJWjdiTVV0cWFMWkFueVlTYjBqcjRfZmpORkhaNlhzY2hfSjNLUm1RLXkwVnIwdVdR?oc=5",
-      "publisher": "digtara.com",
-      "published_at_utc": "2026-12-16T01:30:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "AMMN"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_b0c39672722724ec032644",
-      "title": "PGEO dan PLN IGEO Kembangkan PLTP Berkapasitas 45 MW - Limapagi",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwWVlIVWlQSE1qNk9OSlpVREVfQWktOGwwTUxzY2ZPbFlKcjIwTWJsWXRkdm1EZ1FQSHIwVG1NV2c0RHZleEpPUDlPcUY2dGhFNXZocFhVTUlBRWQxQ2c?oc=5",
-      "publisher": "Limapagi",
-      "published_at_utc": "2026-12-16T00:50:46Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "PGEO"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_ea3b7e9905f006b26b4f22",
-      "title": "Potensi Cuan Rabu 16 Desember 2026 dari Saham BMRI, TLKM, dan ACES - investor.id",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3RCd1V1RWZodTdnb1VkTHRteEdtMzlfekMwSEdwNUZkMWlUZFFzZTNWV0N6aFJ6TGNIcWFZbklvQk00eG1ONnhVZXo2TzZyMnBDeFRKbElOM2djRkNVNjZVN1pJWlZrYnRnUUtJSWhhRXE5TEVoSDlUd2JuSHI2djJ1YlhmQ2lxZVVCN0lDbi0zWXpuOWlqNDU2QnNxRlk?oc=5",
-      "publisher": "investor.id",
-      "published_at_utc": "2026-12-16T00:05:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "TLKM"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_3cbb73179f6dd6307e8ee2",
-      "title": "IHSG Melemah Menjadi 5.120, Simak Proyeksi dan Rekomendasi Saham BMRI, TLKM, ACES - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaG9GVGVnSlJ6T1NOLVpBSVdqOVR1Z1F1aWQ5T0tvTDUtYVNlNmNSTUxTRjZ1ZlRsOVA4NFVCZjc0Z2RjVVhRVGkyQThTWGpGZS01LW5FcGo1aHB0WnlsTUlnMEJXSTNfVnNlN1d6U1pBZW1iZkJWVGE4Q1VqMzN4SDByU2hGaGoxRm0tWXRtZzF3bU50MG9GSEVxLXlXS1lPcFA1UkpYaWtiMnI0RUgtWHluQdIBqwFBVV95cUxNQl95Nmo2RWMtZV9DeTdGQll1TXBPaW4xaXJ1Z25fNFNram5sZGYySU1TOVNEUDMtdUN1OTRldnc5TE5mNmpyOEdzMFM4RXA0WDRrWTUyaFl4ZmRJQ196Wkw4cjRKcUpNRlgxU1hmZmxEdVlDWWdkR1lMRGo3bXNuTTFHLXFRdHFuSndFZEpqbHAydVFNbmdVWi1BbnFYOXFhSkYwZ2xIRWU3dlU?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-15T22:30:07Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "TLKM"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_d8a56fba9cf0420654901c",
-      "title": "IHSG Melemah Menjadi 5.120, Simak Proyeksi dan Rekomendasi Saham BMRI, TLKM, ACES - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tZ2FYWHVCX0VoYWpHbTV6QzVudW1RV1BFcUtUOS1aelg5eE1SMDQtRjJsQ2NtTzlOaTJwNllEMUtKYWRqWnJLbU1icUU2bVNjWlpsREI3MkRXTXRrZzJkaEJYQ2czZw?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-12-15T22:30:07Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "TLKM"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_ce68d3f260c8a81c7fa2d6",
-      "title": "BERITA POPULER: Ramalan Cuan AADI dan ADMR hingga Cobaan Saham PANI - investor.id",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYnNid192SVR2a3piYU9jYWYzSktJTFUxb00yZFp4TzQzeDR0WEQtVWkwOHZMRXRvOU9nRm5uNm1zalJzM01ad1ZYTzRjZ1BYZnNhdEZIZ3ZINWxWNWw4Wk9SaTctbkw0SThZR2ZUdlRIdDNUTUllTFgzSWxPV19uMDF2NHhyRkZvNkFVZHFCV2s1YTdyZFFCd2dudmtaUG1WVkE?oc=5",
-      "publisher": "investor.id",
-      "published_at_utc": "2026-12-15T22:04:39Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "AADI"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_207fc0c25a546c47009956",
-      "title": "Gaet PLN, Pengembangan Panas Bumi PGEO Terus Berlanjut - KONTAN",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmFQZTJlb2VyUmdKQ0R2eEJKZlBHT1dmclAwTTI4ZDBLaEJTaGtJV3h1d2pzTndZYzB6TnpRdmc4ZndpUDJZbjdmR01UNmdjcER2blkySGhpMUNJUkt3TFhwOWRycWV1eG5QT0VHV3pvLWlIN3FHY0NNTkQtQjZnRGtDM0JHcTJpQlZFWnJBOUM?oc=5",
-      "publisher": "KONTAN",
-      "published_at_utc": "2026-12-15T22:02:16Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "PGEO"
-      ],
-      "sector": "energy",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
