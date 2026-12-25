@@ -1,7 +1,7 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-25T08:56:05.563231Z",
-  "status": "partial",
+  "updated_at_utc": "2026-12-25T16:30:24.274125Z",
+  "status": "ok",
   "covered_tickers": [
     "MEDC",
     "PGAS",
@@ -36,11 +36,59 @@
     "INTP",
     "INKP"
   ],
-  "scanned_feeds": 31,
+  "scanned_feeds": 32,
   "requested_feeds": 32,
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_3ffa265d88ff4492197d05",
+      "title": "Adhi Karya (ADHI) Terima Bantuan Dana Rp1 Triliun dari Danantara Asset Management - SWA.co.id",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb2VoRFJIT01acm5waThlMFozXzUwMXVRamxsMUFSZUIwN18xM1ZadnJHZzhVM3lZNEZpNmRzRENSWE5hb3U2RUxVZFBqMVBaZjBlcC1keTdqSEFwR3pjdGZYZlJqd3JpcElOQVVfRno3N2traFdMLXVyaXI5Y05VQWFQMkRJZzl1SFQ0S29CRVVIaVRQcmE3Qy1BVnBQaTF0QlBCcDNHSl9NZG5VRVE?oc=5",
+      "publisher": "SWA.co.id",
+      "published_at_utc": "2026-12-25T11:30:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADHI"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_8dbf3ac62a39573e168310",
+      "title": "Danantara Jamin Bank Garansi Rp 1 Triliun untuk Adhi Karya - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5icDU0QzEtQmIzYUtyTkRnVllEcTRRS0Eyb2pYbklxZ1g5c1FoTXJ5SDhGNS1WWXV0TU4wMkhZTk13UERqY1NIVW9JRXRpenJhNFZ5U3lxOFVzS3ZmLWV6cnliZmFBWE5sQm1n?oc=5",
+      "publisher": "cwibc.co.id",
+      "published_at_utc": "2026-12-25T10:43:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADHI"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_59e90deccfbce1e4317987",
+      "title": "Sepanjang Desember, UNTR Realisasikan Buyback 4,76 Juta Saham Rp116M - Emitennews.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUF6eVdIRjhqd0RQZFRfS3loeC1UVDc4MVZNbVZOR3NUbXJWUngzMTFLZEFOSzdxenlzVlY4UVhEZVNCUm9ibk02THpSQnBFZnFDYmdELXpPZTFGRm9VVVQ5MFh6NzZiU1RYV3I3aVdQRlpWS1Z0eW1wSmdNQVZvblI3U1ltTUdjWTc5NWk0TjJ4RjRRNHVDWHBzTW9VNFE?oc=5",
+      "publisher": "Emitennews.com",
+      "published_at_utc": "2026-12-25T09:26:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "UNTR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_f510e7e74701439a5d0740",
       "title": "Danantara Suntik Adhi Karya (ADHI) Melalui Skema Bank Garansi Rp 1 Triliun - The Econopost",
@@ -90,6 +138,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_606e6a3d5fdc7eb39988da",
+      "title": "Ekonomi China Mendorong Harga Nikel, Analis Rekomendasikan Beli Saham ANTM dan INCO - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41cTRyaXY3RXR3bW45dWxrOERVWGFEWlhPMjBTWmROU3dsOHk5ajhPSFBpNi0taEY4ZUdpazZhbktGX2s5c1V5VE51QXpNR0I5emxESUZRNm5YYmpLcEotMTd5Y1hDdw?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2026-12-24T22:46:14Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INCO"
+      ],
+      "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_00e20523d21fd2ebd29e4f",
       "title": "Beban Biaya Berpotensi Menyusut, Saham ANTM, INCO, AMMN, dan TINS Masih Prospektif - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GV1FqeGhERzREd2h5NDkzTXo1dU9xMVd5WVVSTGFKbnloZ3lSZk9neWJyN2N0eE0tVGdNTEgzQUJMUUJJWHR1emRJcU5NSVl5M3h0dWNXd3VxeVpSaTg1dGdLdmFLUQ?oc=5",
@@ -97,10 +161,43 @@
       "published_at_utc": "2026-12-24T21:16:31Z",
       "date_type": "rss_pubdate",
       "tickers": [
+        "AMMN",
         "ANTM",
         "INCO"
       ],
       "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_e1dbbefc1a3ba4082cebf8",
+      "title": "Saham GOTO Kian Dekat Indeks Global, Untuk Hari Ini Investor Perlu Beli atau Jual? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wYWlRVU9QWDc0Zkp2NmdveU5TMGlkNGMzUFlmajhpV05OZ3pwMXAyZF9iMDUyallsYV9DRFFDTGx1TTAtaVd6Wmp6cVlWZ1ljeTdqYzVMNXpSY0lOZUxpS0tnN2FOQQ?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2026-12-24T21:06:32Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "GOTO"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_66cc3957a9ccd7b422e797",
+      "title": "Cek Rekomendasi Teknikal Saham AADI, PWON, UNTR untuk Selasa (7/7) - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44Y0ZzTW5KNVpPaHUzbUl0cW8tVUFLa1k4Q1dFeFViQ2JVRGFDRTV3aTZXSEQzRGpQWmhoOHprNV9TU1lKZWVSUnRQMVRjZy01cUpYZFI2VUh2c1E0NkVPVWotRkNFQQ?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2026-12-24T21:06:12Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "UNTR"
+      ],
+      "sector": "manufacturing",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -3211,88 +3308,6 @@
       "date_type": "rss_pubdate",
       "tickers": [
         "SMGR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_e639c2570e3d68769ebcb3",
-      "title": "IHSG Melemah 0,29 Persen, SMGR dan ITMG Jadi Sorotan - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nYTFvU3hzSDlIRXNGNzVJRHlHeC04VFhXbDFHOXhRdFphV3ZUbHlRVkpIZVlWWWxlbHl2WHQ3aFFaaVJCX1lncWlOeG5aSHVfeXZKR0ZNVERwYk1LeXVWdVluQQ?oc=5",
-      "publisher": "Demokratis.co.id",
-      "published_at_utc": "2026-12-17T12:17:22Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "SMGR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_67047ee02d3f38d36401b2",
-      "title": "Simak Rekomendasi Teknikal Saham SMGR, ITMG, dan MBMA untuk Perdagangan Jumat (18/12) - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTVU1RFFiSGNhbmVsZXBTX0NYUUk2NVBFeFgxOGVnZEhyN04wdnh1NnAtVkJGM21sY0x0UTdEdUdQelVKVndHQmlJQ1R4b1h1QmdzenBZQTdpSmJyUFpqM19pNmp2RVd0SVZfUmtlNGc1MUotdWpMbEpqMUhBNUhzTTZabFViYWdPZWpXamdLdTdrd0I5TnI1RFNHaDZEbXNXMHFCdWhTc3FJQXBSRGZtWXBjTVpxejTSAa8BQVVfeXFMTjFXVm5JM2gzQUM5LTV5Y2ZUa1hkbm83R0NFVm45Tnl3WEw2RVNjR3VKUXdzNlJDZk96VVM1LU5mSkxKZVVkSU00RjN2SUFpWkdyNFpzam5aR2Z3eFpMemJCbUd5QzBDUGU3UFBYSmtKNXhodktsckItUnZDNmluWFVzeTRZNVpvTVRHMy1IaGFrMDV3OU9BaXJibUJDb1RGdEg2MUNSZGVLWDd2UnZRUQ?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-17T11:50:30Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ITMG",
-        "SMGR"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_af0eb50498a12c5d7e4b84",
-      "title": "Simak Rekomendasi Teknikal Saham SMGR, ITMG, dan MBMA untuk Perdagangan Jumat (18/12) - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xaGtHNVJWMms4YlY5U0Uwd1FKTnJDZnh1MU1TMjg0ZkgzM3NsbGdoa3RxVjZhTFY4a3dLMEhxWHU4NnNtelh3c0Y1d3lyMFUxWmdrVjR0MEJFRGxlZG9QWnRfcktwWWM?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-12-17T11:50:30Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ITMG",
-        "SMGR"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_6f4676af9e5f37a34bde31",
-      "title": "Asing Jual Bersih Saham Rp356 Miliar, BBRI dan BREN Paling Dilepas - Pintu",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvTFkyMi1ISVFhX3lkX3NTY0dyZFRHVDBLQXYwWGc3dUdnLW9lM0JPd2l2ZnV0OE0xUXZDd3NYVG1aTzJJRk1HX25raF9OREtnUnliaGNoWWI0a216RGxyTXNaZ3NSVWNSMm5lTg?oc=5",
-      "publisher": "Pintu",
-      "published_at_utc": "2026-12-17T10:05:33Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "BREN"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_a6769fc68e5f95d8b92f83",
-      "title": "IHSG Terkoreksi 0,29% ke 5.061, Top Losers LQ45: BBNI, INKP, GGRM, Kamis (17/12) - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVdtZGJfRnZ1bmJkbXYtNmZFS1B1WlNzSGY0aGFZTFdaT0pGN3ZfR05oWEEyeFpqWldYdzEydzhnMUl4UXZZSVB2d3haZmdocEN2bWxrTmJ3cjRRN2RwRjFfTVAyNnNhWlNZUnFHMjVTZWlybXg2bkhKRXRkVUVjWnhrUEwtRnJ0cDNQeFp3ZW5rNEtlcm9PY0dSUlVqc0N5UWFvUDFNOUbSAaABQVVfeXFMTlRDWDlrb0w0a09fbmc4YlpRQmJJNzNLT2Z6QnVhbU5tZTlLb05sZEVDWjhMN2FRRWNXSlVkYnExQUpuSU5aSDlzLXBQVEI1eUhzZGdPS2pNSEpPUzRkeUdadEswSnpOSTQ0N25YdElJZHAtTENKSXFINy1BcTlEblBsS0tSTjlJVUdya3ZPeFdLZUU4aHBDWk93alppUkt0dA?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-17T09:10:18Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "INKP"
       ],
       "sector": "manufacturing",
       "source": "public_google_news_rss",
