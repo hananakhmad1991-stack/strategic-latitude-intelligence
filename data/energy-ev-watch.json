@@ -1,6 +1,15 @@
 {
-  "checked_at_utc": "2026-12-25T01:44:29.417214+00:00",
+  "checked_at_utc": "2026-12-25T11:01:53.308082+00:00",
   "items": [
+    {
+      "category": "Motorcycles",
+      "title": "Seberapa Kuat Penjualan Sepeda Motor Listrik tanpa Insentif - Tempo.co",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80LTRoMkdoYmcyclNLTUwxUFdFWGRJeG5VVzFZWXpXNzBRLXBTTm1yY2wtRGY4Q0NodGJBRDdyWlp2NEE3UjZJUWlhQzY2N29WYWQwWnVMS05RaTRkNFhCV0d6U3BVc1lPNVRFbGpxTjc3MTdwSkVJVXhXMHJxcmc?oc=5",
+      "publisher": "Tempo.co",
+      "published_at_utc": "2026-12-24T06:30:00+00:00",
+      "source_status": "Attributable media",
+      "verification": "Unverified headline lead; inspect source document, observation period, units and legal effectiveness"
+    },
     {
       "category": "Policy",
       "title": "Pemprov Jatim Usul Evaluasi Pajak Kendaraan Listrik 0%, Tawarkan Insentif 50% - Bisnis.com - Surabaya",
@@ -34,15 +43,6 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON1R1b2FMMzRwLUhZWVZCcXVyWkJZeEluT2V4UW9DTXUwZjFPcXJ2UXNiR3NBV3dKdC0zUEUtSFBBT1VOSWJpU2tHcVFMN2VwNmdrcEozdllkaG5xbkJHMnRUYmVHNzZoZTRGOEZRVlA5NGxVMnZqSk56cTFIcGhNRUVsWjA?oc=5",
       "publisher": "KONTAN",
       "published_at_utc": "2026-12-20T23:58:35+00:00",
-      "source_status": "Attributable media",
-      "verification": "Unverified headline lead; inspect source document, observation period, units and legal effectiveness"
-    },
-    {
-      "category": "Motorcycles",
-      "title": "Industri Motor Listrik Bersiap Penuhi Target TKDN 60% pada 2027 - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObFhwYWZ6c05XZWMwZXJ0TmJZOHdlNnJGeTdxWlpldlJSTmhOaFMydWhOZjFjYUVoVzVXSE5iZGdCUlFyQWtsSFgtbEQya1NFbm9NbVFkY1hiUW52S2xvMVg2c01DWFBsZnJ5Z0dSVVBLZWYzMUt3bXZDUzhFWWNKdC1aQlg2bmpMWllueEhMUjdIdThGUzBwWlQ1VmNsZ9IBlwFBVV95cUxOX19QN2psRThPbkxPcDlXTUZ3RlRVZE8ycmotblBGd3NyaGd5RmRNMkEtM000MmF0UmxkNmM2RUtyWWpJU19VZTdkUEFVRFZncktVYkYwVm8zM2hpLUFOZG1CckVOLURoVmhIYmswSFQ2X0w3NXhuVUhZMFhUUWFlYk9BdTFKUHRmMjgwRzFtekZRbXZkZ2Jv?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-20T08:47:37+00:00",
       "source_status": "Attributable media",
       "verification": "Unverified headline lead; inspect source document, observation period, units and legal effectiveness"
     },
@@ -118,7 +118,12 @@
       "found": 0
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "category": "Industry",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+  ],
   "stale_previous_results": false,
   "scope": "Indonesian EV, charging, battery manufacturing and regulation — publicly attributable RSS headline discovery",
   "methodology": "Headlines are not verified article-body evidence. Publication times are NOT registration or incident dates. Legal changes require primary JDIH instruments; market statistics require matched GAIKINDO/SRUT/AISMOLI vintage.",
