@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-25T16:30:24.274125Z",
+  "updated_at_utc": "2026-12-25T21:34:55.563619Z",
   "status": "ok",
   "covered_tickers": [
     "MEDC",
@@ -41,6 +41,38 @@
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_aa5a8601d6173758ed18c6",
+      "title": "MEDC Perkuat Strategi Pendanaan - KONTAN",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVN3dHRGpYWDgzZkFRdEYyX3hPb3ZmMzRlU05rOUtxWlVhVUVQcS1OT2JFZEJxVUx2MVV3Q3RENzRZRkphdkx5ZlZFSzFCckxuZ0V4OEpQYXduNFh1alY0cVdxUVpQNXR0Ujdha3Z0U0ZHcXc?oc=5",
+      "publisher": "KONTAN",
+      "published_at_utc": "2026-12-25T21:30:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "MEDC"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_ddde4193cbf003d9b56d12",
+      "title": "10 Saham LQ45 PER Terendah & Tertinggi (23 Desember 2026), GOTO Naik 4,17% - kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSW9oT001T0FPdHo2WHZZcXZOTXM0NmNMUnlxdG5CMWdZZjlRbTNKVHI5SXlqczJtbFBiOUhPdTJGeFVqRE84WW0xOGJ5c0UzdDBwZjk2R2kxNEd1SDhSYjFrZ3NfRHJudHIzVTRLMklJWU90cHhUcGw5VFlhY3BzR1ZNMDdGQUxUWVJmVXhhM0d5UnhhQVdRMWhRYlJvUjZLSlF5SjhR?oc=5",
+      "publisher": "kontan.co.id",
+      "published_at_utc": "2026-12-25T21:23:19Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "GOTO"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_3ffa265d88ff4492197d05",
       "title": "Adhi Karya (ADHI) Terima Bantuan Dana Rp1 Triliun dari Danantara Asset Management - SWA.co.id",
@@ -145,6 +177,7 @@
       "published_at_utc": "2026-12-24T22:46:14Z",
       "date_type": "rss_pubdate",
       "tickers": [
+        "ANTM",
         "INCO"
       ],
       "sector": "minerals",
@@ -195,6 +228,7 @@
       "published_at_utc": "2026-12-24T21:06:12Z",
       "date_type": "rss_pubdate",
       "tickers": [
+        "AADI",
         "UNTR"
       ],
       "sector": "manufacturing",
@@ -3294,22 +3328,6 @@
         "MDKA"
       ],
       "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_05cd2275178f005365d56f",
-      "title": "Rekomendasi Teknikal Saham SMGR, ITMG, MBMA Jadi Panduan Trader di Perdagangan Jumat (18/12) - Inforiau",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzZnUU5tT0lnTjQ2ajNxcXc5ajJPVU1ZY2dVTDFDYkt4Nkp2NGlGdXFLajhIeGhweG5ZcFROZklYVTk4QTFUNnVuUzBjVzZZV0doa3R6MU03a1ZjYmhNNzRzcWwwSTdncjZQQmhreHd0U3ptMW1fbUotOE95bERIanRXWC0zNmFZaVFLMnd3b3U1Zk5NNTdleTAxZHVqZ19HdVdsVlM4eEFKaC1iOXBOTTNJZlpYaktXTnc?oc=5",
-      "publisher": "Inforiau",
-      "published_at_utc": "2026-12-17T18:21:38Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "SMGR"
-      ],
-      "sector": "manufacturing",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
