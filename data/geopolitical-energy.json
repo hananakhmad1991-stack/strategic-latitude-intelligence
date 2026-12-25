@@ -1,24 +1,7 @@
 {
-  "checked_at_utc": "2026-12-24T23:27:31.073946+00:00",
+  "checked_at_utc": "2026-12-25T05:58:16.273286+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
-    {
-      "topic": "Hormuz and Gulf energy",
-      "topic_id": "oil_shipping",
-      "type": "Maritime chokepoint",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "general",
-      "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - CNBC",
-      "publisher": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PblBBdUhlT3FDUFIxT0tXa3h0dVhYQ3VPa3BnZUtwWmM4anIyNmhDZHlZdnMyRVFjUldWTU4wd2YzejhVNkpBSlNDMHhIQmFxbENmdE5QWEJqQ19RTXJOS2NER0dyR2NxSkh3ZEdqYmgtYmNMZEU2c9IBfkFVX3lxTE5mdnVHMTRmeE00Y3R0RFlQMUZPY0JqSENnVWZwQ3d2Z05fUHAzZmZkQnF0b0U3cEg0QXY2Rm04aVlBLVRvendqTkpPWmYwMHR3b19odGtSNkpmZmNQcUlZWkZJdUxWNE5heHF1ZVpmM0JycVRoWDZFdG91YWFlQQ?oc=5",
-      "indexed_at_utc": "2026-12-23T04:46:00+00:00",
-      "impact_pathway": "Potential shipping disruption -> freight/insurance -> Indonesian fuel import costs",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
     {
       "topic": "Middle East energy infrastructure",
       "topic_id": "oil_supply",
@@ -64,7 +47,7 @@
       "subsector": "general",
       "title": "Indonesias Danantara unit to vet coal, palm oil exports from 2027 - ANTARA News",
       "publisher": "ANTARA News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUprYWhaTHRmVVV3enl1WVpqMUxubVlsUmtSc3NaNkNtd2swVG1ONXdTZ2t3MjRVTE81M2h1SE1keXh2d3Q4OGI5ZThqcXRBeHpFUktpYnJVRXotYnVoaXpZN3NTU0x4S0JZZzlfZHY0alVPNWZGTnZnNEFOY041MlozLXVydG9NYVBtaWtSbHVjeHc5OEN0d3NlWXg4Mk55bEhBNU82WmkzUdIBqgFBVV95cUxPLUprYWhaTHRmVVV3enl1WVpqMUxubVlsUmtSc3NaNkNtd2swVG1ONXdTZ2t3MjRVTE81M2h1SE1keXh2d3Q4OGI5ZThqcXRBeHpFUktpYnJVRXotYnVoaXpZN3NTU0x4S0JZZzlfZHY0alVPNWZGTnZnNEFOY041MlozLXVydG9NYVBtaWtSbHVjeHc5OEN0d3NlWXg4Mk55bEhBNU82WmkzUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzVtNnpMVlE2LWlMdWdCbHd6M0RfdDlfMHREWEpYZnZzSy1Fa0FKNGN1WjdVYmwyZ2p6WGlfaUxpZHl0bU91Yi1YNWxmSms2SEM3dGZWV016Qjh5LVMwLXlVa2V0bDBVeE1KZkFJYTRsTGlBeVpad0F3MkwtVlFmQkNRM29nSmdYRVJjNTYwazhZQlItRGxFenN2dVp3dDRyc1VsbtIBqgFBVV95cUxPLUprYWhaTHRmVVV3enl1WVpqMUxubVlsUmtSc3NaNkNtd2swVG1ONXdTZ2t3MjRVTE81M2h1SE1keXh2d3Q4OGI5ZThqcXRBeHpFUktpYnJVRXotYnVoaXpZN3NTU0x4S0JZZzlfZHY0alVPNWZGTnZnNEFOY041MlozLXVydG9NYVBtaWtSbHVjeHc5OEN0d3NlWXg4Mk55bEhBNU82WmkzUQ?oc=5",
       "indexed_at_utc": "2026-12-22T12:31:10+00:00",
       "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
@@ -120,36 +103,19 @@
       "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Geothermal and renewable financing",
-      "topic_id": "nre_geothermal",
-      "type": "NRE investment",
-      "sector": "nre",
-      "sector_tags": [
-        "nre"
-      ],
-      "subsector": "general",
-      "title": "Japan plans rapid renewable buildup to power AI data centers - Nikkei Asia",
-      "publisher": "Nikkei Asia",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUlfZGJmSk9vTTU4bmZvTzUyc0FFdWZUdDhzSkwyYm1abWRXQmxySFJRZFo0bXE2T0wxM1NHaE9BMGRxWWtGR2JMZ1hEYWFhbHZMRlV0R3daUnhBYmRUNDIwY2dEVnNTT2FyNy1QYUZJUjBvakZXUWl1emhPYWg0UlktLU93VmgxTEE0STFJbW5seWZvZVJzRElVaTNGS0FyNUE?oc=5",
-      "indexed_at_utc": "2026-12-21T18:31:00+00:00",
-      "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
     }
   ],
   "sector_counts": {
-    "oil_gas": 4,
+    "oil_gas": 3,
     "coal": 2,
-    "nre": 2,
+    "nre": 1,
     "electricity": 0,
     "cross_cutting": 0
   },
   "sector_taxonomy_version": "2026-10-15",
   "errors": [
     {
-      "topic": "Hormuz and Gulf energy",
+      "topic": "Red Sea and Bab el-Mandeb",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
