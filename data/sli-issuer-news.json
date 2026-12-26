@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-26T19:41:44.852062Z",
+  "updated_at_utc": "2026-12-26T23:37:33.948355Z",
   "status": "ok",
   "covered_tickers": [
     "MEDC",
@@ -41,6 +41,55 @@
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_51d737198eb4a989aae3ca",
+      "title": "Danantara Jamin Bank Garansi Adhi Karya Rp 1 Triliun untuk Dorong Proyek Infrastruktur - nwonline.or.id",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSW9fdzE0bWwtZFVXTU9OSDBFVU9xQ0hDNktsajdaUTgwN0xmOTlhVTQwLVZpV3BmbXFLbE5jOHpvVnBsVWo3a2Vpa0pXUkNhdWY0Y1ZKTWtkVUxJNlQ0Wlh2SVFKR3FvbEQ5cU9pQ2xFZ29wVnZkcFZZNWVZV0VFeTB3?oc=5",
+      "publisher": "nwonline.or.id",
+      "published_at_utc": "2026-12-26T23:32:14Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADHI"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_4225a7ea3b44ac8bc2ba4d",
+      "title": "Gelombang Dana Triliunan di Saham ADRO - investor.id",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEWF9qNEJvM2QxUl8xR1cxMXppTEtFa01NSzRTMGQ4T2psUUtMbkQ4cVFXWWgydEw1VVdha2p4QTlCbTRoazBMYjlhRWN1d0Njb0VBM1E5NHJRZlhDVXh6SmhqNmtUZFEtRXpwSW13M29DaVEtSjJ1anBmSjA?oc=5",
+      "publisher": "investor.id",
+      "published_at_utc": "2026-12-26T23:01:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_0cb9051fc401811f966586",
+      "title": "ITMG, SMAR, PTBA, BUMI, AALI Jadi Saham Paling Terdampak Tarif DSI - Bisnis.com - Market",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTW01dzRxTkFoZE9Yc3VkYU4tTlJWN095RXZrUTA3QVJoSzh5Wm00LVcyTS1JeGpZV0xLSzNKRkVnS0ROTklnLXJwT2pVMHBkV2tHVl9JRE94Qk1TMGU2MEVGa3p6ZXZIYjFTdk0ySmpjQk00dl92ZlRGM0V6VFpmaWlodHI4MjU3OEk3aHptSDZiQllIOEtTRVFCdDUteTlGV2I1ai1rUGNDR2E0MlNGQ1dVak4?oc=5",
+      "publisher": "Bisnis.com - Market",
+      "published_at_utc": "2026-12-26T21:56:21Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ITMG",
+        "PTBA"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_8bdfd62acd07355721b1ec",
       "title": "Misi Garuda Indonesia (GIAA) Keluar dari Turbulensi Kinerja - investor.id",
@@ -957,6 +1006,23 @@
         "PTBA"
       ],
       "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_b9ff6222b14f998b8b2560",
+      "title": "IHSG Terkoreksi Hari Ini (22/12), AMMN, TLKM hingga ANTM Tertekan - Data Indonesia.id",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLXBwZEtOMWdCTWFkd2VLbk14enJkY1pVX0JCaW9KVk0wQmc5cno1R3lGa0NoMVRRelBYM0Y1aGZwb0tyb0xOV0FXdi16LXVPMGVwZ1NkWWN1N2psbS1rMW1fUVZYakVHTEV0V1NqdEdKZFh6NFJ4ZHlEQ3JXYW9KMG5VSzV3TmQ3Mkk5SXlweUtnaUlKd0tlaTcxS3BuaTFQandXU0czcw?oc=5",
+      "publisher": "Data Indonesia.id",
+      "published_at_utc": "2026-12-23T04:01:48Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "AMMN",
+        "ANTM"
+      ],
+      "sector": "minerals",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -3020,39 +3086,6 @@
         "TLKM"
       ],
       "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_e1f5fd55295fc602165466",
-      "title": "Harga Batubara Bisa Tembus US$ 92 per Ton pada Kuartal I-2027, CGS Jagokan AADI - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMTFkVnFLSjBpTERDNDZEQnVlbUozM1dxeG1ja1hUSjN1MDZfdXBadnlrd2pEZnpzRUNpZkpNbUNSVV92TkJjRTA0ZjRuTk9DWm10MWRRTEF4QkdvODJFOTZFOFhSdDBvalJfZjM3bDZCUHZZOUZpcHVKYnRSSDRfazcwTHZWQnY0RDN6N3JpWkFkNmRmVUt4ZWstalR6b2RVNWxjbFBVQjFuUHJpTDk2My12WdIBqwFBVV95cUxQd1k4NWtfNDRsdi1HR0FsYTJMM21jQ3NOWGNXOWFfa29KQzN3SFpvNU9IcTI1UTVRb2p4NFpEcFJuRERueEF3NmloNi1MaUZ5LVd3c0RRUnh4TldZRGl6ZlR6dF9STDRueVk4ZFlCR3NiYWsxcjBTUnE2ckY0TDNwSHZIRmUyVk56b3Y3MHNWUUF5cDVEeG5HZ0ZSTHh1T2tLdzJEUm1XTDd6WEU?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-18T23:35:03Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "AADI"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_6fc0c9cdd6189cee9b059e",
-      "title": "INDF-ICBP Pastikan Aksi Buyback Saham Tidak Langgar Aturan Free Float - IDX Channel",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3d4YnZHdGc5UUY1SHN0Y1pVaGV3RlROU3REYkpXTzFjbWJXSVhlci1qWEp6RW1LX3ZWV0FNNjJ6Wk1IZXVzc3pDM1lPNXhCbTRhUkpwZ1dvVWlTNjc1Wm4xZjEtaHd6eU1sWVQtWF9LUW5tT0Q5MFIwS2o4bi0wUHJpNFh0QWdzalJtWEhaMFF5U1NyYkZtVmp3Vnh1bzRGSUhBZHZwNWxuUQ?oc=5",
-      "publisher": "IDX Channel",
-      "published_at_utc": "2026-12-18T22:37:30Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ICBP",
-        "INDF"
-      ],
-      "sector": "food",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
