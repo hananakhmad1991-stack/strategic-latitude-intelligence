@@ -1,7 +1,24 @@
 {
-  "checked_at_utc": "2026-12-25T23:58:51.911346+00:00",
+  "checked_at_utc": "2026-12-26T05:51:28.008519+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
+    {
+      "topic": "Middle East energy infrastructure",
+      "topic_id": "oil_supply",
+      "type": "Infrastructure",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "general",
+      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "indexed_at_utc": "2026-12-24T16:20:32+00:00",
+      "impact_pathway": "Verified production/export outage -> supply balances -> global crude and ICP exposure",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
     {
       "topic": "Middle East energy infrastructure",
       "topic_id": "oil_supply",
@@ -20,19 +37,19 @@
       "status": "Unverified aggregated news lead"
     },
     {
-      "topic": "Middle East energy infrastructure",
-      "topic_id": "oil_supply",
-      "type": "Infrastructure",
+      "topic": "Asian LNG and gas",
+      "topic_id": "lng_asia",
+      "type": "Gas supply",
       "sector": "oil_gas",
       "sector_tags": [
         "oil_gas"
       ],
-      "subsector": "general",
-      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-      "indexed_at_utc": "2026-12-24T16:20:32+00:00",
-      "impact_pathway": "Verified production/export outage -> supply balances -> global crude and ICP exposure",
+      "subsector": "gas_lng",
+      "title": "Japan eyes $3.7bn in investment to revive LNG carrier construction - Nikkei Asia",
+      "publisher": "Nikkei Asia",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYjlzdkkyNEliX3VwRkc5MnRlMTlvZTFicmdDYXI3cXpZUFFVQ015ZDhoRjVNLWRUTkExQ19IUk44Wm51NDdqVzR3NjA1Q0NKSkUzM0lrczI1N3FqLWlrbVVFUTFKblE3Ynl3SVQzZmV1T3dQdWtlZ29zWGgyd1V5cExsa2JuVmNUWXZFME1Td25KLUxoWFhFNXhaVndYN2lLdTAxRHQzaTVLTFNCQmxCMlJ1TQ?oc=5",
+      "indexed_at_utc": "2026-12-25T18:38:00+00:00",
+      "impact_pathway": "Gas supply changes -> Asian LNG pricing -> power and industrial costs",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -88,6 +105,23 @@
       "status": "Unverified aggregated news lead"
     },
     {
+      "topic": "Coal exports and Asian import demand",
+      "topic_id": "coal_markets",
+      "type": "Coal trade",
+      "sector": "coal",
+      "sector_tags": [
+        "coal"
+      ],
+      "subsector": "general",
+      "title": "Indonesia imposes 0.5% additional fee on coal, CPO, nickel exports - The Jakarta Post",
+      "publisher": "The Jakarta Post",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU9iMFd3c2FwQl84U3pHaXJ0d0ZOWFhmYU90c3RoQVFleFBHWm0wQXpmYlktdkZEME1iZ193RnFGMVE0VXNzTk9uT1h3WUo0dFF2OEhtSTJrcmd0cVVwbzBaSFI4bWFiY1lfVkdmY0hKTF9wY09rcjkxSzVqSENHQ05OWkRkVzZrX045MkZJYTRkQWVUQWQ1NWQxN1RwX1Y4djBRVldZM3lKUm0wS2lfQzl3bw?oc=5",
+      "indexed_at_utc": "2026-12-22T03:27:26+00:00",
+      "impact_pathway": "Asian coal import shifts -> Indonesian exporter revenues, DMO opportunity cost and benchmark prices",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
       "topic": "Geothermal and renewable financing",
       "topic_id": "nre_geothermal",
       "type": "NRE investment",
@@ -133,15 +167,15 @@
       "title": "SAF vs Jet Fuel Pricing: Airline Insights - Argus Media",
       "publisher": "Argus Media",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX1pBYkNBdGk0UzJ3dXNEYnRqUGE4dHdJWFdKY1BDLXd3ZHNGZUR1cUJGWVFiRDJudmRZUjN6M3E1RkVubURYbENEYmhGVm94LTRYSVFIYUpGdGpLYUdObmhya3pDMjFuNmhvRWdZTTRIY2NUNVYtY0Y5dWMyNWVUT3dxMGV6a3lJTzhqWFBPZzE2YWtxZV9zcGJZVnpBNlhFc243WXFrTHFYRXk5MEhaREVHN2dFaFpjNUpzYl82MlJzZw?oc=5",
-      "indexed_at_utc": "2026-12-25T12:14:37+00:00",
+      "indexed_at_utc": "2026-12-26T03:59:23+00:00",
       "impact_pathway": "International biofuel demand and standards -> Indonesian palm oil, FAME and bioethanol prices",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     }
   ],
   "sector_counts": {
-    "oil_gas": 3,
-    "coal": 2,
+    "oil_gas": 4,
+    "coal": 3,
     "nre": 3,
     "electricity": 0,
     "cross_cutting": 0
