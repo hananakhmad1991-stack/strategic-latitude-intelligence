@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-25T21:34:55.563619Z",
+  "updated_at_utc": "2026-12-26T01:45:08.779810Z",
   "status": "ok",
   "covered_tickers": [
     "MEDC",
@@ -41,6 +41,22 @@
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_e49edb9fa4434efbbe40af",
+      "title": "Garuda Indonesia (GIAA) Fokus Memperbaiki Kondisi Keuangan - KONTAN",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSTkxajZQOS01OW9QTV9CaWdmNkdUQ1ZNOGFDOGdaaDF0U1I5a0J6aGhNT1NDUFkwQW1UY051VXRCNTNUSTN0UkROZkc2N0pkYTNKdmtLSVNfeFptdkhJRVlUTzFQbXQ4a1FmWGYzMVE2Nk9sSl91Z3YxZUZkUGUtc09MQkU3MGd0X2JSQ2hZRnRpS3pO?oc=5",
+      "publisher": "KONTAN",
+      "published_at_utc": "2026-12-25T22:20:14Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "GIAA"
+      ],
+      "sector": "transport",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_aa5a8601d6173758ed18c6",
       "title": "MEDC Perkuat Strategi Pendanaan - KONTAN",
@@ -549,7 +565,8 @@
       "published_at_utc": "2026-12-23T14:22:09Z",
       "date_type": "rss_pubdate",
       "tickers": [
-        "INKP"
+        "INKP",
+        "TLKM"
       ],
       "sector": "manufacturing",
       "source": "public_google_news_rss",
@@ -3243,88 +3260,6 @@
       "date_type": "rss_pubdate",
       "tickers": [
         "INCO",
-        "MDKA"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_215615e79a4ec465c0f492",
-      "title": "United Tractors (UNTR) Alihkan Piutang Acset Rp1,22 Triliun - Bisnis.com - Market",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNGNDeXdLTU9Lc2ZZNnhqdU83U25TOWhZcjMyekx6WDZHRzZnT08yVHdnM25xWnR3TThVRG1fYVlBc0VzWkc5Yno2TjFhbUxtY19QTDZjV2tfUzdneUZDeHhjNW5HVVNFQlQ4c1FkcXU2aWNnN01RWW1ET2RSQm11OTB2ZThxM2hIWmpmNkNUeXBka2ZRMldrSS1FWFF2cHE4MzdMZGRzLWs4MHYy?oc=5",
-      "publisher": "Bisnis.com - Market",
-      "published_at_utc": "2026-12-18T01:09:25Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "UNTR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_fffe604f315eb0093d4554",
-      "title": "Saham ASII, AADI, TLKM Jadi Buruan Investor Asing di Tengah Pelemahan IHSG - Bisnis.com - Market",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRzNSdWVaaWJwbzg1OHlmelBBQkZtRmNPM0FLajU4OEJYWXB4LXRKZ285S1o2alpQLTBYUnJGV2lJLTJjVm9XQkNQbXR2Ykt0dEVKT0d3d2g1VklIel9FaU9tNlJvaEhpQklnLXNIY0ltWHhySmF2ZDBtSWZZODFXZGN6NTZGR3hISlR1SmRRbEw2THNyaFJYX3ZoSTB2eGtLRjc3dzdOMDNqWUlhNDg0SWRLc3FVMkhhaEx3emZUbw?oc=5",
-      "publisher": "Bisnis.com - Market",
-      "published_at_utc": "2026-12-18T01:00:47Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "AADI",
-        "TLKM"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_9b81e73c56a17d40b72f2f",
-      "title": "IHSG Rentan Turun di Bawah Level 5.000, Cek Saham ANTM–DEWA - Bisnis.com - Market",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTHhnZ204NlZ1aE1iY2xxZVlLNGhSTVYzTnFKTTUtdWlYWWVMT0JGUHYwX2Jxb3Z0QUhhd3hHd3Z0X0d0QjNFVERNSXpnejVTS1hlRkV4cTBXa2U4WWdPenZFa19CWlNibWJFOUFoQWdUd1BwQWtid1NBUkM1cHptbkQtQksyX3RURFgtWHh4ZUc1MkhRT3lJbFRPRUhDeXdoNkQ1RXZjWlNzSjA?oc=5",
-      "publisher": "Bisnis.com - Market",
-      "published_at_utc": "2026-12-18T00:34:35Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ANTM"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_e1d35500a10b81b64aa9c8",
-      "title": "IHSG Dibayangi Tekanan Jual, Menu Saham Hari Ini Ada AADI, RATU hingga MBMA Masuk - Suara.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZWFrREtpbS0zZlBmMEFhY1hDYm9xQ0ViY3dWZ2Y2VXQ0WjlocENUaTdYdFFTSmR1TkVRZFV4Y2VWSTVMeGh2NmwxZERUUnFUX0RJLVpIZUxRQmx3dW9IaWFQR0dwQjVMVFRiSGhSWDV5LXU5YldSb00xWWxQU1g5NTQzYXJoT0NYTE81ZkphSGhVSDVQbldaWGJPdmxtSEZpQWJFVXR1ZkhxeUV0anJEQUpaVV9uR0pPYXNITmV5ZWFzaE9v0gHEAUFVX3lxTE1lYWtES2ltLTNmUGYwQWFjWENib3FDRWJjd1ZnZjZVdDRaOWhwQ1RpN1h0UVNKZHVORVFkVXhjZVZJNUx4aHY2bDFkRFRScVRfREktWkhlTFFCbHd1b0hpYVBHR3BCNUxUVGJIaFJYNXktdTliV1JvTTFZbFBTWDk1NDNhcmhPQ1hMTzVmSmFIaFVINVBuV1pYYk92bG1IRmlBYkVVdHVmSHF5RXRqckRBSlpVX25HSk9hc0hOZXllYXNoT28?oc=5",
-      "publisher": "Suara.com",
-      "published_at_utc": "2026-12-18T00:21:55Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "AADI"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_f027344961bec3c4e632d7",
-      "title": "IHSG Jejak 5.000, Serok Saham JSMR, MDKA, dan TPIA - Emitennews.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWR0THhSeVNWdXBYbTJ0anNRRHZSZWZBUlJvS3RFM2tQdzdlOHVhM1hwNjlTaVhEMHd6ektWTmV4MVduaklPWW5BNkNtdkQ0MmdmQ1BsWDhQS0g0Q0x0Sk9hYmlVcVpWS1hJTy1FWDVma1ZOalNlSlB0UE5majFyeDRLN0c?oc=5",
-      "publisher": "Emitennews.com",
-      "published_at_utc": "2026-12-17T23:53:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "JSMR",
         "MDKA"
       ],
       "sector": "minerals",
