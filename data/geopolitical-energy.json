@@ -1,7 +1,24 @@
 {
-  "checked_at_utc": "2026-12-26T18:04:47.033672+00:00",
+  "checked_at_utc": "2026-12-26T21:48:49.728594+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
+    {
+      "topic": "Asian LNG and gas",
+      "topic_id": "lng_asia",
+      "type": "Gas supply",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "gas_lng",
+      "title": "Middle East LNG shipping recovers to 50% of precrisis level - Nikkei Asia",
+      "publisher": "Nikkei Asia",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEJnZDJ5cW5uWHA5LU5mSktydzJVMzFXQ0VLWVpRRGpMeEZHSmdWZ3hjQzhJaXJUbDJBOWtuRGc2Z2pqbmhnZnBocXpiaGZCc3RyU2hWbm16RTJXMGVuUUxKa3pwZjlXemR6b0pMR1hwZTM4R19HeUpmUURlVDgzSHhuX3BMVlJ0Y0VESllEZmN4Q2tzUHNwSldWekZ0VEE?oc=5",
+      "indexed_at_utc": "2026-12-26T21:26:00+00:00",
+      "impact_pathway": "Gas supply changes -> Asian LNG pricing -> power and industrial costs",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
     {
       "topic": "Asian LNG and gas",
       "topic_id": "lng_asia",
@@ -50,23 +67,6 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzVtNnpMVlE2LWlMdWdCbHd6M0RfdDlfMHREWEpYZnZzSy1Fa0FKNGN1WjdVYmwyZ2p6WGlfaUxpZHl0bU91Yi1YNWxmSms2SEM3dGZWV016Qjh5LVMwLXlVa2V0bDBVeE1KZkFJYTRsTGlBeVpad0F3MkwtVlFmQkNRM29nSmdYRVJjNTYwazhZQlItRGxFenN2dVp3dDRyc1VsbtIBqgFBVV95cUxPLUprYWhaTHRmVVV3enl1WVpqMUxubVlsUmtSc3NaNkNtd2swVG1ONXdTZ2t3MjRVTE81M2h1SE1keXh2d3Q4OGI5ZThqcXRBeHpFUktpYnJVRXotYnVoaXpZN3NTU0x4S0JZZzlfZHY0alVPNWZGTnZnNEFOY041MlozLXVydG9NYVBtaWtSbHVjeHc5OEN0d3NlWXg4Mk55bEhBNU82WmkzUQ?oc=5",
       "indexed_at_utc": "2026-12-22T12:31:10+00:00",
       "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Global crude oil & OPEC supply",
-      "topic_id": "oil_supply",
-      "type": "Oil markets",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "general",
-      "title": "Trading Heavyweights Help Keep Oil Flowing Through Hormuz - Energy Intelligence",
-      "publisher": "Energy Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXMGtmVUhCaXR3bWVuN0NmYjd2blU0RHRFVmtNVDFXM3dhdXduR1h2eDVBejJvNjdldUpnOFZJSlhSNFM4dUJYbFJnSHhPd3ZTLUJKRHhzZkVfRWlFVFM0Zkl5ZU5lcG5RMlRScHlicVNaUQ?oc=5",
-      "indexed_at_utc": "2026-12-24T21:03:57+00:00",
-      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
