@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-27T05:53:30.907199+00:00",
+  "checked_at_utc": "2026-12-27T13:28:18.297395+00:00",
   "verification_method": "Cabinet + ministry-source matching for ministers, role-linked ESDM leadership profile for director generals, expanded Pertamina/PLN/DPR/DPD/Presidential adviser public-source scans for candidate changes. News headlines cannot auto-replace non-government officeholders.",
   "current_actor_count": 70,
   "official_sources_checked": 22,
@@ -12,15 +12,6 @@
       "publisher": "ANTARA News Riau",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWhwRlozUDc4UHpOZ2UzNUZIVVhXVEFOQmc0UklwSVV0VXB6NEFpaElBenJHYXgwNXdZN08tdnIzTjdkQXpKRkpuN2tQOFFKeGp5VmtwVnFlUm5SRV8yR0RLWVk0N3hCc2U0LUVlR0dYS0U2b3ZHLVp2TTBIYXkwTEFfSUJ0dmJHSkI3YmVZRUVNMHZaYUJpbWNtWXA5TEFNVnotZVl1eXVQMXBOeGlsWElVLTVjTk01TVUwU0ppcTRWOXM?oc=5",
       "published_at_utc": "2026-12-25T04:27:36+00:00",
-      "verified": false,
-      "status": "Appointment headline candidate only"
-    },
-    {
-      "topic": "Upstream and downstream bodies",
-      "title": "Tegaskan Bukan Pengangkatan Definitif, BKPSDM Jelaskan SK Plt Kepala SDN Palembang Berdurasi Tiga Bulan - Sonora.id",
-      "publisher": "Sonora.id",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZmt5NzBINUhFUElMcmwtWDVnZV81c2VxMExjMGlSU1hXQ190ZUk1TEZJRVpGOWlJS3c1bG55ZXNTaFhTWkFhRzNJdV9TOVpDNDFIcGFuWEM2Y2FCZFVXUHR6ajN6RFVaVThtem5hLVhiejNPT2p0NzN4YVRsS2xsbGVUUUpZcEt0YllLVjVaTlFJRXpWZXhKdGRia0VaaHBGX3U3Vm55MXZ4blJjMXBVTGoyVWJlZWhtcUJkLVMzWkZHV0dLT0c3S2x4b0o2VWtQUmt6NGZ3?oc=5",
-      "published_at_utc": "2026-12-24T03:23:00+00:00",
       "verified": false,
       "status": "Appointment headline candidate only"
     },
@@ -124,6 +115,15 @@
       "status": "Appointment headline candidate only"
     },
     {
+      "topic": "DPD Regional Energy Committees",
+      "title": "Sidang Paripurna MPR Diinterupsi Anggota DPD - Kantor Berita Kemanusiaan",
+      "publisher": "Kantor Berita Kemanusiaan",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUY3JWVGUyci14UVlrZVVuWW1FVzFFdGJlMDloSkNFSTVzSHg0YVRlNTFVdUlqMHNhbUNkMXdSSjNlSTQ1Ti1CNzdjS2xTYVp5ZGotT2dON1I2TDBFWVM2aVVOd1B5R2xhMVVMRA?oc=5",
+      "published_at_utc": "2026-12-11T08:16:01+00:00",
+      "verified": false,
+      "status": "Appointment headline candidate only"
+    },
+    {
       "topic": "Cabinet reshuffle",
       "title": "Presiden Prabowo Hadiri Pelantikan Andi Amran Sulaiman sebagai Wapres Sisa Masa Jabatan 2024–2029 - Kementerian Sekretariat Negara",
       "publisher": "Kementerian Sekretariat Negara",
@@ -221,8 +221,11 @@
     {
       "actor": "BPH Migas",
       "primary_source": "https://www.bphmigas.go.id/komite/",
-      "status": "source-unavailable",
-      "error": "URLError: <urlopen error timed out>"
+      "status": "source-available-review-needed",
+      "bytes_read": 146065,
+      "last_published_person": "Wahyudi Anas",
+      "listed_person_appears_in_source": true,
+      "interpretation": "Source has candidate name; does not prove the role is still held (especially archival news)."
     },
     {
       "actor": "BPMA — Aceh",
@@ -270,7 +273,7 @@
       "actor": "DPR RI · Komisi XII — energi, SDA, lingkungan, investasi",
       "primary_source": "https://www.mpr.go.id/berita/cost-recovery-skk-migas-mekeng",
       "status": "source-available-review-needed",
-      "bytes_read": 99450,
+      "bytes_read": 99455,
       "last_published_person": "Melchias Markus Mekeng",
       "listed_person_appears_in_source": true,
       "interpretation": "Source has candidate name; does not prove the role is still held (especially archival news)."
@@ -279,7 +282,7 @@
       "actor": "DPR RI · Komisi VI — BUMN",
       "primary_source": "https://www.dpr.go.id/",
       "status": "source-available-name-not-found",
-      "bytes_read": 853888,
+      "bytes_read": 853889,
       "last_published_person": "Anggia Erma Rini",
       "listed_person_appears_in_source": false,
       "interpretation": "No matching name in source; may be an old article, generic homepage or site formatting issue. Do not infer a leadership change without a current role-linked official appointment."
@@ -346,10 +349,6 @@
     {
       "source": "https://www.skkmigas.go.id/",
       "error": "HTTPError: HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "https://www.bphmigas.go.id/komite/",
-      "error": "URLError: <urlopen error timed out>"
     },
     {
       "source": "https://www.bpma.go.id/",
