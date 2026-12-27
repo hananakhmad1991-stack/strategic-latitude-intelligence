@@ -1,7 +1,7 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-27T16:57:53.757353Z",
-  "status": "ok",
+  "updated_at_utc": "2026-12-27T21:25:45.486581Z",
+  "status": "partial",
   "covered_tickers": [
     "MEDC",
     "PGAS",
@@ -36,7 +36,7 @@
     "INTP",
     "INKP"
   ],
-  "scanned_feeds": 32,
+  "scanned_feeds": 31,
   "requested_feeds": 32,
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
@@ -50,6 +50,22 @@
       "date_type": "rss_pubdate",
       "tickers": [
         "ADHI"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_a71d9ec4842d1f7fa2aaef",
+      "title": "Pemegang Obligasi WIKA Setuju Skema Baru, Rapat 30/12 Jadi Penentu - Emitennews.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVkxoTV83WVZkZXhPWEpHTExDeDRaM19FZVdvMU1kYXVYQktBUEF0dE5MYnhfMGFScThsaWhHY0RvM2FRRlhFQkF1UVdqZ3ZydmlyZ2JsMXB6Z0E4VkFqTVIzTjViU2hycGVfWk1VVmJuQklHbzFiQTU3RDFTYVZ0Ri1FVWFWNmxXbVphQjVFZFRFUHllclR3RWVoTGY?oc=5",
+      "publisher": "Emitennews.com",
+      "published_at_utc": "2026-12-27T14:36:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "WIKA"
       ],
       "sector": "infrastructure",
       "source": "public_google_news_rss",
@@ -3317,22 +3333,6 @@
         "TLKM"
       ],
       "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_a0e777f5c1f6237571d086",
-      "title": "IHSG Rawan Terkoreksi, Saham RAJA, PGEO, HRTA, dan CMRY Layak Dicermati - Fenesia Media Digital",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZVdseUJVY3NFSlZ0dEYzdXAweTNFRExyRGwwaHNTNy1pZlprci1zNWt6NlIzT0swSC0xVFl3WEw4VVhpWlRpWnd5VGNRLVNLdWRvLXNyZDlpNVNrenBnb2p1blZjSlY4enlzd01rSl9BSC1wZ1puUEZzeHBpdGp2eDUtRkpUMkFzdUZVUkxFdTNTZ9IBlwFBVV95cUxPX2lRT2NQTUVNTGNUczVsVmNoa1M4RlpsenFsdFJFLUo1R3hybmtYVkdKVWNsUkRPLVEzZm1SZi1Nd2ZQZ3A4TnRLUkhMMm1mdFQzaDVtNnIxMEtlMW92SmNXQ0NkbTV3MWhJYmJXd2xBbWhmenFlZ3ZJVGs5b1c5eWlTTUhnYVVxZDhmOFNqQnB2NG4xdG1F?oc=5",
-      "publisher": "Fenesia Media Digital",
-      "published_at_utc": "2026-12-19T17:22:40Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "PGEO"
-      ],
-      "sector": "energy",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
