@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-27T08:48:53.896502+00:00",
+  "checked_at_utc": "2026-12-27T16:10:02.918675+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
     {
@@ -54,19 +54,19 @@
       "status": "Unverified aggregated news lead"
     },
     {
-      "topic": "Global coal and energy policy",
+      "topic": "Coal exports and Asian import demand",
       "topic_id": "coal_markets",
-      "type": "Coal markets",
+      "type": "Coal trade",
       "sector": "coal",
       "sector_tags": [
         "coal"
       ],
       "subsector": "general",
-      "title": "Indonesias Danantara unit to vet coal, palm oil exports from 2027 - ANTARA News",
-      "publisher": "ANTARA News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzVtNnpMVlE2LWlMdWdCbHd6M0RfdDlfMHREWEpYZnZzSy1Fa0FKNGN1WjdVYmwyZ2p6WGlfaUxpZHl0bU91Yi1YNWxmSms2SEM3dGZWV016Qjh5LVMwLXlVa2V0bDBVeE1KZkFJYTRsTGlBeVpad0F3MkwtVlFmQkNRM29nSmdYRVJjNTYwazhZQlItRGxFenN2dVp3dDRyc1VsbtIBqgFBVV95cUxPLUprYWhaTHRmVVV3enl1WVpqMUxubVlsUmtSc3NaNkNtd2swVG1ONXdTZ2t3MjRVTE81M2h1SE1keXh2d3Q4OGI5ZThqcXRBeHpFUktpYnJVRXotYnVoaXpZN3NTU0x4S0JZZzlfZHY0alVPNWZGTnZnNEFOY041MlozLXVydG9NYVBtaWtSbHVjeHc5OEN0d3NlWXg4Mk55bEhBNU82WmkzUQ?oc=5",
-      "indexed_at_utc": "2026-12-22T12:31:10+00:00",
-      "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
+      "title": "COMMENTARY: Writing coal's obituary? Asia's three biggest users say not so fast - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNC1HUHFwVU8zZTBzdTBDQjUtRW9EV3hmLWV1eHpIcWxPYURVbDE2SkRyanQ3WjEwUFBjX0dZajBEUmxVcHRfMzNBaVhVSzNqV3ZZSVlsWUVRMXpCVnhvRUI4SVM5d0djNlpWWDVQNmlCTzFQaXhyaFlLR1dUQnJ5VTJTWmxHaVhieHJ0QTEtMzJfODdyWEtjZS1iRTJYRVNIMFZjX1RLcldXSlEwUUlBb0JodGJEUEw5WHFYMnlnb2VOaU9meXRvSnM4VGJtZw?oc=5",
+      "indexed_at_utc": "2026-12-23T01:09:32+00:00",
+      "impact_pathway": "Asian coal import shifts -> Indonesian exporter revenues, DMO opportunity cost and benchmark prices",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -86,36 +86,19 @@
       "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Biofuels and international mandates",
-      "topic_id": "nre_biofuels",
-      "type": "Bioenergy trade",
-      "sector": "nre",
-      "sector_tags": [
-        "nre"
-      ],
-      "subsector": "bioenergy",
-      "title": "SAF vs Jet Fuel Pricing: Airline Insights - Argus Media",
-      "publisher": "Argus Media",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX1pBYkNBdGk0UzJ3dXNEYnRqUGE4dHdJWFdKY1BDLXd3ZHNGZUR1cUJGWVFiRDJudmRZUjN6M3E1RkVubURYbENEYmhGVm94LTRYSVFIYUpGdGpLYUdObmhya3pDMjFuNmhvRWdZTTRIY2NUNVYtY0Y5dWMyNWVUT3dxMGV6a3lJTzhqWFBPZzE2YWtxZV9zcGJZVnpBNlhFc243WXFrTHFYRXk5MEhaREVHN2dFaFpjNUpzYl82MlJzZw?oc=5",
-      "indexed_at_utc": "2026-12-26T03:59:23+00:00",
-      "impact_pathway": "International biofuel demand and standards -> Indonesian palm oil, FAME and bioethanol prices",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
     }
   ],
   "sector_counts": {
     "oil_gas": 3,
     "coal": 1,
-    "nre": 2,
+    "nre": 1,
     "electricity": 0,
     "cross_cutting": 0
   },
   "sector_taxonomy_version": "2026-10-15",
   "errors": [
     {
-      "topic": "Red Sea and Bab el-Mandeb",
+      "topic": "Hormuz and Gulf energy",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
