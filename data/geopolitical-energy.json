@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-27T16:10:02.918675+00:00",
+  "checked_at_utc": "2026-12-27T20:41:01.227822+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
     {
@@ -37,40 +37,6 @@
       "status": "Unverified aggregated news lead"
     },
     {
-      "topic": "Asian LNG and gas",
-      "topic_id": "lng_asia",
-      "type": "Gas supply",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "gas_lng",
-      "title": "Japan eyes $3.7bn in investment to revive LNG carrier construction - Nikkei Asia",
-      "publisher": "Nikkei Asia",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYjlzdkkyNEliX3VwRkc5MnRlMTlvZTFicmdDYXI3cXpZUFFVQ015ZDhoRjVNLWRUTkExQ19IUk44Wm51NDdqVzR3NjA1Q0NKSkUzM0lrczI1N3FqLWlrbVVFUTFKblE3Ynl3SVQzZmV1T3dQdWtlZ29zWGgyd1V5cExsa2JuVmNUWXZFME1Td25KLUxoWFhFNXhaVndYN2lLdTAxRHQzaTVLTFNCQmxCMlJ1TQ?oc=5",
-      "indexed_at_utc": "2026-12-25T18:38:00+00:00",
-      "impact_pathway": "Gas supply changes -> Asian LNG pricing -> power and industrial costs",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Coal exports and Asian import demand",
-      "topic_id": "coal_markets",
-      "type": "Coal trade",
-      "sector": "coal",
-      "sector_tags": [
-        "coal"
-      ],
-      "subsector": "general",
-      "title": "COMMENTARY: Writing coal's obituary? Asia's three biggest users say not so fast - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNC1HUHFwVU8zZTBzdTBDQjUtRW9EV3hmLWV1eHpIcWxPYURVbDE2SkRyanQ3WjEwUFBjX0dZajBEUmxVcHRfMzNBaVhVSzNqV3ZZSVlsWUVRMXpCVnhvRUI4SVM5d0djNlpWWDVQNmlCTzFQaXhyaFlLR1dUQnJ5VTJTWmxHaVhieHJ0QTEtMzJfODdyWEtjZS1iRTJYRVNIMFZjX1RLcldXSlEwUUlBb0JodGJEUEw5WHFYMnlnb2VOaU9meXRvSnM4VGJtZw?oc=5",
-      "indexed_at_utc": "2026-12-23T01:09:32+00:00",
-      "impact_pathway": "Asian coal import shifts -> Indonesian exporter revenues, DMO opportunity cost and benchmark prices",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
       "topic": "Geothermal and renewable financing",
       "topic_id": "nre_geothermal",
       "type": "NRE investment",
@@ -89,8 +55,8 @@
     }
   ],
   "sector_counts": {
-    "oil_gas": 3,
-    "coal": 1,
+    "oil_gas": 2,
+    "coal": 0,
     "nre": 1,
     "electricity": 0,
     "cross_cutting": 0
