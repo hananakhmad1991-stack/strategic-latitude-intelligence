@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-27T21:25:45.486581Z",
+  "updated_at_utc": "2026-12-28T01:41:05.738294Z",
   "status": "partial",
   "covered_tickers": [
     "MEDC",
@@ -36,11 +36,109 @@
     "INTP",
     "INKP"
   ],
-  "scanned_feeds": 31,
+  "scanned_feeds": 29,
   "requested_feeds": 32,
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_f9c33eb874467306da193c",
+      "title": "Tekanan BREN, Kapitalisasi Saham HSC Di BEI Terkoreksi 0,88% Pada 23 Desember - Nahdlatul Wathan Online",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VZFJlV1ZjUTJvOE55LXJjS3Rzel9TREs0NEt6NWEyZWlGWFVBbFk2dHZwRS1GTDFwT3B3SThUdTNwaXpYZG5HbWJNUGtnNlIzZnJSU2ZfZUdzS3R2UnJzb3RtRXZ2RGV3QzVsTU5DQWdUa1AwZy1Ca2ZVTFZOUQ?oc=5",
+      "publisher": "Nahdlatul Wathan Online",
+      "published_at_utc": "2026-12-27T23:46:26Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "BREN"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_92082b221d01ca21f4635d",
+      "title": "Saham HSC Susut Kapitalisasi 0,88% pada 23 Desember, Saham BREN Menekan - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUTnNIaGlGN1JONGlDdF9aOVRCOEN5NXR1RUVsWVNZa212UktQaHJOZmlBaTJ3M3BJNXA0TWZ5TUpFR0JYSmp3blZkUUhDOTl2anhkTjVvZVZ4MjQzd0dlNXRyMmk0UQ?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2026-12-27T22:22:31Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "BREN"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_cccaa27aafb4653ed43958",
+      "title": "Rekomendasi Empat Saham Batubara, Cek Target Harga AADI hingga PTBA - kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNGRYQ1BrTkI1RS1zdDBoWDZTMkVheW4wLTdfcjE0cTF0bHZoMTVZU2tFUHBBWlJsQWQ4c1pia2dnLWZLTTgzNkZNWi1hSnJKMHh6Y2RKeFJtdnJVLVd1N0JRV1NkZjB2SHZPTU03OU8wallfZGYwQlVtY214cnQwV3A3X1RlMHpKeVBoZmlSR09hbDhZc0ZxVVBlcWZNUC1FZEFORtIBnAFBVV95cUxPWEZTT3FCYTVMWFJwcmIzNTBlYzAtdTA1QlRVTk9hMG1vWmR0bUh0cVBXeDFBc2J1NmgyRkQ0MUxuM3hKNDJXbFcwbXdRcHhuMDgxcmZIUVVLcEFmalJVNGh5RGo4QU1RN1NzS3JtRTRCWVdWR0JlVDBPRHJXU0pKdVFrUGJ2R1R6U2dsVGhEVUc1a2U4UXJ4MmxjTzc?oc=5",
+      "publisher": "kontan.co.id",
+      "published_at_utc": "2026-12-27T22:15:35Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "AADI",
+        "PTBA"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_7526ce98234bdd305b1318",
+      "title": "Rekomendasi Empat Saham Batubara, Cek Target Harga AADI hingga PTBA - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12aFdhdUxrR3dubHBDZHVVS2d4d0w4d2tVM1hmWTJOdDBscF81aG12SVhaNVlZeGFzeDI0WVRWTERoQUItaXM4M3M2WndjLUE4eUNtS0JlUzZBd3JnQm5OelpEOEcwdw?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2026-12-27T22:15:35Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "AADI",
+        "PTBA"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_f15f5a7ee9646e58e1e88a",
+      "title": "BERITA POPULER: Saham ADRO Diserbu Asing hingga Arah Harga Emas di Ujung 2026 - investor.id",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb29XSlVXdUdWNW15amo0alpubC1VbEFrZUFyakF4emRTNGVBZUtUaGlVQk1vNDNGYXZNQkN4ZUVDTlFpQWR6Z1pTTmJySTk4Y1UyNTFlREQ1al9jQjE5SjFXd0lfUVZLR1FEbHhMQ1R0ekc5Y1JxN1dQSklaVG1UdUNrN0QzUmVwblk1SkhCcTc2bjJuWGQ1RGl2ekQ4ejhtTGdrWVl1RU85bDdxcWRV?oc=5",
+      "publisher": "investor.id",
+      "published_at_utc": "2026-12-27T22:00:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_95a3c0530272e26217f1ef",
+      "title": "Danantara Beri Penjaminan Rp1 Triliun untuk ADHI, Dukung Proyek Baru di Tengah Restrukturisasi - Stapo.id",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VWmxJT0MwajR2b0xJWmVkY2U5VEVQaEpDeXhjeVBVVjRzcGxfblpXNjJRNzc2bHo3UVRta2prV1NTeGZ1UTFZcTRhZXI1ZlpmRjRBWVJ0dXhfWUdTaVVGSnNn?oc=5",
+      "publisher": "Stapo.id",
+      "published_at_utc": "2026-12-27T17:55:29Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADHI"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_03c0daf54113fbdf96b531",
       "title": "ADHI Gelar RUPSLB, Bahas Perubahan Direksi dan Dana Rights Issue Rp378,69 Miliar - konstruksimedia.com",
@@ -806,6 +904,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_267167a1bf86ce29bf6d4d",
+      "title": "Harga Emas Terkoreksi 34%, Saham Tambang Emas ANTM dan EMAS Masih Layak Dicermati - Inforiau",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVmtTeTdOMEhuZklXc1lOY1VKUjVBd1VtSWRsVDJKWl9zaXJrc0tnLWpDX3dGeVJSQjFmWjA4WmJUdVROR3RFZ0U3SEJVcWs5UUhvR3dnQ2w5OEZXTEdDem5TcWpjdEVtVUYzWlZBRXZRUF9CTDV1STRIdEFBMklQcllZMWd4WjVzUHhocFl1c0xBMVlDRHVDZlJCeVJfYmV4bGJLbV9zNmEteFpHRHc?oc=5",
+      "publisher": "Inforiau",
+      "published_at_utc": "2026-12-24T17:01:57Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ANTM"
+      ],
+      "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_38eed4f9d6a0c22e691083",
       "title": "WIKA Full Lepas Saham Bandara Batam, Kepemilikan Incheon Bertambah 5% - Emitennews.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWi05djhKdUZnLTdYUWZqSUtxaHJNUVBDelNVTWNEWjBXZnpGeDc3bk1odHNTSW1rNUt5RTVrZTVUdkdUS3o3M0RNOUZVcWVQUlE4eVVjXzBzWG1kNXhDQ1VxNG8yZWVhSTBKMlJELVNFLXZNZ2xwaVZrNkFPbFdoUGdYZU8xVEk1TlZkbV9KcG9UU1FJU3luVUtsbw?oc=5",
@@ -1430,6 +1544,22 @@
         "WIKA"
       ],
       "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_48057eb7aa6e4ba879da0d",
+      "title": "Harga Saham PT Aneka Tambang Tbk (ANTM) Hari Ini, 23 December 2026 - FORTUNE Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkNCMmNLY3VUZ2hSaHNPdElOelMwNzNiSUdyaEdnZndOSU9TTkFybGl5R29INlVuWEZtRnFHNlNDMC1MeXNEQ2NlTkNlRE4zM2Q2cXNGODU2RjQ2by1xTTlfaERUZFV4NVpuRkxrZkZ6VG40U284YWlWc2RBanlKNTRQQm9sVE9DNkJsaE5aX24wcVVseGF6UXp1QVBOWHBQalFuZmZBR292M0dTOW83bzdqb9IBuAFBVV95cUxOMF96X3NXUWN3dXgxZEZBTVFoeFBEQlRkblJtTHplSTZseXBqcjhJTEpVV2w2RGNyamxHQjFrcTNIQUV1cGdUQzdPbzB0YjlmN1hDekJSaU90d0FNeGV1TnZ1VmozZ3JFaUhITW5lMnZFOUNqZ1V5S2hpM2Z1Z1R5X0hndTFFZjlLcm9DdkxhWkxZV0s3TVNPR1dpaS1VYzh5Y0tySEVUUVlaLVRCNVFaM0syNkF3UzA4?oc=5",
+      "publisher": "FORTUNE Indonesia",
+      "published_at_utc": "2026-12-23T02:50:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ANTM"
+      ],
+      "sector": "minerals",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -3163,6 +3293,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_e42b8b7aa8a07f5739f785",
+      "title": "IHSG Diprediksi Naik Terkerek Santa Claus Rally, Cermati Saham ANTM hingga TLKM - Katadata.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmp0bTdjTVpMUmZnYzFqTFlTanpCSVZ0U2htQk5Pc1VMdGVKWElqSTdGb2JnWVAzRE85X2VfTVl5dlNMY0x2SUROMkk3M0VvN2ZmeUlnbUxvUXVlODhIWkZTeW13R1hVSnVjdXNCVkprVHFhUi1OanE3QXlvRWpxb1B5b2ItMVpzbHZOTEJKcC1wOF9xMWNBTlV1Mjg3Y2hiYmo2aXN3QS05cGs2Vng1eTFHV1hXbWl0cWVrOGZpZnZsMWk5N2hjSlJXNNIB0AFBVV95cUxOcEl2S2VjZUNhMTdESldsWk9BTGotRkV2OEpib3RId0dMX09QcmhHUHpuY29NRmZSTld0UGx4THpURm5FczVGSzN1eGNiNHFMcW02QTViWDdvS0dWM3QtZl9ZeVJTZkJCdGpCelgzVVVQWDVkYk9janpGYTRzMlBJNXFQY0N6UFdWN3BKTlgtVlNYLWItQnVYVHRQNEtDRG9KcW51SVNIaUVraTJvQWh0d2NMVkpCNHcwY3lBaDgxTFlLWnpjaWRScGh0UEhNYU5q?oc=5",
+      "publisher": "Katadata.co.id",
+      "published_at_utc": "2026-12-20T22:58:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ANTM"
+      ],
+      "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_c4dbb9d3e799e3ef2b78f1",
       "title": "Menakar Peluang Rebound IHSG di Perdagangan Awal Pekan, BRIDS Jagokan Saham TLKM, BMRI, dan TPIA - SWA.co.id",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR2NSMHZxNEdMX0ZESFB5aUkweGhVZU04Q0NNWWh4cEgwVXJMMTNlLUtRaFlDOGZJREgxYTBNUUxmYXpIdENsRFZ3a01RNEh2dU5wQnd3Q2E1alBaU3JoNFZWTU1BSVBYeVlWRFJLRHlwMG5lWUt0S0U5WkFmOGRURzN6cEw1d29EbjY5SFJuYVN3eVpSOTFSRy1ibGZjb1ZkMnFiZ2JnXzdhU24xRTVUUVA2N3FnOVBYc3hVbEtjczA?oc=5",
@@ -3317,22 +3463,6 @@
         "MEDC"
       ],
       "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_0bac424280cf3469dbf2c3",
-      "title": "IHSG Sepekan: Terjadi Rebound Tajam di Akhir Pekan, Investor Asing Borong Saham BBCA Hingga TLKM - Sinar Harapan - Sinar Harapan",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeUd4bnlFRkFrSWNieVYySnJkeV9PNkNPZGpSNmx4bTA5ODZqUHlfMXZHWU1XU08yalc4MDhNXzE0emZoM2JTdFdsVE5oYmtFdjBERDZGczd4SXhNbE8xUlg4cEJ1eXVlTnlLd2JGZXVhUGp4QmY5ODBTOXNoWEJ5NzJqQXlWeVZXWFR2Tk1md0dkTGVWanBLb0hTamNRbXVMb0d6OHlNV2NiVTdkWXJwa3Q2VmFGRzFtSWtIZ1NoRnlBbUJNQl9TUTVEa0ZLemR4dFV5OEZVdGoxZ9IB3wFBVV95cUxPTm4xSFpIcklrSnZ0QlphdlZIVlZHTmZQT2JYTnFuQS1mN1hfRjE1aklIVDlBX1BDaEVYZXdQTVF1ZFRia25KbGxDR1ZqSXlwUWY3VVZGdEJpdDdCbHhjQTB5djZSQmR0UkJYTkpTdV9ZMHN1UGVQYnRvZGY0MkpvSWRqTUJuMEl0MTNKOEZBc1JQdnN6c3pwZXphTXoza05sQVI1aFFXRmRDc3ZTZmxsVVdEdnM0SGNRNlVva0thenJsMUlXVUN4VmN4VWM1NXExNkJQcWxrdVFFLU9EN3FJ?oc=5",
-      "publisher": "Sinar Harapan",
-      "published_at_utc": "2026-12-20T01:15:13Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "TLKM"
-      ],
-      "sector": "technology",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
