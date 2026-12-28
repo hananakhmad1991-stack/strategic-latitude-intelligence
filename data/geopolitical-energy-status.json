@@ -1,8 +1,8 @@
 {
-  "checked_at_utc": "2026-12-28T08:05:34.650334+00:00",
-  "leads_found": 4,
+  "checked_at_utc": "2026-12-28T18:59:52.380269+00:00",
+  "leads_found": 5,
   "sector_counts": {
-    "oil_gas": 3,
+    "oil_gas": 4,
     "coal": 0,
     "nre": 1,
     "electricity": 0,
@@ -10,11 +10,23 @@
   },
   "errors": [
     {
-      "topic": "Hormuz and Gulf energy",
+      "topic": "Red Sea and Bab el-Mandeb",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "topic": "Russia and energy sanctions",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "topic": "Global coal and energy policy",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "topic": "Biofuels and international mandates RSS",
+      "topic": "Indonesian coal in global trade RSS",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "Battery storage and clean-energy grids RSS",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],

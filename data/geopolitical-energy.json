@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-28T08:05:34.650334+00:00",
+  "checked_at_utc": "2026-12-28T18:59:52.380269+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
     {
@@ -27,11 +27,11 @@
       "sector_tags": [
         "oil_gas"
       ],
-      "subsector": "downstream",
-      "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - Reuters",
+      "subsector": "general",
+      "title": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows - Reuters",
       "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
-      "indexed_at_utc": "2026-12-28T05:32:54+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX3FzalNOV3ZzOTZwZ1VzQ0JsVDYtU2xzeTljcWVDM2Nhd1pNcTRZbGFodHRBeXhRMzRlUHJVSmlaU2ZFQlRnRTM2enpVdnhldDE5SEw3MXF2TVNZSVdkN2Z1THBadlI3VENuTjNEd3laUjJOMTJXS1BJTkJlbGx2QmVlQnZnVzRHeC1aOGNtZ0NrQTNDRXJTcVdOREQwS3BNLXhyX19SM2xLRlBKTExVNm5QeWVIUkxCTVZLZ3FDRnFfbER2WlRuRg?oc=5",
+      "indexed_at_utc": "2026-12-28T08:54:43+00:00",
       "impact_pathway": "Export restrictions/physical damage -> trade flow rerouting -> Asia energy prices",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -54,6 +54,23 @@
       "status": "Unverified aggregated news lead"
     },
     {
+      "topic": "Global crude oil & OPEC supply",
+      "topic_id": "oil_supply",
+      "type": "Oil markets",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "general",
+      "title": "Crude oil prices may slide in 2027 as supply exceeds demand: Dinesh Somani - CNBC TV18",
+      "publisher": "CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0xZZXE0NGVIdElCT0lZNkRRTWpGeF9zVE16V2pGS3pEZG1aYjc0U0Z5VDlkbnZLcEI5WUxoOGUtaXFjLVMxUDItVmFhcGdsVlpLVkJjUXd3YkVucnI2RkVfYVctTldGUGFWNU5VN3VNM0EzS3Bac1g5SGlSSnA3Y3pRT1BlN0NaY1ZJNEJpMl9RTmt3ckxWWnVWUk1pWHNYTVdNYUoxZkhFSThXY1ZjTW94ZFR0U1nSAbwBQVVfeXFMUGRReEVicDJRRzNUODktN3F4MlB3cEZnWDlVYTlpVXlHampSTXl6VTFGMzJrX0pWUDd4LUNsUVFOZzVYWlRfVjR1NmlIMTlHeW9uMnhqeGpvU3RKb3JFcTBOa1FYYmlPNkh6ZV8xZjBpRnFWVVZpTnJySF9KeEF5bjBNU0l3UG5ORFdKWmNmLW53SmtlZ3g0MVgzbUN2QmJ1Mnp6VDRlRkpVS3dwUHl2THNLRE1SWDNJRXdPRUM?oc=5",
+      "indexed_at_utc": "2026-12-28T10:30:08+00:00",
+      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
       "topic": "Geothermal and renewable financing",
       "topic_id": "nre_geothermal",
       "type": "NRE investment",
@@ -72,7 +89,7 @@
     }
   ],
   "sector_counts": {
-    "oil_gas": 3,
+    "oil_gas": 4,
     "coal": 0,
     "nre": 1,
     "electricity": 0,
@@ -81,11 +98,23 @@
   "sector_taxonomy_version": "2026-10-15",
   "errors": [
     {
-      "topic": "Hormuz and Gulf energy",
+      "topic": "Red Sea and Bab el-Mandeb",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "topic": "Russia and energy sanctions",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "topic": "Global coal and energy policy",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "topic": "Biofuels and international mandates RSS",
+      "topic": "Indonesian coal in global trade RSS",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "topic": "Battery storage and clean-energy grids RSS",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
