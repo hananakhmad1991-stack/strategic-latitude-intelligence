@@ -1,7 +1,7 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-28T09:42:10.695643Z",
-  "status": "ok",
+  "updated_at_utc": "2026-12-28T20:46:44.728186Z",
+  "status": "partial",
   "covered_tickers": [
     "MEDC",
     "PGAS",
@@ -36,11 +36,107 @@
     "INTP",
     "INKP"
   ],
-  "scanned_feeds": 32,
+  "scanned_feeds": 31,
   "requested_feeds": 32,
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_288ff9e143d831b0e3a6a1",
+      "title": "Adhi Karya Tetapkan Direksi dan Komisaris Baru - Peradaban.id",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fbXdoMkhUdzk2NHhKOWZTMlVWY2lxZWFlRXlIZm9LRUxaM0hPd1M1dzZJdldNbGdCSk1QTnl6VDkxTVo1TDVyT1BtY0p3OTQyNUo3NlZRa2s3YmJ3cE9zNDJ0N1lyUGVwdDdBVWE1d3VPT3JjT0E?oc=5",
+      "publisher": "Peradaban.id",
+      "published_at_utc": "2026-12-28T18:15:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADHI"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_aab81bd554cc6511fc4ad9",
+      "title": "RUPSLB Adhi Karya Bahas Perubahan Dana Rights Issue Rp378,69 Miliar? - konstruksimedia.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM2EtUTVKODBlSTJZMEg2MmRCVnNMWHQ4V01hMF9UMWkxX2V5RmVFMmF1ZGJTeDNVSWk2bVlFcU90UkdqbzVkRUhHcTJVX3VTTVRyNWQ5dVFoYnY1Tk5VbDg3M3RjR2xpM21KNGVTM1Z2TnZLWElhR1BwRGFTZE1VN0ctWW54d2JaTWo3WnNCUFhacTFDY3F5Zjd1aw?oc=5",
+      "publisher": "konstruksimedia.com",
+      "published_at_utc": "2026-12-28T15:56:02Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADHI"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_051c228345b7acf7d8d5d0",
+      "title": "Adhi Karya rombak direksi dan komisaris hadapi 2027 dengan optimistimisme tinggi - Tribun Sumbar",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQktDMkhZM29nZHA2amlyVzQtTjhXak5RSWt5TlU3VVpXbkdfRlVSTUFOZjJpNFMtQlNQZmh6MzE1YjNVQ1h5V1J4RWtIOW1ZbkNhVHk0SGdVcE1jSjdTRHhEZlAtZDZkWGNxdWxoRTRzc0wyOElEMVJwcVNYd1RGaVlQNnJJUEktM0ZZakRRd0hqRWhXcDlYcE1iUVQybTE1U1hSOTBBV3NKd1VHMW9MYjNIUHo3VHBETzczZnV5OA?oc=5",
+      "publisher": "Tribun Sumbar",
+      "published_at_utc": "2026-12-28T15:28:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADHI"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_581aab9dbf9b829bca8eeb",
+      "title": "Adhi Karya Rombak Direksi & Komisaris, Ini Susunan Terbarunya - detikFinance",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ3gzbGJLX0tzT0wtT1ZJTWlrMXFsd3VPSDNxNElfUWNoSkdTaG1iU2ozV0VkWnVBdmRPS2I2NGtEMF8tOUk2ckI4c3E3bzhaQVF0dWdaaWE1M3c1a2JsRXNKSHhidjFnVlkxc000NWFlYUZuUVR3eXhiT2hnRlZhb0pqam8zeXdudjJ5YVVxTnVxcExTbVhIQ3h5ZTlZWm1yWWE2SUUtTkV6bzJEMk1N0gG0AUFVX3lxTFBBZmRXcXRmZkV0U1h4em8ySUgyM25TYXJQUjJlTndHZmFpMDFXVVRfVzJLWUhTaUp5TmpENk1KZEVWU0VpbDFic1pRUGVvNUw3ZmdDa25hQkswT1YwRDhTeTVoUVZyUUZ5aS1yNV81Y2x0ZkE1UUtYcGl6YmhHbE5ydHNkcTlVanFWUFE3bF84RU82RVBpX3M4cXpWLXg0U0JGOWNDbDN2TUFrOGE2TXh4OGtibw?oc=5",
+      "publisher": "detikFinance",
+      "published_at_utc": "2026-12-28T12:44:31Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADHI"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_d2877b0284d8f436a0da2a",
+      "title": "Instruksi GOTO Tarik Saham - investor.id",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50d2U1c3pIRzc4bTRTS1RGdHJvZ19fS2Y1MFNTRVFWajctem5UZ245TzRVSi1OSEY1MXktc2JMVW1lMkJxdThvWkVSekhJOWV6X1R1SlBhR3JJYldVdk1veVZRX0JERzk3SDhLUg?oc=5",
+      "publisher": "investor.id",
+      "published_at_utc": "2026-12-28T11:23:07Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "GOTO"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_1546dde7763f10ea3f6e08",
+      "title": "IHSG Hari Ini Turun 0,30% ke 5.173, TLKM dan BUMI Menekan - Gotrade",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2V0FPUXA3M2c1enUyQ2Y1YW5CaF80Zk0xd29nZ3lWclBycUp4MVVLU3B6WWRWYjY2LVhtaW8zUUJzRGZrd3k4LXVyUDI1TmZIak0taGp4N3E2SkZjX1ZIUjludkdBLVhyVDgydkVTUnU5OFB0cDNlZDhac0w3dw?oc=5",
+      "publisher": "Gotrade",
+      "published_at_utc": "2026-12-28T10:34:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "TLKM"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_851ca81b9bdd0eb0337699",
       "title": "IHSG Ditutup Turun ke 5.173, Saham BBCA, ISAT hingga MAPI Tancap Gas - Bisnis.com - Market",
@@ -66,6 +162,22 @@
       "date_type": "rss_pubdate",
       "tickers": [
         "ADHI"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_7406ff6c4600b00fce7909",
+      "title": "Saham PTPP Milik Siapa? Profil, Dividen & Harga 1 Lot - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONi1ob0twWHlpZnZYdzg4c1lCYk9jcnFyQjVVUzQ4WEE4bENtSnhZZVZWQ051dnRsNk5kY2wwSlJXQjJrUVlBLU8tTjN5bEVoRHJNNHlfM2NBWjltYlRYZjlhR3laaWkwY01LaG5wLWJGMXZDS0ZQQVF2U2NLczFtTVpn?oc=5",
+      "publisher": "Pluang",
+      "published_at_utc": "2026-12-28T07:23:08Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PTPP"
       ],
       "sector": "infrastructure",
       "source": "public_google_news_rss",
@@ -106,6 +218,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_ddf78784f6431e89f5198c",
+      "title": "Adhi Karya Dapat Jaminan Rp1 Triliun, Ujian Pemulihan Keuangan Belum Selesai - bataviapos.id",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU1doWDFvbXhrYzVNR0xGZnNkelVoVE9MenF0ZVFyWTlqSnhPbUMwQ0FLeEQwNkJMckpFRG8wTTBJLUJFS24tS3BwZ2ZRR3M0bDBPXzRnS1dYOVFPRHdRQlhaN0phOTAyMjZZbDB0SElWZHZfcENyazFYOE1LRGNFaW5yUzBkTnNUZnhBY3M5bkU2WldNWnQ1cy1zT2lNaEN3cllEeDhRZUlkYzJzM3pZMQ?oc=5",
+      "publisher": "bataviapos.id",
+      "published_at_utc": "2026-12-28T05:45:05Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADHI"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_3c102b8541314d6f9bc048",
       "title": "Sesi I IHSG Melemah 0,07 Persen, GOTO Beri Tekanan Besar - KabarBursa.com",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeE9zU1dSQ3U1Vl85MFVnZzgxSndtNWI2dDNfczkxRmVIMTY2UHNDbmtyYzJCcWFQUndTWlNFdVZ0NUFuTVNjQV9paWYwVjRKSG9UTHY0VTNUWVdqRzl2YnNzQnZPMnpJa1BwcFFfWFJldF9Ed0tnMm1OMWxlV09FbTBqdG9ETzAySEVjY1Z2R0YzN1BQZEtVLXRTdzBDdw?oc=5",
@@ -116,6 +244,22 @@
         "GOTO"
       ],
       "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_f2bf2fa0c27f19582ca584",
+      "title": "Saham PGAS Milik Siapa? Profil, Dividen & Harga 1 Lot - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KS2QxMTVMVEJaU0JER1pUSUdxRG0xamtEOUhlbzJ2amg1YmM3OURMWlVsVWlPV1plV2FudzdBYjhObTlKeDNRVEk1UGE2QVFzYkI0Slc5Sl8zQVBOcmdQZmw4WUcydURMRE1ZQTN2alBSc3NqX29Z?oc=5",
+      "publisher": "Pluang",
+      "published_at_utc": "2026-12-28T05:24:14Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PGAS"
+      ],
+      "sector": "energy",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -655,6 +799,22 @@
         "ADHI"
       ],
       "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_b47b9dbc9a3c3ea38596ac",
+      "title": "Saham Telkom Indonesia (TLKM) Tetap Menarik Meski Dibebani Rugi Investasi di GOTO - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HRmlIUHBiamNaWEZvMDRGcVhsdHZBczBtaDVPQU4tVGJEM2RKRjcxU2FrTlVVbnFrZ24zTzk0QksteDlBdXdtbkR1YmZNLWY3MEVPNmQyOGxFUTV6bENBSi1NZ0lfQQ?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2026-12-27T06:25:59Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "TLKM"
+      ],
+      "sector": "technology",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -3692,70 +3852,6 @@
         "TLKM"
       ],
       "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_4c1f7df940709271125cfc",
-      "title": "Free Float GIAA Baru 7,8 Persen, Garuda Kaji Aksi Korporasi Penuhi Batas BEI - KabarBursa.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcWtiMDNGNlNTaHRXRGJpbm1ia0xKQXVfS3dlMFJnOE9oNkRBUmtLNGhfc2tuS0hrbmQzdEFzbnBfWGlNZHVyWUJiSkludHZfb1AteDJ3Q2dnUkdya0pIbEpydjdTSEZKanZhU256cnRZdUxseG9ZRHJUN2tjR1l0emxTRlNiY1p1c2UyQzNKLU9oeExuejBVVFBrQ0xhQUZyMWhpcHQ1cG5TSTdoOXZpWTNJS2dzbFhv?oc=5",
-      "publisher": "KabarBursa.com",
-      "published_at_utc": "2026-12-20T13:52:30Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GIAA"
-      ],
-      "sector": "transport",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_14dc6bbaf29c37527375df",
-      "title": "Sophia Wattimena Masuk Direksi Garuda Indonesia (GIAA), Ini Susunan Pengurus Terbaru - IDX Channel",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMlJfemNtSEQ2TDNfV3V2bjdwZ19vYnRiY0hZeXlod2h6VEFGR1JLeEQwd0FFVEVORDM0NjM3S1ZBOU9qVDJLT3BEWmNVTWZLcm9QdUFTeHJVZndCVXAyM0VBazQwRVFNSE9BSTA1bHhkTmhPa3c3dWtCQ256MlVNQVFXTkZNZ3RDWGNodWxsazZYSnlETDR6d2ZBQ1IwejI2TFJlWTBKdDZOaHdWRGt5ZVIwTnhfQWJhamc?oc=5",
-      "publisher": "IDX Channel",
-      "published_at_utc": "2026-12-20T12:51:47Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GIAA"
-      ],
-      "sector": "transport",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_a2f1adff5f4ddf5bd1ac0f",
-      "title": "Anak Usaha SMGR Lepas 52 Persen Saham SMOR ke 6 BUMDes dan KWSG - Infobanknews",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQem9ZVzhlMWVaZWo1ektjNWpOTnRYcFhGMUZmcjNaVUxyekxMbUpUN0dtYW1UQWs0OFlvcDItSU9fWWVhM3poVGpqak9yY01ES0s4WWxMNHRVeEtKLVRWMFEtN1U3cjdPQ0ZnaUFGVmh3b0JzODRtRXFrVzEwbkVrTDNhRWhaT19tQ0FkeV9SSk9wZw?oc=5",
-      "publisher": "Infobanknews",
-      "published_at_utc": "2026-12-20T11:59:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "SMGR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_4b1701e0357df471e49c88",
-      "title": "Free Float Garuda Indonesia (GIAA) Baru 7,8 Persen, Bagaimana Cara Memenuhinya? - Kompas.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVnNZRkItRnZkU3NUOUtmem1nNGxSeXNKZzlIdXpqZTJUZGFWU2xKT3JwSkttYlhSa1ozVFB6dldYdVNwQ1dYSWE0SmMwWFJvaFNmUzQyRVZWLXpHUEZwUFpNY1NUWm5KU0FIQVdKVFdWZ24xSnc3WU9vc3VRMEptNmc4Y0N2amdBanQ0MF9WRVpGSjJ0Z2xVUjJnbktxalZSdGY4WVl6THNJTXVYTnpmbmdRRGI1X1diUDFWR0FXOHR3cTRTNVE?oc=5",
-      "publisher": "Kompas.com",
-      "published_at_utc": "2026-12-20T10:50:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GIAA"
-      ],
-      "sector": "transport",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
