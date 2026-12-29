@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-29T12:23:53.045611Z",
+  "updated_at_utc": "2026-12-29T20:27:35.014022Z",
   "status": "ok",
   "covered_tickers": [
     "MEDC",
@@ -41,6 +41,22 @@
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_2da4c1f93fc140989f8d33",
+      "title": "Simak Rekomendasi Saham PTPP dari Ciptadana Sekuritas Berikut Ini - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51T01tMHVSNzBqVkdiX0xEQm9PSE5RbFlRbldtUndJR3RoVGdDenJtSTJzZXR4SEk2OEFsNjY0RWpIUUQzblBRMllPZnE2aTZzYU4zWmVVWjU4aDctSXB1YXVrSTIwQQ?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2026-12-29T12:05:01Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PTPP"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_3afdd6d2822b3548d6d0a6",
       "title": "Saham GOTO Ditarik, Disetujui Menteri hingga Bursa - investor.id",
@@ -230,6 +246,22 @@
         "UNTR"
       ],
       "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_0e1be5e717b070a902dae1",
+      "title": "Aturan Tambahan PNBP Tambang, Laba MBMA-ANTM Berisiko Tertekan - Bisnis.com - Market",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3dfYnJ4NWYtTnBOcTVheFlpcEV5MXVlQXhtU1JfZkNyNjN5b1BTU2dPZkdhUDlVYzBwLVlBNWg2SmVMV0R0VDZ2NW1uNlBmLUVEeWd0WnVNdTFwdHdKejNURVhGMGNSWWNzVzFnRGFsRlJaTjdJWGM0QnhRUmk1X1ZfX1dqOUtoZ19wZjcxN3haaEJJSVBJZmVSN3l5RXVUNUI2VWZKcjNJU09odEJxMU9iUQ?oc=5",
+      "publisher": "Bisnis.com - Market",
+      "published_at_utc": "2026-12-29T06:18:13Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ANTM"
+      ],
+      "sector": "minerals",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -3610,105 +3642,6 @@
         "UNTR"
       ],
       "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_a715f7beed337c9a986556",
-      "title": "Saham PGAS Hadapi Tekanan Spread dan Serapan Capex 43%, Simak Rekomendasi Investor - Inforiau",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMF9QRmVEU3d6SDZ6d2h5QUJuMXBfTXRYTVZNTzZtMkg0U0hxanF6dzlNalg5VjZpa2ZKUFZ3cTZXTzZ0UkpoRmZTaFRCYVlFTGprY0x5Vl9KMzdydDNmaUZVSlRJYVgxaldZSzdkbnBaMDNTNGlMY3BNLXlyaEllU3VmQnlvUXhEazdZelcyMFlhLXNqNE5hY0FaQl9aa1RvUFBtZmZ5a25rZ3ZGaHJz?oc=5",
-      "publisher": "Inforiau",
-      "published_at_utc": "2026-12-21T20:27:28Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "PGAS"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_7e740d4ff7784ecc16b07b",
-      "title": "Semen Indonesia Siapkan Buyback Saham Rp250 Miliar - Lensa Hukum",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR085cm1UQk40Ui1ETURMVWYwUzNrSEo1MlFFVjBMWlBaQlRDQ0t2MElvd1Ixb2dKNFM2VkJ0bms0eGtwNy1KOXN2M09Mbk9JTTJGXzV3NGNxYThaUGR4WjNXa25ZcFp2ZW9lT3lMVHk5UjRRZENzek9FeVVyZnV6TGhOd3lVVHVNVFREMXN3Yw?oc=5",
-      "publisher": "Lensa Hukum",
-      "published_at_utc": "2026-12-21T17:22:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "SMGR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_96b8e2a623a60039325545",
-      "title": "TLKM Divestasi 70% Saham Collega ke Vela Indonesia Senilai Rp304,9 Miliar - Berita Moneter",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHJTU0RWeTlpZHhEcEhkRnRNRHFUcVluN05hajRrWTRxUlJrZGJSZl9GM3QyeW9qUFNJRDJaR01BenN1Qy1HeXhaWDFBd1ZxR04yZlZWWFpJWXVEOU92YnRSZVh0c293ZnVKSFZseVk1SjlFTjBfdDhYOW1TNmdBSzJvS2FibF9LZWUyZmN4SG92RW9ZYlJLSDRRcVRvT1k?oc=5",
-      "publisher": "Berita Moneter",
-      "published_at_utc": "2026-12-21T14:16:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "TLKM"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_fa9b60a307428fdc3cc3d1",
-      "title": "Saham ADRO AADI INDF dan ICBP Tawarkan Valuasi Rendah - Limapagi",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvOHFkdU9DQ1h0U2w5SXBmcU9CMEZibGVKWElqdXU2OENkRDdyNE5wM1g5WEo4ODUydW5YQWVES2l5MnJyYTByOWxHRXNOcDk2UXo5WmdNcHhCSHEwOU5vMA?oc=5",
-      "publisher": "Limapagi",
-      "published_at_utc": "2026-12-21T14:10:01Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "AADI",
-        "ADRO",
-        "ICBP",
-        "INDF"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_6a9ec723d7a19683ee3c65",
-      "title": "Telkom (TLKM) Rampungkan Divestasi Saham Collega, Pindah ke Tangan Vela Indonesia - SWA.co.id",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONlk5TldiTU80WTJKQnlKWFNuN042aGJ4TmE3Ty1JRURCUGpyUWpYdUJ2eHIteXFiQnlUVUVCVmxTNjdleVo2Wl9EQzZtaEVrQXBsaUVnT3A5bTJ6T2FOVTAzMzVtZnl5R1MzZGZxQk5fa1kxRW9TNlBUWEdIQXNrMVduNnZFcWtBOWhVdXpDeTRTWjU3U2ZtM1JaOUF5Wm5fVThFVVJwMVdhQlhx?oc=5",
-      "publisher": "SWA.co.id",
-      "published_at_utc": "2026-12-21T13:10:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "TLKM"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_7df92be349c3697397a6dd",
-      "title": "WIKA Lepas 13,91 Persen Saham Bandara Hang Nadim Batam, Angkasa Pura dan IIAC Ambil Alih - Batamtoday.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZWt6VGhMcGhDQXlFVWxvWkdEVEhqdTRPNXc1bEUzby1GQnpMbVItQ1dSWUFma1NNN0N5RzhLUk9YX3daYmdGRk4xS2hLVEoyZWRoZ0lQZXlmcC1LMWJudDdSRS1xVXN3ajBSVHAzTmpzcEV4cUdHMjlEaDJjWEV6WWlJSW1vb1FmMUVZWW11c1Bwb28tNnplU3ZzV0dWZ290b1NYWGZ6Y0JWVldiM2NxUlcyQjI?oc=5",
-      "publisher": "Batamtoday.com",
-      "published_at_utc": "2026-12-21T13:08:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "WIKA"
-      ],
-      "sector": "infrastructure",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
