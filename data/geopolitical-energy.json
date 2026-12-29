@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-29T10:56:48.055878+00:00",
+  "checked_at_utc": "2026-12-29T18:49:38.014421+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
     {
@@ -11,27 +11,10 @@
         "oil_gas"
       ],
       "subsector": "downstream",
-      "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns - Reuters",
+      "title": "Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters",
       "publisher": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-      "indexed_at_utc": "2026-12-29T09:21:13+00:00",
-      "impact_pathway": "Potential shipping disruption -> freight/insurance -> Indonesian fuel import costs",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Hormuz and Gulf energy",
-      "topic_id": "oil_shipping",
-      "type": "Maritime chokepoint",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "general",
-      "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria - Bloomberg",
-      "publisher": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUNBT0tSSEw4dzljaldSdUFRNjJmV2FNWlZ6MXFwbEY3TmxFeC13WDJvQVpaWWxLRkM5emN1ME9TSk1iME9UaW9GRWJJd3ZPWTAtTlZRTmNNdElGSXpIZVBWR1kxbUhiTGlQeS1vMXhkNTRNb2lDTXc3R01COWpMT0ZKbUhnTE9TbXROSndnQzhTdktxUW5DTzR4Rlo2Y1lkb2lIVk1tZjljU2lsNGxtOVR2dkNSdw?oc=5",
-      "indexed_at_utc": "2026-12-29T06:47:00+00:00",
+      "indexed_at_utc": "2026-12-29T13:54:37+00:00",
       "impact_pathway": "Potential shipping disruption -> freight/insurance -> Indonesian fuel import costs",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -120,29 +103,12 @@
       "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Geothermal and renewable financing",
-      "topic_id": "nre_geothermal",
-      "type": "NRE investment",
-      "sector": "nre",
-      "sector_tags": [
-        "nre"
-      ],
-      "subsector": "general",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots - BBC",
-      "publisher": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WT2dXY3lZOG9OVHhpem9ZLXdoWG5ucTE4MWlsUmdYdmM1V0J4ZWVLWkZiX1RyWmI1NHZ0NS0wYmhORkNqeGtUeTVGMVNOS0x1bk9pTTU5X3ZQOWM?oc=5",
-      "indexed_at_utc": "2026-12-22T12:25:25+00:00",
-      "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
     }
   ],
   "sector_counts": {
-    "oil_gas": 4,
+    "oil_gas": 3,
     "coal": 2,
-    "nre": 2,
+    "nre": 1,
     "electricity": 0,
     "cross_cutting": 0
   },
@@ -150,14 +116,6 @@
   "errors": [
     {
       "topic": "Hormuz and Gulf energy",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Middle East energy infrastructure RSS",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Russia and energy sanctions RSS",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
