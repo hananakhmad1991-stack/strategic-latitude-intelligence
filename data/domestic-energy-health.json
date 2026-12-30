@@ -1,16 +1,7 @@
 {
-  "checked_at_utc": "2026-12-30T06:53:03.927437+00:00",
-  "found": 35,
-  "errors": [
-    {
-      "topic": "Coal · DMO, PLN & PLTU supply",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Biofuels · B50 & E10",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "checked_at_utc": "2026-12-30T17:10:24.917853+00:00",
+  "found": 38,
+  "errors": [],
   "topic_counts": [
     {
       "topic": "Oil & Gas · upstream / SKK Migas",
@@ -25,12 +16,16 @@
       "found": 3
     },
     {
+      "topic": "Coal · DMO, PLN & PLTU supply",
+      "found": 0
+    },
+    {
       "topic": "NRE · solar and wind",
       "found": 3
     },
     {
       "topic": "NRE · geothermal and hydropower",
-      "found": 1
+      "found": 2
     },
     {
       "topic": "NRE · regulation, financing and grid",
@@ -42,6 +37,10 @@
     },
     {
       "topic": "Refinery operations & capacity",
+      "found": 3
+    },
+    {
+      "topic": "Biofuels · B50 & E10",
       "found": 3
     },
     {
@@ -62,14 +61,14 @@
     },
     {
       "topic": "Floods and infrastructure disruption",
-      "found": 3
+      "found": 2
     }
   ],
   "sector_counts": {
-    "oil_gas": 11,
+    "oil_gas": 14,
     "coal": 3,
-    "nre": 9,
-    "electricity": 8,
+    "nre": 13,
+    "electricity": 7,
     "cross_cutting": 7
   }
 }
