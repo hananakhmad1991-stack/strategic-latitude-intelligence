@@ -1,41 +1,7 @@
 {
-  "checked_at_utc": "2026-12-31T10:52:30.301895+00:00",
+  "checked_at_utc": "2026-12-31T18:44:20.069804+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
-    {
-      "topic": "Hormuz and Gulf energy",
-      "topic_id": "oil_shipping",
-      "type": "Maritime chokepoint",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "downstream",
-      "title": "Oil prices dip despite Gulf tanker attacks - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-      "indexed_at_utc": "2026-12-29T13:07:57+00:00",
-      "impact_pathway": "Potential shipping disruption -> freight/insurance -> Indonesian fuel import costs",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Red Sea and Bab el-Mandeb",
-      "topic_id": "oil_shipping",
-      "type": "Maritime chokepoint",
-      "sector": "oil_gas",
-      "sector_tags": [
-        "oil_gas"
-      ],
-      "subsector": "downstream",
-      "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery - Reuters",
-      "publisher": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
-      "indexed_at_utc": "2026-12-31T00:05:19+00:00",
-      "impact_pathway": "Routing changes -> transit time and shipping insurance -> delivered commodity cost",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
-    },
     {
       "topic": "Red Sea and Bab el-Mandeb",
       "topic_id": "oil_shipping",
@@ -67,6 +33,40 @@
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSDcwelo2Sy1KaXRGOUhLbzRscEZoM3prQmduWF9IQk56S3hMR2hCLU1LcC1jVENONGxYekFMVVNDQmFuUGFyeEdteGd0eWVWaHhXQUtONW5USEh4bkVXQUJ1U3ZzU19VUm5xTHItMnFHWnROUVFRYzFzRHhNWm9mb0htOEYtQWtJVmFhcjdBRjBaOFRzRzRCVFhNREd0ZjY0N0l5SXRHZDZJWC0tbGxUVEk5eXRKSnZPcmRiblZqNlc0Q2VHMy1oVkluYzdRYW1RVzV5NDBtWVZaWHl5UzFsektmMzRLbkNnSXc?oc=5",
       "indexed_at_utc": "2026-12-28T12:13:16+00:00",
       "impact_pathway": "Export logistics/policy -> regional coal benchmark -> Indonesia export and power sector",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Global crude oil & OPEC supply",
+      "topic_id": "oil_supply",
+      "type": "Oil markets",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "general",
+      "title": "Uganda to start crude oil production on January 22, first shipment in April - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSXJiaGtRSV9kMFhJWjA2SkRnSVZ5dDZoNzNQY1FXSDNPbkEzVUxjeEVrRERwY2ZGMmhSMU9mWEN0dFVocWFEYnFNclEyTGxFUVFLV3BYWWZKUVN1ZUJZTEMwM2xpZ05KOC03MlltTENTb1lSbDdDSThjLUpyMUNlMklMSDhSTGNFZDdlcVFTRjZFeGExM3dtZmQ0Q09FTWRBMWlGeElhMUtzVnJKbFJieGVTWmQ?oc=5",
+      "indexed_at_utc": "2026-12-31T11:57:43+00:00",
+      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Global crude oil & OPEC supply",
+      "topic_id": "oil_supply",
+      "type": "Oil markets",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "general",
+      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran - The Guardian",
+      "publisher": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEc1ZktESERwWUFIVy1PNVYxTzY5NVQ1eHd0VkJXbGZDcVQzUGkycC1teXN6MGo0M2RtV0hwR0ZyM3g5eTRTQ3c1THlXZEV3a2J1OEoyN19yTm1jaGphNHVPZ3hHRmJSOVNDT0N6dHZzVm05Zm5jRzNwRzdSN1NwQnRnc1lXeDI2OE9NRE1FS2JBcFZpd2d1U1pxeGhzNldzZy1YbQ?oc=5",
+      "indexed_at_utc": "2026-12-31T17:04:00+00:00",
+      "impact_pathway": "International crude supply -> ICP and Indonesian refinery import/BBM cost exposure",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
     },
@@ -103,29 +103,12 @@
       "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
-    },
-    {
-      "topic": "Geothermal and renewable financing",
-      "topic_id": "nre_geothermal",
-      "type": "NRE investment",
-      "sector": "nre",
-      "sector_tags": [
-        "nre"
-      ],
-      "subsector": "general",
-      "title": "IREDA crosses ₹1 lakh crore in loans outstanding as renewable energy financing expands - CNBC TV18",
-      "publisher": "CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQWtOaDFjM21POVNYV0pKbDdxa3l2RzRheWFjLTYtc1JWTDVSal8td3JuUmFHalpnU1R6OXFYZ2hNdEVtYXVBdFhiQmQ0TVRNaGFldHhZSUplV085bTJRaTREUkhlbGRRRXBkTjM2UTRwREhTZTluXzVnOXVGYm1mcUxUNmtONTZheEZlLVhEQUtBOGpqYXlZY1laT3A4QVQ5cWZxSzhkeG44WUZhT3VkRnFxWWNNdV9JTWVjN3paWnB0dU4zUEZ4eGtYT1BnMzI1Zm94aHVQSnNhNkN20gHiAUFVX3lxTFAyTUgybVRHeUtIZlJLalI3NjVEZlNOYkJ4R0RpTzMwem1YcEpERFc0M0xUU1hhLTNlVlFQdG1VamtyQVhqX1ZWSURmdFhhakFLUFlqUGpqQVdSamY2WUdXOVVfaWhwVEFIQjgtM2JoZkJfYlZDemM0MUR4VWNPUi1ESU45VnluRkdVY2l0bkctSVR4TTU2QjhqdDRyUEdXUmM3bC1Oalo2czI4VkVnbWVCanFvNFFVZkdIZkpTZENLeG9wUU51V3habGtxZFFZWkMtZWp3NXVMUmtaMUtndzlxaFE?oc=5",
-      "indexed_at_utc": "2026-12-24T18:03:37+00:00",
-      "impact_pathway": "International NRE project finance and transfer of engineering capability -> Indonesia clean power pipeline",
-      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
-      "status": "Unverified aggregated news lead"
     }
   ],
   "sector_counts": {
     "oil_gas": 3,
     "coal": 2,
-    "nre": 2,
+    "nre": 1,
     "electricity": 0,
     "cross_cutting": 0
   },
@@ -133,10 +116,6 @@
   "errors": [
     {
       "topic": "Hormuz and Gulf energy",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "topic": "Biofuels and international mandates RSS",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
