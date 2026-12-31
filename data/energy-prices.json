@@ -1,32 +1,32 @@
 {
-  "checked_at_utc": "2026-12-30T08:26:26.604491+00:00",
+  "checked_at_utc": "2026-12-31T08:29:09.488704+00:00",
   "source": "FRED (EIA energy series), downloaded from public FRED graph CSV",
   "data": {
     "brent": {
-      "value": 93.05,
-      "date": "2026-12-22",
+      "value": 88.09,
+      "date": "2026-12-29",
       "unit": "USD/bbl",
       "series": "DCOILBRENTEU",
       "label": "Brent spot",
-      "age_days": 8,
+      "age_days": 2,
       "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
     },
     "wti": {
-      "value": 86.64,
-      "date": "2026-12-22",
+      "value": 80.9,
+      "date": "2026-12-29",
       "unit": "USD/bbl",
       "series": "DCOILWTICO",
       "label": "WTI spot",
-      "age_days": 8,
+      "age_days": 2,
       "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO"
     },
     "henry_hub": {
-      "value": 2.7,
-      "date": "2026-12-22",
+      "value": 2.62,
+      "date": "2026-12-29",
       "unit": "USD/MMBtu",
       "series": "DHHNGSP",
       "label": "Henry Hub natural gas",
-      "age_days": 8,
+      "age_days": 2,
       "source_url": "https://fred.stlouisfed.org/series/DHHNGSP"
     }
   },
