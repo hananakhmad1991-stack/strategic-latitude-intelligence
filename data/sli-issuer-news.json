@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-31T03:40:01.480029Z",
+  "updated_at_utc": "2026-12-31T12:12:20.076344Z",
   "status": "partial",
   "covered_tickers": [
     "MEDC",
@@ -36,11 +36,237 @@
     "INTP",
     "INKP"
   ],
-  "scanned_feeds": 30,
+  "scanned_feeds": 31,
   "requested_feeds": 32,
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_e71fdf72adff7e7e5a6e9a",
+      "title": "WIKA Kantongi Persetujuan Penuh Restrukturisasi Utang Rp10,27 Triliun - Bisnis.com - Ekonomi",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS2hwbC1Db3plQlpDeUxjR0JIRE92X2RHV0czdEpYY2Y4OWUwMGh2TUtWMVlPUWRrd240VHZlV0ZBdi1IWUFsMTJPaEVULWlPbUZuM2hwaE1tVlBoV3FCZFlnWXM3MDdoaGRyTVktVkluUkZPTzJJMjFHbnd1SnhKTDRUdzNaNE4xQVc4eldTRzR1d1VQMGVOeGxlcERVRWdkQVpZY1BMcUtJY0ZneU9VVW1WYTVmblpQS0Z3bWFB?oc=5",
+      "publisher": "Bisnis.com - Ekonomi",
+      "published_at_utc": "2026-12-31T11:42:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "WIKA"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_0200169c52546fd7c14850",
+      "title": "INDF-ICBP Akhiri Buyback, Total Pembelian Capai 3 Juta Saham - IDX Channel",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdzZGZVJhV1lBX3NJMkc2QkJTRTZfNlVtdHFrUkZIblhUNWQ5QjFOTXd4S205MVkyajVSSHE5eUF2SlRIUTFiTExXUC1ZNWo2Wkd5Y2NDSnlnbHl3MUY3NkNlaWhST1JTdm5NVlc5UVNJamZjMzUtc3dKWE1VUkpzUkpHYTl5d0xIcTJRa0V4Z1I1dllEdHpuOVVkcURfdjDSAaQBQVVfeXFMT0p5c1ZheVhZaE1tREd5bWZEUTNabjlIVGlPY1R5TkdXaGhiQzNmVTdBOG1mRDlkVXA1dXFMUkd5aThKTlg5bm5ySkg5ZEhwcU5SVWxDV1k0d05weFRQdHNueVN0TlozVUloeDdQUGhmXzZRSFgtZ1h2eXRzOVJaOFFDT3B4MGZWNHJYbll0LVF1N1pLZGlTd3pLV0ExVV85VGVuZ08?oc=5",
+      "publisher": "IDX Channel",
+      "published_at_utc": "2026-12-31T11:18:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ICBP",
+        "INDF"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_a1d81805b3d9cc23e7c35c",
+      "title": "PTPP Upayakan Pembukaan Kembali Perdagangan Saham di BEI - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sNXZOZUROdUlKQ1pTTl9lRlhFWEJTekFXcTMyak9XMGUwdDBwcGNTZGE4Wkt5enZOWE1FZmdiYXppQTJTRUNDOGZ2U0dtcDRpaGpQVTVudEcxZ1VTaG15LWdHdFltUkk?oc=5",
+      "publisher": "cwibc.co.id",
+      "published_at_utc": "2026-12-31T10:01:58Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PTPP"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_f13a3247db8c7ab8aba44e",
+      "title": "Kejar Pemulihan Suspensi Saham, PTPP Gelar Ulang RUPO dan RUPSU - IDX Channel",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNejRCQTU0LXVIeHZBZy1TdGkzcWJaalB2NjNnb3piS1RpM2E5NTg0XzNlZkNvWHdmVWxIYnJtdHVhN0d1UlVKS2dPODBfaE1ibGI2LUNMeEZZbWpRTTR5VzlMOTJzajZnSVhjcTloXzNDSVY4Q1phOGtwZWZWRVBRYWd1NWY2YkhTWURVYnVNTTEyeDdxN0t2X1djSm9BSHlrS3ZB0gGoAUFVX3lxTFByaW5NM1p6b09zZ0ZTUHM2V1NkTXBCVC1sVmVQWGYwbThoUGstUFdRT1B2aWprOGpQR0FIbmVwTEkwdzFjLTlHX1d0SzVxSzFQSjhPODVYTFZyZFhfeEtHa1lYbjJpRlNaX1picWtKNTlKeDJ3TE54Yk5nYjRFd1ltcGhYaER0SVNrVzFLRUhrWC14Y1NEdENIcGZ3b3N4c3hQMHRGUEtHUw?oc=5",
+      "publisher": "IDX Channel",
+      "published_at_utc": "2026-12-31T09:59:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PTPP"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_a3c88ef577e0e2346e7c0a",
+      "title": "Samudera Indonesia suntik modal Rp145,77 miliar ke anak usaha - IDNFinancials",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemhKWUlqa3B3MnZTbDRvRGdvb2QyWm1SeV9nZHM0UmJRdDcxb3EyZXcyY29WT2dRcmFFV0dXWTg5UEZTckc2eTUtY1dWdTVfSjR0VDQ4czdQbDU4OHJsNzRINGpwaDNEVEpGYlZiMXBVVVU0VmdiRmtSN21qV1I2dzNYS3AxNl9fWlFrY0JObXJFY0ZOZjlEMjVDdDNQbWRoSE1MNDVucEI?oc=5",
+      "publisher": "IDNFinancials",
+      "published_at_utc": "2026-12-31T09:00:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMDR"
+      ],
+      "sector": "transport",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_80046add7c226ae154c68e",
+      "title": "Realisasi Buyback Indofood Sukses Makmur (INDF) Sudah Mencapai 2,16 Juta Saham - kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUmZmSTNyM1E1M2dBS2F4ZGRyeG1zZEQyLVpNUGY5VDE3Y1VaZXotdFlDUW9XMXE1TnF0RTNGM1VCX2JHeGFELWRYOVVKYTVJUkkzU3Q1OFNzek4zellUUDFCZXA2cFdScHBzN0owSjFudG1tOUVIeUJHRWdpMHI3aXBtWmJBR1pHN2dqV2ZTS1BOdUhaaU5JQy0tempReEZ6STdDb3IzUmJHdlY3aENTUNIBqAFBVV95cUxOc1Ryb0dkaTU1R2JUTUtINUR2Y2poUmpXMm02ejRnbkRvME5xN1UzcVdJR0x1cUEtTDYzblNvZFVRLXdQNGlQVFRHV00xcVR0bzY5U0pMNmRza1BhNGdOOExNak5DdFpfdVpfVGR6dTBtcWFURXBoRXpmbmhZT2YzRkVja0ZWX3dRTmpvalBRUHZXalhoU1ZQSXBMNG1mMU5ZNFBCVkFEamo?oc=5",
+      "publisher": "kontan.co.id",
+      "published_at_utc": "2026-12-31T08:39:12Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INDF"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_2191d8142322ca688ac011",
+      "title": "Realisasi Buyback Indofood Sukses Makmur (INDF) Sudah Mencapai 2,16 Juta Saham - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sUExkRU94azVKSlh1TUhXRHNwTFJtWFJDZXJya0phUk1sb0xJczNicVQtMVkyQUR2dG1BZkctZEVIV0NfWDR6ajBzSl9IcnE0YXYtY0pVSDdJZldMcFg2VzN1b1JTdw?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2026-12-31T08:39:12Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "INDF"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_31a199dab3d131b5c74c91",
+      "title": "ICBP Tuntaskan Buyback 858.000 Saham, Sahamnya Telah Menguat 4,89% dalam Tiga Bulan - kontan.co.id",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa1Brcm5mYjNLLThSaFJuYmhhWmRUZU9XckIxTzEwTWhPY3I2Q1JQSVBlMkJwOWx2WjVzRDh1elVMSGxBY2NRSFdnX21Ta0dyX0ppaGJfVHlqRnlIYmxfYmRsdWhOZno2TVM5QUtRRUE0QTFwZkxnWEoxOTNWekoxYllpdHRvcktodHpwX0FGOVpqUmdPaERWeGxCd29KSjl5V1gxTXdud2JDTkdESkQ4VmFJNVBrQdIBrgFBVV95cUxNNkhyeVB5TE1KQUcxRzRERFFVanI5b2MxRjYtWVo4bEIzUTJxSUo4ZWViWFR6Z1I4eGNtTk9TUFJrOXYyLUJtanVQb3c3VWFwNDVnekxCcmcwdFQyWWtRX292N1NFUmotdUJkZ2g0SkVBbGw0MXY5eGdkYVh2ZmZpc3JKY2x2SGxCaC1kVGtWSnhtZm9aeWgwOXY4QmNvX1ZDWUlRRFdWdlhwRXlvU3c?oc=5",
+      "publisher": "kontan.co.id",
+      "published_at_utc": "2026-12-31T08:04:19Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ICBP"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_a5b45691a39499a9892f1c",
+      "title": "ICBP Tuntaskan Buyback 858.000 Saham, Sahamnya Telah Menguat 4,89% dalam Tiga Bulan - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlZHZ2V3dVcFdoTHlHZVdqc2xEdnhsMS1ocWlwMGg5WEJGLTVXeFZnNTA3Z3FNT1FNQlY5b2F5Qnc5VDd0a3VYVUdwbVU5WUZHeVNiVG5YSmFmU1NZR0paVjFnbndxZw?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2026-12-31T08:04:19Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ICBP"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_24a224ccf16eae63d2cf68",
+      "title": "GOTO Musnahkan 32,18 Miliar Saham Treasuri Setara 2,7% Porsi Modal - Emitennews.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSTRJeWR5dHlYNDVEMHdFOERMaFhhQUFWanQwVHYtOEFmbWFsLVBidkM1UlNSeTVMT2VhUUhrLXJjQVBPMGdXRHp4WTM3cVFkRTNPQ25LTXZJUm9XWTFISi1VNkZaUXFneTlRWEQ5ZlE4bThTc1oxX01TMHJ2Q1FrY1UyTGI4ek1aZWhrVnZRb2pEUVpzY1JpQTdrNA?oc=5",
+      "publisher": "Emitennews.com",
+      "published_at_utc": "2026-12-31T07:15:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "GOTO"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_c5a0b57855275ac442fd87",
+      "title": "Kilas Balik Indeks Bisnis-27 2026 : Saham Grup Bakrie Paling Tertekan, ADRO & PTBA Menghijau - Data Indonesia.id",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTWhScjE3VmNQSFJwRHNOcEZUOFdTSUZYVmVSQ052aWpkU0FpY19oTVowS3FuQ0thZ1JmdnlMSUljcWpfZDJuUkhJNFBTMVM3Wm5ZRzBLWGt2MkVkbF9OeWk1Wm84ZjRmbnR3UHZlWkdNV2gxY2hsekNlSmNZbWtTRno1Y204ZThuSzBHU1pKNUVzZkw3Q3lzUkFSQmF5eDMwZjNmUnNOWi1CWFBSM01XQ3E5dFZXdnR4VHQ2MWE1Q1AwWnF4aVFJeGxn?oc=5",
+      "publisher": "Data Indonesia.id",
+      "published_at_utc": "2026-12-31T03:59:47Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO",
+        "PTBA"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_1a67e3f3a5308ac735d3ab",
+      "title": "Armada Baru Garuda Indonesia Siapkan 6 Pesawat Tiba di 2027 - Gotrade",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUDM1VXF3dVdUOG1kVXo3Z0JxcXliRXowN0JjNTJaYVdtVXRBQXRYaXZUSnRLQjRNOENTVktoeHVGSGVnVzBSX0xGWkZHcnpWLVR0LVdybzNKaVpFNU16UFZyWDJ4WFY0QUU5MHp0VWdUQXhVT2JTeGxQMFF5b3NqN2hfSkZfUQ?oc=5",
+      "publisher": "Gotrade",
+      "published_at_utc": "2026-12-31T03:19:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "GIAA"
+      ],
+      "sector": "transport",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_4cbca96a7f329ff5257de8",
+      "title": "UNTR rampungkan buyback di harga rata-rata Rp24.090 - IDNFinancials",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZklRRkxZQzhwaWJPOThXc1JETXgzYWp3bjQ0bWZualBUZEpMd3lwMlExOUJpNGVGNkEwTkJKWmdFWVVfWGJBNVRGRF82d1VSTkh2MHVWeUxrcUxBay1kNTAzcDlEMWRHSlFCVDF6bXN3b3RiMVJCNjM1clFkZkpMMmRGR3ByckJiRnBwbzl6UzZMTHF3NjZkNTN6bw?oc=5",
+      "publisher": "IDNFinancials",
+      "published_at_utc": "2026-12-31T03:15:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "UNTR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_4410d46b30645b5cf22444",
+      "title": "Transaksi Derivatif BEI Melonjak 45,69 Persen pada 2026, PGAS-Alibaba Jadi Underlying Baru - kumparan.com - Kumparan.com",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSThPTV9IVFRBbkloaFFiNHl2T1NtWFhGZUxGcG42RThSdlIxRHZhamEtRm9FblBPcE9iajBoNHlPSG9teXRON1RCVDNlWDJVdTM5ZmhtSnFsbUxtTFRmSEwxYzBLYlBBX002bXNwMXlWRFUtcHByOW1EcnBnbWcxVXRaRkxLVDRmczZxOUxZaWlwakxaanhic1N4VUs1VTlpZU1PT2dkU1EwNkJhMkVJM2xVc3F6a25md2NmSzZuM1RrQV9tQmRnelJraFBxa3pWbDc00gHbAUFVX3lxTE5qWTRKQ29DTUlGU2NBVVFpR01vOXczLUh2LThlRG5Lb2d3MER4elhLN3FGck0yZjZmUXh6dzU5Z0FGc2lGOTQyYnhvQ1p5bk0tVmhZOUI0ZkhmbGV4SVBvZF9LTXl6UHJsQWRvZUhiUlVqdzMtUjhDRy05Ymg3S2J5MlZrQTlpX25SMW8xcWY5dXdfZTVhbG1RMWpvQWNwMDZTblRLcGU4OWNkV0xWc2hjZV90YllvS3poS1I0Z0xuRldwRGZMVVZMNndrNTVOMjBlWjJpVE9ZM19vVQ?oc=5",
+      "publisher": "Kumparan.com",
+      "published_at_utc": "2026-12-31T03:12:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PGAS"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_2201d78f9f44ea9d9a5000",
       "title": "TLKM mengalihkan kepemilikan Mediacast ke Danan... - Pluang",
@@ -958,6 +1184,22 @@
       "title": "Saham HSC 29 Desember: Kapitalisasi Turun 0,33%, BREN Tahan Pelemahan - kontan.co.id",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZmN3YkctOU5ubzNkQ1hGMXk3aGNUZnAxeVdpaFh1YzRic2c0ajFRZHNuelNLQVBtLWVxOVNDUHR5Y3NCNDJ3VGVyMU5iVkNreUpYSW4tVWJST0w2LVBoVFZvdE0xNjIxcEFNMzh6WEhSMmE0bTFLc1plTjN4NUg1bUFZUDlqRkFGMUJla3M3V2NFQWZqY0xmUnN1VHIwSWpQUWln0gGbAUFVX3lxTE4xdDVPM0FtWXZHMjlWNTZCUkhBa1dnTXY5MmwyMUhacVhWUFlWWnpQekxlOVhESy1hc2VGX3ZSTFhoN0ZqbEkyendxZDk4OFNNOE5OdkduVDBhdXBGQXFmVmh2cVpYZ0ZEUU5vWjdPRVRlblpKelZrWjNfeUVHTV9HZGlwSjVoeVBna2VpakRDY3FxQ01fM0FWMUkw?oc=5",
       "publisher": "kontan.co.id",
+      "published_at_utc": "2026-12-29T22:37:25Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "BREN"
+      ],
+      "sector": "energy",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_21891116ee6ade3d001bcc",
+      "title": "Saham HSC 29 Desember: Kapitalisasi Turun 0,33%, BREN Tahan Pelemahan - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qd1dLdXJneXVmTmxPWjViOWVwcFJydHhsSVdoOEFSWGJPWDlJQkROeF94LUVROFpNUng5cFIwb1FzeGlkeXAwTWZ6ckNXNXRCYkxYaHR4YkpjdndwUlV5UXdKdlZ6UQ?oc=5",
+      "publisher": "TradingView",
       "published_at_utc": "2026-12-29T22:37:25Z",
       "date_type": "rss_pubdate",
       "tickers": [
@@ -3488,251 +3730,6 @@
         "BREN"
       ],
       "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_3442dde4911a7e81ca7a0d",
-      "title": "IHSG Menguat Tipis, Simak Rekomendasi Saham CPIN, EXCL, dan UNTR - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZzBLelM4QVF2YThCTlJSQ2lsRW5VMjhmUmRxc1ZnS2FkUE1ERW5yLTRkYm1qSnlJU2szclZlcTZnbE5hZE00dnZxS3RuSTlQOWctUTdoampvNHNWRVRLWlBBdkxUYWFId1hhYVhNZkFhb2ZFcTlWTVJhSjZQLUlRdTRiWjNUcDFhcHMxLWFoa2xpbWYyWm1WSWNiNE1BNmUzUGNhSFpNempoWUFv0gGkAUFVX3lxTE51NmtNa081R3hDRkVYUnpPSHVydFVZNVZHLXhJRV9oYUxVQWlHUExXRDgyeUpxcEJPck9tb0VTbjZSUjFHZkJMMVZPWnZoOUlyR3Q3MFpJLURNREFHN3NkeTFWekRWX0Jjbjd2U0t2MlpDay1YYWxIWG5HMm1kUnkxZlJhX0NNUFFQZEtYU2UyT1JiX1dwVkUtYU9oYi14c3p5VUd6?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-23T10:30:35Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "CPIN",
-        "UNTR"
-      ],
-      "sector": "food",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_97fa82b431af6895e230ef",
-      "title": "Booming AI dan Data Center Tak Angkat Saham DCII, Ini Penyebabnya - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9takxpSG9ySGxuMmdQcm1mRmM5X2d0QWhTRzB0U2ZjcVVGZXF6bXR6OVN1dlgzd2JWMVlfYmlrR1JqaVhLRVhicmwxcVNGMUNjVlY0dWRwaWY3SVBuN3UwWTJsaE5iUQ?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-12-23T10:16:18Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "DCII"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_81190700234b53b0ecbfd7",
-      "title": "BREN Dilepas Asing Rp280,9 Miliar tapi Rebound 18,7%, Cara Membacanya lewat Broker Summary - Ajaib",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWEt1aG9aS2NxSDRoZnRyUE1UZzN0aEtoT2xZaGEyM2haVzdRM1V6MndjTkxxZkJIZzgwU3o1M3lPYlhBNmtYa25RV0JRUGxpbW9PX0Q0NlE0b3VPejRMd0hoa2t3Z0ljN0FiN0h0UWxSUWJISmpqOUlvcDVRU0tSUTdzT0dlRnJRSmlxRHFoR05rbzZPZzlselVkRFAtRFNuc3o1Nmln?oc=5",
-      "publisher": "Ajaib",
-      "published_at_utc": "2026-12-23T09:50:05Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "BREN"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_0c6c79367c63d18fced2fa",
-      "title": "Rights Issue GIAA Rp63 di Atas Harga Pasar, Simak Jadwal Tebus dan Potensi Dilusi 19,51% - Ajaib",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaEY1TTFOWjRsczhGSjRJeEpTYjBQVzdMWXdQZ0FndWZoMGhwNmVMdTlRYmVEcTd4RDhIcFhRSl9Cbk9ET0ZhNVo4eVdLOXBQRDRKS0w1RlBsY1VQMTFrZV9VaThiS2VHR3VHUFV4Qk5WenNFWXpLYkFxRWdHbUdUT2xqSm9ZV0pUZXBydUJ1VEd5UzVHQVhESHlycDBNVVRRak1PNXRhMGh6LS0tY3prcklYR3pJWFFyNzIzU2tQZw?oc=5",
-      "publisher": "Ajaib",
-      "published_at_utc": "2026-12-23T09:45:04Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GIAA"
-      ],
-      "sector": "transport",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_cf6421f76e021e5f6a9db9",
-      "title": "IHSG Naik Tipis, Saham GOTO dan INKP Melejit - investor.id",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMlhlbWNIc3RuVnh2TVFkeXNaRTNqVWFpLTlTanJ5clAyeGNvZWVsTVI0VUZFM2E4SndRckJlc2lLWmxKUE51bWlYUGMxZ0NpZUE3TDAzaEY5Q2w4OVByQ3hSTV96a052enBjTFJJeWd3VjhVX1lHOERtb0RFNXNjSjlaRQ?oc=5",
-      "publisher": "investor.id",
-      "published_at_utc": "2026-12-23T09:27:40Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO",
-        "INKP"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_4d71e7d3ad1f349b35a880",
-      "title": "IHSG Ditutup Menguat Ditopang Laju BBRI & TLKM Cs - Bisnis.com - Market",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlJ1OVdwejlPQ3doU05DQWR5alJsUWVqWnZiOG9ZbUpmWlkwUlc4MkNFS1pwS183a25ZNDZlZ1FnVHl1dVkxY2R6Z1hyR2RmLVhSYmVlb21JMzZEcTFfaEJyUzlFTGNudDVub2hRcGZuT2plaWZqOEJsekkyZklvMWZBbXlMTk1XbUwwbUZJeDVVdHBfTkZVV0dlbm15dw?oc=5",
-      "publisher": "Bisnis.com - Market",
-      "published_at_utc": "2026-12-23T09:18:54Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "TLKM"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_f6d1e224341b328a532b70",
-      "title": "IHSG Naik Tipis 0,05% ke 5.189 pada Rabu (23/12), GOTO, INKP, AKRA Top Gainers LQ45 - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRnprVUdOSXBpX2NxbTBnQjF2a3JwRHFfQTMzZmRhcnhObnd6aU5kTjZHMW9Bc0JIUE1pRDBUUER0ek1zZWlHYXFKUXpCZ01naWcxd1RKMUM2Ml85ajltNGpvUDVtLXVQT1JyUWVvNmgxMlRzcWxwOERlelZZTzU3NFJLczRzeEY5UU8tMDJoajlTVnJNelpHcVVsaUhpT1BWU2ZORVEtOEp2dHF0SVUw0gGnAUFVX3lxTFA4YUk4ZFF5cVdBaXBOcHVPd0ZiN1dpd1Y5dGJCdThIczhvSkFVVGE1d1pEUm10UEI5amxySjFfUDMtbkZ6TktwWl9TeXJlQWw1bmpOenV4U2lUT3FhTFZGZVk0SWJ1WllYcFNyclpjVC1Wa2NDdWtyNkZ4ckE2dTBIWmh0T2lvcTN2Z3g1a29YSHh6OEdyTFRMX1d5WGtRenJ3YzQwamxZ?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-23T09:09:15Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO",
-        "INKP"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_9a417bde4866474a90f09d",
-      "title": "Bursa Saham Menghijau Sebelum Libur Natal, BREN hingga BBRI Masuk Daftar Jual Asing - Suara Merdeka Pekalongan - Suara Merdeka Pekalongan",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX1VVaHBlRk9uWmlMNExfc1ctZVF3dzdfQlhwVm9FWnMtRTIwOGEwNDB1UFhtR1ZHTV9ZS1hVRDlMSmdaRVYyVm93T25jRkQ2S3o1eUwtSFEwZHFzZ29GTWF6Z29zZUNBMXdfYnA1UWloZXRnbTYzMUgwMTVPbmhpSUtDNVBWS0tqY1B2UXFic3pqc3A0ajVaU0RJeVRtVjdqSHk3SDcxNEwyZUZoSmwzMTlab2JXTW9sSU5jNVROZUNaTDhHSXEyeTBvQlNEOGt3NnZqM9IB2gFBVV95cUxQNE9ITHR5R2Q5RFVOM2t3RmwycmdDYkladGt4Z2JqYzExZ2Z2THJqWndZQ25fVGdpZzFLX0VTeWJYSlQ3TUpIMTJoRnE1N3N0dHpDdmdHSWM5TTg1OGw0ZXlXUkVrZnhraTM2NEZRS2otT1VkRVFNN0NZUVJkSHFIOGx2dXQ0aWNFUnVDZUV5U2pFOF9lc2c2NGt0b29wekM4cmE0TGlXa3l1SDhUa2lqSEFvZHY5YXBkV3NxMlZyZ1h0UUp4UVdHSjRHcGpOS3NFZUZmdlQxSlpFQQ?oc=5",
-      "publisher": "Suara Merdeka Pekalongan",
-      "published_at_utc": "2026-12-23T08:46:04Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "BREN"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_9e93cd955267d252c79831",
-      "title": "IHSG Menguat 0,69 Persen, Asing Borong BBCA dan Lepas BREN - KabarBursa.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORnFxNnJGTkpkRHp0U1pCV19EMm5iVm9JX0I2UjF3MEZCcVRqS1JBT1RlU3dER1dFY1R4TEZDRFpUSUltS3JTWUx4ZlB4S2hCUDUtVi1pM29nUUZoOFpRZTl1eDlEa2I4VjJHUHNYWDdFcWdCanJPV0psUlA3V2VQd0xrV1FDMDlYR0ltVlBrSUhTTHRSZV9UVnVhR1BHcjMx?oc=5",
-      "publisher": "KabarBursa.com",
-      "published_at_utc": "2026-12-23T05:57:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "BREN"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_78ff1c4fa917580b04c73c",
-      "title": "Volume Penjualan Tertahan, Persaingan Semen Bayangi Prospek SMGR - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0FQOUs4YS1wc1BkTC1tOVhQQ3k5OXlPcHA1RnZQQWtBdC1zR1lCOHRDWXkzM2s0WHU0Z2xLbXk5aFozZ3AwOEtyZEUxaVhOWi1pYkdfbk80c2F1bWc3ZkNpeWV6X3p2VTg4eWN2R3hLUVBVQTVMNUdoY0MtcEdXNjVHQWdwdmsyVHRRYWJLQnJ3R0xUV3V3S21LcU1HdUd40gGYAUFVX3lxTE1LaXpPM1dlbko1aURxOVBSdktzM3IwNWh5bkhsOFBoSXhrVnpaaEVxRnhzOFBOckFLVTV1R2x0dGVKUTlTQXpZQ2g4R19RWVM4TUtMYWE1R3BvbFNMOHdKNFljQ3NjZnZqU2FsQTR4SXU1d1R2M1FOM0hlQVZudW1oeDBRUXpWajQtSWRXTGVYbXpHN1BUZG5Q?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-23T05:43:17Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "SMGR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_06bf50c7a3f55db86667e7",
-      "title": "Saham Teknologi Babak Belur di 2026, Analis Ungkap Prospek TLKM, MTDL, DCII - Katadata.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSF9ycGRpcHNrdFc3bWRqVWtmbWc5NmZRS1RZTFNLeWpuUzlxUlVDTGItT3VDWUpDTEg2dlAxbWxld0RMQTVZODVyUS1LVGQycTEzMlpldlhPUWRHd2g0RUZ0MDhJam1zN1l0YWszckhoT3p6RHI0RFFaMWFsS3VIQndOM1RQMld5cWJOM2JacUhheC1QVVdVaG1OM1plZDJ0ZFBZMWJ1WXlxREFGTE9BaVJIUW5YT0Z3alNwQ0RGQU9HSWPSAcgBQVVfeXFMTmppTWJVVmV1OFNGU2g2czNvbGprcFB4TTlDc3BiZWd2YnVqX2pUUm9MNEtLWlR6LTBfWTJ5bjRDSlJnc2syWWRuMThUSHpMNEdTR3ZkdXl1TUIxdFRMNk82T0F6YzZzVUZ5S3l1ejAwQzE0TWtkMWpYVWpGOExVdWNMMGlDTGdpZnVnR2h0XzJzZ25Pa1lfRlhGZVRKb2JKYUVhdzBfd3otRFNMS1JYRUZvV3dSaWJZZjdFRTBwdEM0Uk51N3ctYkE?oc=5",
-      "publisher": "Katadata.co.id",
-      "published_at_utc": "2026-12-23T05:28:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "DCII"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_da0a538b27af941984b997",
-      "title": "IHSG Naik 0,69% ke 5.222 pada Sesi I Rabu (23/12), Top Gainers: GOTO, AKRA, PTBA - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRzlvSmVmQnh0bWQyb0lLVVYxRlNNVVJxOEs4akFVNWthUWpDSGwtUllhYmJ5UjdJaEhVd2lTWnNrTW5LM1NNYlR6TTdQdEVnQ3B4M09ib1F4dzVjQjFDQVowV0R6bmI4bG10eFFmTFBIVHRESW5TVTdOcTY4LWdLY2ZMNlZfenFIZGNBUVRZekswMHdIVW9LMTVobnlZMjV2UjM5Wm9YVndWZ9IBogFBVV95cUxQbWZPbHBUWU1Fc3A2SHB1VnZhUFg0YmY0V0NDZE4tSGM3S1lUQnZrNlh6M3YtQ1Q3bGx5Y3ptQUZZRzZiTHA4MmNTUUtpc1ZCMmhVWGZQYmluOFh6MFdLRUpuWnZONEhNajQ4ZUNPWVBTMmozMFM0eGt1QkhfZnR1ZGhTbXR2MWRqdG92V19YZnNNVkM1VS1mSHhjYnlqOHpjcEE?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-23T05:27:52Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO",
-        "PTBA"
-      ],
-      "sector": "coal",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_b9ff6222b14f998b8b2560",
-      "title": "IHSG Terkoreksi Hari Ini (22/12), AMMN, TLKM hingga ANTM Tertekan - Data Indonesia.id",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLXBwZEtOMWdCTWFkd2VLbk14enJkY1pVX0JCaW9KVk0wQmc5cno1R3lGa0NoMVRRelBYM0Y1aGZwb0tyb0xOV0FXdi16LXVPMGVwZ1NkWWN1N2psbS1rMW1fUVZYakVHTEV0V1NqdEdKZFh6NFJ4ZHlEQ3JXYW9KMG5VSzV3TmQ3Mkk5SXlweUtnaUlKd0tlaTcxS3BuaTFQandXU0czcw?oc=5",
-      "publisher": "Data Indonesia.id",
-      "published_at_utc": "2026-12-23T04:01:48Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "AMMN",
-        "ANTM"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_c9105beacd9400a84edfcc",
-      "title": "Laba Semen Indonesia (SMGR) Diproyeksi Tumbuh 57%, Simak Rekomendasi Sahamnya - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGF3RVlrYU5PZGRSN05hM1NLYnRzMzVTdlFsYVNLak5UZS1aNTlGM0JyMXEtRGdsZEd5dy1GUG5TZUtuUDVuczRYZzczUU1wSEVtOTZWczR4Wm9mb0ItdVM5OFNvZ01iTFNKX0xRZTJhb3VPZ3pwcUh3aGdPSmpwOEdzR1dZSUE0N2lNcWVSdTIxOFNvdlFiNXdTY18yeFJ4bm9aS05QZ0s3alplb0IxRDhvSnRmeGw1S3hld2pjMFNXWmRyUlBfOXhR0gGmAUFVX3lxTFBhS3hPM0E5MUJIRnRsRDNYUUk5MUdYbHJGdkpxMFJCYXg5c3VYcmpHUEp1emhiTnFtMmtiN1RIX0xaeDQzZi1fM0loZDNaandjd2U5N2tBZnZTWGNoeUE4QllqSlVwOC1vY3gyS3NlVGk0OUFUNTFKYWlZeVo2SXJkM1hrN2lxX1B6dXpMUWpWMXVPbjQ5RnVwcXNEOUFRbEZaUDRFNGc?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-23T03:49:39Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "SMGR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_da514a8afa6458262961a3",
-      "title": "Rekomendasi Saham Hari Ini: AMRT, BRMS, JPFA & SSIA - Bareksa.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeDQ4bm5vcDNPVk00Y1h4cDlFN0VaX3lhNUZOeUpQVHo2Wlc5VmdEbmh3WDNjWWFKZlZ2cnNNV09Zb3l5ZEQ3NHBfc1BmV05fSFo3d2NhZmVEaFU3S0VVbkw1X09UeUhuUE1HZGJaQkVYdWVLVGd4V285bUNRLUpQZkpKUFQ2bGxkTHZ3dTJXaXduZ09mRVZoVGdB?oc=5",
-      "publisher": "Bareksa.com",
-      "published_at_utc": "2026-12-23T03:48:12Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "JPFA"
-      ],
-      "sector": "food",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
