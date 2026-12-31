@@ -1,7 +1,12 @@
 {
-  "checked_at_utc": "2026-12-30T23:48:57.904442+00:00",
-  "found": 38,
-  "errors": [],
+  "checked_at_utc": "2026-12-31T06:55:48.789585+00:00",
+  "found": 35,
+  "errors": [
+    {
+      "topic": "Energy regulations and permits",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
   "topic_counts": [
     {
       "topic": "Oil & Gas · upstream / SKK Migas",
@@ -56,10 +61,6 @@
       "found": 3
     },
     {
-      "topic": "Energy regulations and permits",
-      "found": 3
-    },
-    {
       "topic": "Floods and infrastructure disruption",
       "found": 2
     }
@@ -68,7 +69,7 @@
     "oil_gas": 14,
     "coal": 3,
     "nre": 13,
-    "electricity": 7,
-    "cross_cutting": 7
+    "electricity": 6,
+    "cross_cutting": 5
   }
 }
