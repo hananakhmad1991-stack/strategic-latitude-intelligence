@@ -1,7 +1,7 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-31T12:12:20.076344Z",
-  "status": "partial",
+  "updated_at_utc": "2026-12-31T20:12:03.862888Z",
+  "status": "ok",
   "covered_tickers": [
     "MEDC",
     "PGAS",
@@ -36,11 +36,43 @@
     "INTP",
     "INKP"
   ],
-  "scanned_feeds": 31,
+  "scanned_feeds": 32,
   "requested_feeds": 32,
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_98cef85613f051160bf5e1",
+      "title": "SMDR Menangkap Peluang Terminal Peti Kemas Raksasa RI - Halaman 2 - investor.id",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZUpVeHU0UUF6UTVuTDV0UEtDenpZemxGQ0hSbDdVcF9PdXBLNkxTUzVna191aHUtaDJNMzREWUk2NDV3d1lBYW05WjFPZ0V3T3lYaTBuVldRVW45bG5wcVVjcXh0anVUZV9NcWJEdXBSOGQwandIZnBZVnZjci1weXRmYnhaS3pjdlFFN2lwQ1Y1ZUU?oc=5",
+      "publisher": "investor.id",
+      "published_at_utc": "2026-12-31T14:00:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "SMDR"
+      ],
+      "sector": "transport",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_6099ac1fd17f0a7e9e6867",
+      "title": "PTPP Pangkas Bisnis Jasa Kontraktor Tambang - investor.id",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONmhmeHM3S1VhV0hON0szRUFYVk84RGdpUzFUSHhqT3Ztcm0xZGlWeFprOGNKNnZia1pGZWpUaHNIQTRRZkg2SVVEdWZWRlFhZWFKYzFTcTlJN3dTLWdCVm50eVVwcS1sbVZTbzVLSmRVM0pucy14WXQ3by1adm9Ud25mUQ?oc=5",
+      "publisher": "investor.id",
+      "published_at_utc": "2026-12-31T13:00:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PTPP"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_e71fdf72adff7e7e5a6e9a",
       "title": "WIKA Kantongi Persetujuan Penuh Restrukturisasi Utang Rp10,27 Triliun - Bisnis.com - Ekonomi",
@@ -278,6 +310,22 @@
         "TLKM"
       ],
       "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_e7020e4b50ee4c0c957c7d",
+      "title": "Harga Emas Antam (ANTM) Logam Mulia Kamis Turun Tipis, Emas Dunia (XAUUSD) Melemah! - Sinar Harapan - Sinar Harapan",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXpBTzFWNlYzd25xSHRwUncyQURwOTBSa3U4SHlxRmtlNjg3OHhUbXZmTTE0WHhGNExtOWNxTlFyQUVXeUxpS3lNWHlQdkFaV3pkbDViRTlOMTVWcmYydXNqLVRWNTlnRDQ2dF9kOVlqamxsdWVmcll0aW5wLWpVNEZjUnRBQ0NfZndZM0Z2cU1ZYk55S29NbGtPR0N6NEkzZ25OaEJsTFIxclF6QWlwclpsdlR2bDBTcjFoRVYtRVViY1XSAcgBQVVfeXFMTWRBMjl1aDg5OGxzZVVoWUNxUkVydVQ1T0NCNTdfTm9KNnFUTlF0ZnlXbFpQUXBmSGdiaEgxMWt0NUhGZjBLTXVBUGVvTlFhZ1hVUG0yOWhQYkk4MTVrTmVCYUdNOVVNbzJQSHBpNEdqMW9PSE9zLTU3VjF0NnAycFVJZWs5dzZiSUxUaVllSS1MRmREVlUtenJncVp5ZnRlX21KTTYwVm0xc1h6MTV0Ti1NSVltTjF5MlB3azFvcEhBR3ItQnVrWEo?oc=5",
+      "publisher": "Sinar Harapan",
+      "published_at_utc": "2026-12-31T02:36:51Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ANTM"
+      ],
+      "sector": "minerals",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -3649,87 +3697,6 @@
         "GOTO"
       ],
       "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_c7542fa5f8b6f336c51bcd",
-      "title": "MDKA Catat Laba USD157 Juta Saat Saham Tertekan - Lensa Hukum",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XRUd6Ujg2M3BPRkxzc3hQdjFvNElRdlUxMHltbWQ1ZG9KNVdCTmswMElGMG9PbVBSb0tNY0NpclhyUDBDUHExS1NoSUZNN25jVnlRNFZLN1c0YVc2azNkNFByVmNLdw?oc=5",
-      "publisher": "Lensa Hukum",
-      "published_at_utc": "2026-12-23T17:22:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "MDKA"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_68d83b174c5a6c5f9848b3",
-      "title": "Saham vs Obligasi MEDC: Saat Dividen Nihil, Kupon Tetap Berjalan - Emitennews.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdVAzNWVCVXNVRVJhQjdnWXJqUTVrMXJZTFRLZ2JrMnk4TDdHNFljNkhWVHFVTnJiXzBpbmtVYUllODJiMnJOemdSVDJwYmZ1dHBEb1ViWWZNZVpCYk52Rnp0ZnhaSUtrTmo3bFlWMmxnSWU1TEpmcVJ4OWQ4S01SMWZZZmJRRVVRM0ZVS3VfejgxVi0xZzJ4MWRR?oc=5",
-      "publisher": "Emitennews.com",
-      "published_at_utc": "2026-12-23T15:04:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "MEDC"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_c21a34ea5042f240e2578a",
-      "title": "Simak Rekomendasi Teknikal Saham untuk Kamis (9/7): TLKM, INKP, dan AKRA - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uVUplU1prcTVjZHVfcTRlaF9OeXZaSnd6anpnZjNkcDduWUp6MkJEUmM5eGFTYWZvcmp3YXNJdDVtbkZ5Y3VfVkJldzNWeUg4VnMxc0RCSFhEMndCZmhxTkpjSThFdw?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-12-23T14:22:09Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "INKP",
-        "TLKM"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_f15843a5c1ec833c4a24d3",
-      "title": "Pasokan Batubara DMO Berpeluang Dongkrak Penjualan SMGR, Simak Rekomendasi Sahamnya - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQekt1M3VmdXhTNWlEakFhMDFfN3o4TC1sMnN4ZGw5ekd0R0Z0Rk5COEFMcnJyOElQb3dwZnNRREExTjA3c0E2cGNITFloTVBydm1EakMwSXRmQzhfakVwM0RhUXlkYkxsN0NXQkc3VTZBdVNLdXJyRFM0MFhOTG9jNjhuRWNzYjRvMlBhTTNBSWFyWl9UdXk1bDJ3TGMxMzFRTnlWVVdfNkJBVnNqM2xaZHNkRUtGQjBCMGfSAbIBQVVfeXFMUEd3MkljakVnOEYxQVItR3E2Z2ZQTGE0cHkxZE5Ec0g0TGY3UTl3X0c2bl83NUxQMzhRS2oyQWI3YlRVM0FTMWx0OWQ1UUFHWjRqbzVfQ0VOOUNFSmdJazRIRUFwOHZNdlVnbDVNcVY1WmE0VnhPdnJFUDJjYk1SZnpZWmJ0RnZVdVdFS3BnQ0lMaENuSFdDX2FoMXBQSkQ1YkFLOGZHU2VuTllHaTZIbVN4Zw?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-23T13:15:22Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "SMGR"
-      ],
-      "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_fc5550477f78286f2371f5",
-      "title": "Arus Dana Terpecah di Saham BBCA dan BREN - investor.id",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdENaekxmczk1WDNXRlNkSXhqbkV3d1RtS09ZRDFEMGdFdG5FazBQSVJMMVdqUy1fYjE5YUJYSnlrdE9QUnI1UlB0VjdvN1d6NlQzQTB0YzhieVgyc0hUMFlTQWx6ejhENy14VGlpNTMyejZicEV5OEE4eW9IMC1seg?oc=5",
-      "publisher": "investor.id",
-      "published_at_utc": "2026-12-23T12:45:28Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "BREN"
-      ],
-      "sector": "energy",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
