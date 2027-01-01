@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T00:33:38.879230+00:00",
+  "checked_at_utc": "2027-01-01T08:17:14.781516+00:00",
   "coverage": "GDELT discovery with per-topic RSS fallback: oil/gas 2-day, coal 5-day and NRE 7-day search windows; source-attributed unverified headlines, not a live incident database",
   "events": [
     {
@@ -32,6 +32,23 @@
       "publisher": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVg5eFlOR1FiT3MzVzdVN0U3Q0ZuMlpxdERSZmt3Wng3S01FVkJPck5SSlFHMWdIeE90X21FcjlWRkgxMDdzbXBWSGZvWE5sT1R6MmlGY2JzTXQ3ZVh6OTRPdUtJVTFWWFVvUHZXLUN0blU4U1dpVDZrcnl1aHdycGYyWm9RYkFwcWN2R2hYbEkzNEFnSlp2SDN1TTVQYm0ta09FZk00bDYta1E2UVNHYWd3?oc=5",
       "indexed_at_utc": "2026-12-31T12:12:12+00:00",
+      "impact_pathway": "Gas supply changes -> Asian LNG pricing -> power and industrial costs",
+      "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
+      "status": "Unverified aggregated news lead"
+    },
+    {
+      "topic": "Asian LNG and gas",
+      "topic_id": "lng_asia",
+      "type": "Gas supply",
+      "sector": "oil_gas",
+      "sector_tags": [
+        "oil_gas"
+      ],
+      "subsector": "gas_lng",
+      "title": "City gas firms may see steady recovery as LNG prices ease: Equirus Securities - CNBC TV18",
+      "publisher": "CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNd1BiSnUtay1nWnhUalFETlRtTGtVRWQ4eFk4MG8yQ3h3QkxZQVRTMENBOTNsVUY1ejZ3MGVuTDFDWkhRbFhiWi1XckZwbkVwNUswTlFSaUlqNmxGNWZZWklpYW5wQkJpQjREUURrYlNQRUlJdEpDVzJxR2RRME9oS3hlUUN4SnZHemc3OE1OdXFWakQ1dUhObGE1NmdTTEh0MnRwQmR5WEFyUUJzWEVMcm93cU1VZ3hBSHQtLVh6LVJ0R1M3WTdFSGJSMV9mSkktX3NUM2N3ZEkwM2VjUnQzRFJVcXBweTVFbHNiam9VYXhMaHN1RWlwOExwaF91QjNEMS1MMjVtUzhIZGN3VnhOQlp0RTNzOVQ4U01vbHB3dXowbHBkUEVWU2NqQ2JHTnd6dUQ2Z010SDNSblVPaDR0RDl0c9IByAJBVV95cUxPekxXdTJ6TzF2akw2YW9PQkQ5X0pWcHR6bE5HZlBsUmJzVkFHbGg2UHFhaHZFQ01paWdRLURPYWwtN1ZWWEJJNzNCcVhGcUxtU0hIRmhmczFrWXJ5cFMzbUcxRmVaQ3FPUndibmpOanR3U2pWNmhoU3dpTTVwdm1SU3dOeEVDV0ZHZlZTSFV3Qm1YcnByQUtSX29BZEpIWWpQUFd4YjFaVDJoaHcyUlp0cDlramxYaVBNMkZPaXJjZUQtekZDa3FzS2tQcnc5R2dDMXRaNndKRWRPSnVIc0phSW53TDBiSVh1ZHFoZjFKZVdKWDNUbC1ucmlDM0xXZy1rSFdjOEJlazl4X2xyQ0ZlMGJjUlJGSFl4SURtX2RQend4QkJEU0t0aEEtS20tZEdDSXBqWEtSek9vVTdrcWZ1ZzRSOVVwanhX?oc=5",
+      "indexed_at_utc": "2027-01-01T07:10:17+00:00",
       "impact_pathway": "Gas supply changes -> Asian LNG pricing -> power and industrial costs",
       "assessment": "Headline discovered via RSS. Incident, duration, physical impact and relevance to Indonesia require independent verification.",
       "status": "Unverified aggregated news lead"
@@ -123,7 +140,7 @@
     }
   ],
   "sector_counts": {
-    "oil_gas": 4,
+    "oil_gas": 5,
     "coal": 2,
     "nre": 1,
     "electricity": 0,
