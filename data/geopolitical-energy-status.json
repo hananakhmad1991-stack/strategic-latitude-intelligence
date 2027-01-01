@@ -1,9 +1,9 @@
 {
-  "checked_at_utc": "2027-01-01T08:17:14.781516+00:00",
+  "checked_at_utc": "2027-01-01T17:23:23.816099+00:00",
   "leads_found": 8,
   "sector_counts": {
-    "oil_gas": 5,
-    "coal": 2,
+    "oil_gas": 4,
+    "coal": 3,
     "nre": 1,
     "electricity": 0,
     "cross_cutting": 0
@@ -11,6 +11,10 @@
   "errors": [
     {
       "topic": "Red Sea and Bab el-Mandeb",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "topic": "Middle East energy infrastructure",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
