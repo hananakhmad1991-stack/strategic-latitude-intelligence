@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2026-12-31T20:12:03.862888Z",
+  "updated_at_utc": "2027-01-01T01:39:00.213785Z",
   "status": "ok",
   "covered_tickers": [
     "MEDC",
@@ -41,6 +41,22 @@
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_12b81b10db5800f0075715",
+      "title": "Telkom (TLKM) Resmi Gabungkan Telkom Akses dan Telkominfra - Bisnis.com - Market",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU0NBSUkxa3Z5aW85TGdBU212N2FndHJrX3JnenBIQmRRSV82aEZHTFU2R2xOMVRtSGJNM3A0ZUhxVC0tWFJkVlppd2dLVV80NUZvSW9kZmZrNGo0REZQSkFxc2RrWkliaWVEbFBVaF8zRWY3WjBRSEZPakM4TU83ckxnanoyOFd4ck9LSmEzbjhEaG52ZS1HUTIwMk5mWEF5SV9lNnZlMXNsMW1m?oc=5",
+      "publisher": "Bisnis.com - Market",
+      "published_at_utc": "2027-01-01T00:03:29Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "TLKM"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_98cef85613f051160bf5e1",
       "title": "SMDR Menangkap Peluang Terminal Peti Kemas Raksasa RI - Halaman 2 - investor.id",
@@ -1679,6 +1695,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_dfdd1c48f711bc08e5103b",
+      "title": "ISAT Kesulitan Menindaklanjuti Gap Naik di 1.395, Perseroan akan Adakan RUPS Luar Biasa Tahun Depan - fxstreet-id.com",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVjlDSUFxLTBFRHVINmRNbjBVTWVXcFlfaENZUTZ4dXVYWnlEbi1vOFp6T0V6Vm5Rc3ZPUlJmQkMxR1Fxbmkta3lzaUV6a3lRUTJ0RWNpcEQtNkNFbEF4cGM4NHBPbkp1SG1qMnNXSlhwY0ktbXJxcFRCc2w5ZWlkaURJOHFUU3ExR01pQ1ZSeHE2Q25ubmxvMWJVM2pJbWdLM093UWVLWEkxdEZic1premdnOUdDVEd5YmFGTDRMd3JRLWVpYmhNb0lVVXRpWERnaTBCdWk3WERHWUk?oc=5",
+      "publisher": "fxstreet-id.com",
+      "published_at_utc": "2026-12-29T03:17:14Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ISAT"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_d219d182a5d2b2acecc4ce",
       "title": "Saham ICBP dan MYOR: Pricing Power Jadi Andalan Saat Rupiah Melemah - Ajaib",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tVF9xcXJQUFRiUU1FSnNqbm80V241eGxOZmpMUm0ya3p5QmxjV1FDbktVUDkxN2tPdjZULUxJX0lsdUhuZFpGVnJ5Wm9CQnI0SVBvTWNRaFhTeERCamVacFV4TzJaV194czZQc2lMS0s?oc=5",
@@ -1787,6 +1819,22 @@
         "PTBA"
       ],
       "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_d41128e4ca540cbc9f9831",
+      "title": "UNTR Perkuat Bisnis Emas, Kucurkan US$25 Juta ke Tambang Doup - Bisnis.com - Market",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVUlMb3JTY083aUk5WnlBSnE1emFjSVdQLW43ejkyRzFpWnQ2YjdJbmUyUDBHc2Q3dnhTSWpJY09RdlpVR0JlTHdrbWlacm1lMnB3Sm9TRFdoX09pREtWUkRCd1hVd01ld3lRU0pGZl9NcXZueGtwOWpsdWlSRXZpUGlGZkdZSHRQX1NOcXV3dmtNR2V4WnpDclpkdVRFeW5KTEY5akJOdUg4Q0RfNllucQ?oc=5",
+      "publisher": "Bisnis.com - Market",
+      "published_at_utc": "2026-12-29T01:56:54Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "UNTR"
+      ],
+      "sector": "manufacturing",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -2024,6 +2072,22 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGUWJIMVpsVVROTm85Z0NXa3ZCcmUyRy15akx0VEg2LUpMdWhkV19SSkNKdFhUeUVDQ09adDN5SnoyYUF1TTJPYWJqZ3JlTEt5TlRUakpmRFBqSjk5NlRSV19BMWdkcFBDLUNjTURFZXkzSDg?oc=5",
       "publisher": "Tirto.id",
       "published_at_utc": "2026-12-28T11:56:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "TLKM"
+      ],
+      "sector": "technology",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_91da1cc7c81c6c33e3767e",
+      "title": "BBRI dan TLKM Teratas, Cek 10 Saham Net Sell Terbesar Asing di Awal Pekan Ini - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yVmtPd0l4eEQtMjQ2YURwNXg2RG1qUERCNUtITVZLQ1UyaW92bFRoM29SSHdZd1c3LXl2NS1WX2Nfc1N2SUgzR09Qd2hLV3A1YTRBb0ZVMmZuNTdLZGR2QzlWb0xoZw?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2026-12-28T11:42:27Z",
       "date_type": "rss_pubdate",
       "tickers": [
         "TLKM"
@@ -3617,86 +3681,6 @@
         "WIKA"
       ],
       "sector": "infrastructure",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_cd44808939468296691d81",
-      "title": "Harga Emas Antam (ANTM) Logam Mulia Kamis Naik, Emas Dunia (XAUUSD) Menguat! - Sinar Harapan - Sinar Harapan",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdGdLREZ1dHFaaG8xdmN4SWV5YUEzLW1wYkpQRnp5dHJUMEhRU1R0OFNfRjJFQnpZdVZ1Qkg2d2h2NHlQdXZ1NDk2RGVFNFo1LXo1eklLdTBaal9MNVJRY05oWlpBZ3BiaklrWEpmWDZVQ3JWSHBvY1JERDVrblpBVGw2Rzlqcmg5TVZ0Q3RtaUZMaGhnRmhKY2MxU2ZxbWVXRnlPMEgteV9HVnhpc09jbTU3ZkJjb2dvTmfSAb8BQVVfeXFMTmcwWWhVdk8yNkVyZjRIRl9HMzdRY3Z4NXFLQzViUHFoVmxaUmdDenhyVTRfNHhDQUo5bmdNYkRabXdVZ3NodjkySXFBcFVXTWhFQkcydWdyMWJOSFoxcHlVQUNOenZuMnYwYVlSMVo3MmVwd3N5Nmx5dnhIdzFkSGdaWGtvQmpFVEtVb0dGSHVCSEt2d0U4eWdCVWR5LWJCOEZZNnFTYTZZZFpkNHhmTDgyeDc4VmFFU0Q4S1E2X28?oc=5",
-      "publisher": "Sinar Harapan",
-      "published_at_utc": "2026-12-24T01:24:24Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ANTM"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_e654ffc6a4b45c5dbc9e16",
-      "title": "Saham HSC Susut Kapitalisasi hingga 0,88% pada 23 Desember, Tertekan BREN - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VaGVqYzVMX1hTOEJIRmNNY0l4QlMzbEQtMWhqV1EtQ2ZTOWpIZ3JNY2NUUm52Ym13d3ozb3BsVWcyVzBlc0xoSDNEV2VMMS14aW5DandIS3dvYm94c1QxMDVqVmU3Zw?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-12-23T23:39:36Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "BREN"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_56bb4263b4276c74246c21",
-      "title": "Saham HSC Susut Kapitalisasi hingga 0,88% pada 23 Desember, Tertekan BREN - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTGJZa3BOWm1rbE1pckczSThQTUlremJ2QVE5WU9NR2c1OFRobG5yTktsTElhVWdzYWtXTGZFMVBqU2NnNkx4NjRkbmNMTmhxUlBBbFJsNUc2bU9EU05HamRUQ3RqNGJQMDFWQzloY0E3bUpXQXNYMFZ6M1N3akNmNHBYMWkwZFJYOHI0U1U0TnE5VmdZYmpLakZOMGNoemNjYUM1Y2xTbkdMQdIBogFBVV95cUxQem11VEdhZWxqT3RmZzN3enVlNmlBZjFXaldUVXlXR1R5QU5MUG5ULTV3NHBadkNicVdNR3lONm9ydTA4U1pJaDc2OFFRZm45bW9FVlRzS3hyUXpQU2wxeHVaNDhpOEU4QS1Ec3lWRE9LNHJRY2pyV2xpUV95MXFsamxFYWhOVlBUczdacldPSGNQY3JZNWxSOXFkTnIzZEtaNlE?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-23T21:56:30Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "BREN"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_777814da5d0d30460c4add",
-      "title": "Saham HSC Susut Kapitalisasi hingga 0,88% pada 23 Desember, Tertekan BREN - KONTAN",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSjNOZXZqSHBfbkRJZ0hTQVBVMFNza0tENFZBd20xWFlydGRmOE9NZmM4M2V3ci1XVHlXSkdTWTh3cHFENzFsNW9YREtfTnJJOWxHemxKaTZDMjVqT3hCQ3NmOFk1U3dRRjBGQ0RzQUtMWEthbmRyYUdDS1VHc3hnWnZoV3E1dXZUU3drMjhUVTJHYTZONk5ZZHdwUzZNdFZRX2hsRzBxekZlS1dSNkFzVUx3?oc=5",
-      "publisher": "KONTAN",
-      "published_at_utc": "2026-12-23T21:56:30Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "BREN"
-      ],
-      "sector": "energy",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_0c30c1a049188d9d43bfab",
-      "title": "Daftar Saham LQ45 PER Terendah & Tertinggi (23 Desember 2026), GOTO Naik 4,17% - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRWowRWJWdmhIdXlUc1J6TWdJdDBWb1hhZ1JDUjdNaGxkVnFuMlhDWmp2SXdMWEk1TWdGNEFrZkJhc2FMTUpXZlhVSVo0MlNDS3drRWx4VkZ4U1hMbS1QWFhyN3dHS2JvbjladFp3RzI0Mnh2LXh3VFQ4ckl6SVhXLWFUWGh2YTZOTHd3cF9CUnlYVmZrWGtoR1dpam42RjQ4LXdaWkZIenNaT1nSAaMBQVVfeXFMTlZxSDlCcnowYnVuTzdVSnFJVHgtdnpIbzJ2YXo4T2xkbnBNVmdoWFpoWVM4Z0REUXZKQlBfOE10RTBheDRURjdkWFUtcjFjTzl2cHpwTkxyWVBTOFZWWmpnZDVHMDk3X2xPVExnUVI0OEhLYll1WFpTUkp5TkJrbnhyQ0JqRy1xVHZqWkVwWE9TVjdMTE1aU0paLWZqaVAzZVBDMA?oc=5",
-      "publisher": "kontan.co.id",
-      "published_at_utc": "2026-12-23T21:22:27Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO"
-      ],
-      "sector": "technology",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
