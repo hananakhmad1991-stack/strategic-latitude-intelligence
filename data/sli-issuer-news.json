@@ -1,7 +1,7 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2027-01-01T09:40:09.144287Z",
-  "status": "ok",
+  "updated_at_utc": "2027-01-01T18:08:49.637348Z",
+  "status": "partial",
   "covered_tickers": [
     "MEDC",
     "PGAS",
@@ -36,7 +36,7 @@
     "INTP",
     "INKP"
   ],
-  "scanned_feeds": 32,
+  "scanned_feeds": 31,
   "requested_feeds": 32,
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
@@ -132,6 +132,38 @@
         "ITMG"
       ],
       "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_8133f868826b716b86fc32",
+      "title": "Harga Komoditas Jadi Katalis, Simak Rekomendasi Saham Antam (ANTM) - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MZjg0RTEwZk5wdDZkZmRDT1VmR1pSdVRUZG5Nd2lXWGpjTGhlalRxTUQzZkdvdmRybWR2b3dqNzdaSVZZdGZuREFVX2ZLYS0yQ0M2LWpDaUROWWs1ZUtqRVFzdENPQQ?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2026-12-31T17:30:24Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ANTM"
+      ],
+      "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_82bcc027810f7033890bd7",
+      "title": "DSSA dan BREN Tekan IHSG, Sepuluh Saham Sumbang 47,40 Persen Koreksi, Apa Dampaknya Tahun 2027? - Hallobisnis.com - Hallo Bisnis",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM0lRckZiREtadlM3NTc1N2VGTnl1M0xqNnZZN0VSSExrNkxCMHpnVHRkQkV5UGdCdzJvQjdiczhSVldPUDZFcDRQaDM1ZUxQaFpPOG85M3ota1pDWTdLUEcwaFNRR0JyUjFiYVpyMzFmcGtZWWItUl9Gd3FzZ2pZbGF6aGFkMDNoUDlWSGF3dVd3XzIyX3ZtZ0NXbllUX0R6UzNWa0NsQmY3dFRpelJaQTV0MjY5emZiMzBWTjBfNjBtUWdCMWZTM0dXNktTRU1VWnfSAdcBQVVfeXFMTUdBVER5aGREeVZYeDNIakt6ajVqS2xmTERhdE5ZV0ZYSzdRRXBINEpGR0lVa1hxVFpVNlBhd2ZlVDhyU2dvdURrTEs2V2xMNmVRRGtCQVdYRndxQ1oxOUlRbU80aG5QR0N2Z1hDamFPZlA4YzhhZ3pIbTBfeFlVeFRXNWdzT0NGQjBXc3NiNURTQlBQQjhYTkNrQlRzX3VGOW42WmxuakNTXzlCVVhuYzV6VFJzMGRzY2ZqSmd0X1hac0tNVEdKSzB2MGZxUHFjTlFWdmRpbzA?oc=5",
+      "publisher": "Hallo Bisnis",
+      "published_at_utc": "2026-12-31T14:10:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "BREN"
+      ],
+      "sector": "energy",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
@@ -2579,6 +2611,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_5e332981c9268d2cb6e647",
+      "title": "Target Baru Saham ANTM, Bisa Melesat 61% - Bloomberg Technoz",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZTRlci1xa0RmNE9NakkzOFFicE1fdGw2c2cweHFwcjlkT1NCWmJkdkktd0dsT0xwdy1pdlc4M2RYc3N1eU92VTRfRDhFeXpYQjdla0xoZGoxbTRTYVp6b1NNOFpxNjcyeGVRZ0tXcW5pczBQbXd1Wl9nUnFmejlUaEtDanVJVk5oNl9uX2lycm42c0FV?oc=5",
+      "publisher": "Bloomberg Technoz",
+      "published_at_utc": "2026-12-28T03:40:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ANTM"
+      ],
+      "sector": "minerals",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_717aa55b0fd144aef8db5c",
       "title": "Kaleidoskop 2026: Deretan Aksi Divestasi Emiten, dari UNVR, AADI, hingga TLKM - Bisnis.com - Market",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWpMZzZ6b0FzY0h0RFpBZV9RMS0ybkJhNUpUQXZqN2V0MVJ1OGRPX181YUhiU01xNkx6bDNwa2UtSS1GR0hBVEhJYlBRd2laZExDQTd0U1llUmVrUHJlcFZldG9nOXRUaDVwT09QRzRmQk1XNnFoTHA3N3lBVkN4czQ4X25oQ09IVTJrYWxjTkd6U3YzdlJnY0dEX0paQzJZcXpIVVhfUlhrNEFyMW1POGdIYy1TX3AtYW04Tmx2N0pZVnc?oc=5",
@@ -3633,22 +3681,6 @@
         "UNTR"
       ],
       "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_267167a1bf86ce29bf6d4d",
-      "title": "Harga Emas Terkoreksi 34%, Saham Tambang Emas ANTM dan EMAS Masih Layak Dicermati - Inforiau",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVmtTeTdOMEhuZklXc1lOY1VKUjVBd1VtSWRsVDJKWl9zaXJrc0tnLWpDX3dGeVJSQjFmWjA4WmJUdVROR3RFZ0U3SEJVcWs5UUhvR3dnQ2w5OEZXTEdDem5TcWpjdEVtVUYzWlZBRXZRUF9CTDV1STRIdEFBMklQcllZMWd4WjVzUHhocFl1c0xBMVlDRHVDZlJCeVJfYmV4bGJLbV9zNmEteFpHRHc?oc=5",
-      "publisher": "Inforiau",
-      "published_at_utc": "2026-12-24T17:01:57Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ANTM"
-      ],
-      "sector": "minerals",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
