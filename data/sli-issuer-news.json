@@ -1,7 +1,7 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2027-01-02T00:07:20.531706Z",
-  "status": "partial",
+  "updated_at_utc": "2027-01-02T06:08:39.727064Z",
+  "status": "ok",
   "covered_tickers": [
     "MEDC",
     "PGAS",
@@ -36,11 +36,91 @@
     "INTP",
     "INKP"
   ],
-  "scanned_feeds": 30,
+  "scanned_feeds": 32,
   "requested_feeds": 32,
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
   "articles": [
+    {
+      "id": "sli_issuer_3c63cacb395e1b5114ff5e",
+      "title": "PTBA Tandai Implementasi NADI Lewat Pengapalan Perdana Batu Bara di Awal 2027 - KabarBursa.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOTluZmJaU1dKOV8wMGNpelNGWFNLU3c3dUNQeG55V29MRy1hVVN2eWZZd0JRM3lnRDFYNHFuYUlxaHZMeEozeXFkMmRGZ09hUW1hczAwamxzX2JiemZnYm1Ib2kxYVc5SEtYZlFtTE9abTR1eTY4bXV4VWtZa2pEa05TeWtQbWtBWVJMcG1nYWxfbWs5NVZWV0VtaXpBdlB1RUlSWWpKLWlGaDF0RlRjcEcySFlQRmNYRVE0LQ?oc=5",
+      "publisher": "KabarBursa.com",
+      "published_at_utc": "2027-01-02T04:30:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "PTBA"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_5ebb85633db2cfd84b464c",
+      "title": "BEI Sorot Jurus Pamungkas Adhi Karya Keluar dari Lubang Jarum - Emitennews.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSTZ3dUMwZ3ZtUDM4a0NfSFB1VmpqQlJRMU5Nbm51aUxmS3NWWlJSQk5qYVo0YXJyTXVuMXNtaE9nVnNWTXgxYzczZERVQUg3OTdweUNJMkV4OTI2bFZxa0hHLTRZeUFhUGRCOVdVQlVwSUFLQWI5dldfNVlELWtvVTF0dzRxVExjS3c5dUN2N0tJVUhxOExQYw?oc=5",
+      "publisher": "Emitennews.com",
+      "published_at_utc": "2027-01-02T00:30:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADHI"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_8d3117265bcbc8bb29a457",
+      "title": "Prospek Saham Grup Salim pada 2027, ICBP dan LSIP Jadi Andalan - KONTAN",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOF9QY3F6NUJ0LUd6dmRTOGJsOWZkWFNjekJYN1RwM3VBLVUtVW9MS3V1RkFOZVBNYnNEUFRWOUVQLXBJcjFURHJVZEEtSHlpRTlFVGhXanRFTG5BUlZHdmV1OHQyS0NJd1c5MHNvLXJmd0RKcTVESlpPUnp4dEEweGFMYmp5UlJZcEs3cjZUYzFqY2IzVmoyWkswNA?oc=5",
+      "publisher": "KONTAN",
+      "published_at_utc": "2027-01-02T00:25:44Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ICBP"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_85f117ae1aecce8e1277e4",
+      "title": "Prospek Saham Grup Salim pada 2027, ICBP dan LSIP Jadi Andalan - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oR3MzOE14VjhTRWlMcHJaNVJ4UWVfUTZRVFhxQkt0WDEtX0ZaTmtIMnlIUFEyYnA0eXFGRDlFcF9rNnRKamFFLWZoemRUWnphaTZGN25TeHowSlJVRGQxSG9DbjN3cDQ?oc=5",
+      "publisher": "TradingView",
+      "published_at_utc": "2027-01-02T00:25:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ICBP"
+      ],
+      "sector": "food",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
+      "id": "sli_issuer_65d73324c3efbd2dbb6dcf",
+      "title": "Ada Risiko Membayangi Saham BRMS, BRPT, dan UNTR, Apa Itu? - IDX Channel",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSVZBOWRzb3pET1g1TXZnR2U3dmZFU1MxdUl5SlBNTDFFU2paVTM1UlZEcnB6TUdCUHlfRk5uNXZLVVZVMm1SOXJCcDNINkNpTTF1ZXdRVDUtMERjVVV5NVJyczNMRTkwYklISEZFSmlBaWdGZF9jRDR0WWtpQmZTcXNFN1VXOUoxMFpxak5CUzJxN3hDNXc?oc=5",
+      "publisher": "IDX Channel",
+      "published_at_utc": "2027-01-01T09:04:00Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "UNTR"
+      ],
+      "sector": "manufacturing",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
     {
       "id": "sli_issuer_dda0f06288979e6ee300cc",
       "title": "Buyback Saham Berakhir, Segini Sisa Freefloat INDF - Sinar Harapan - Sinar Harapan",
@@ -2403,6 +2483,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_eb12b066c8378b3239a921",
+      "title": "WIKA Gedung (WEGE) Raih Kontrak Stadion Internasional Kalsel Rp929,49 Miliar - Bisnis.com - Market",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHBIcXluQ0ZOZkJKVGE5UlhjSjlid3VDUUxKZmkyZU1mc3VscGtWZmJva2RTQTdjNDdQR3ZHVHE1TGFqTlVTSERIa1MwRnFkcjZwV3k2WnNOMGdiUWNNY1I3ck9UZjZMeDc1WmJkSXlzUnZSajVEbEJTRml0a05MLWtOWGlnb3BwZkJrd0hJSXVTMmRCTWFNV2RKUUE3dXVYaWJpR3pLc0I3dkQwbmFsbGF0TVhuTkoySVVCN0lmSVdySTQ?oc=5",
+      "publisher": "Bisnis.com - Market",
+      "published_at_utc": "2026-12-28T05:53:10Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "WIKA"
+      ],
+      "sector": "infrastructure",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_067407bcfe3548a0993fc1",
       "title": "Saham MEDC Milik Siapa? Profil, Dividen & Harga 1 Lot - Pluang",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LSFZONzVFeU5IUHdPWGZQWUFHazhmLTJUMGpvZ3l2WHQ5REI5MTRBYTZ3Si1Tam02dWxHbFF2ajhodUhrLTlZY0JnaHV2b3ZUbXM3QnA0TWxTbW5ZR3BwY19Mb0dDYW41ZUhja0RjeVNpOG8wN0phX1dsZkZoZw?oc=5",
@@ -3202,6 +3298,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_99af3b3353ba7cce82ca64",
+      "title": "Investor Asing Borong Saham ADRO Rp1,3 Triliun Sepanjang 2026 - suaralandak.co.id",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ObWxGVm1YcHE2VkxZV2I4aC1CSGNyVkFudUd0b0l0UUo0NlpXTGFKbUp0cXN6WU1iSEFnWmpuMlNSb2MzQV9oeUhvVmtrbFlVaFZNclM1T3NxQ2pERXlETTVjaDRqcEh3YlhEbzVscw?oc=5",
+      "publisher": "suaralandak.co.id",
+      "published_at_utc": "2026-12-27T01:16:02Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_e1b210e5ec0d0d0f98401a",
       "title": "Investor Asing Borong Saham ADRO Senilai Rp1,3 Triliun - Berita Indonesia News",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IY0Z1bkdaN1BNa2ZCd0drNE9FTFVDeFpaakh5aDhhcTU5OW9kdkdJdTBrWlBLQjQ4OGFNLTdRUEVQeC0zMEp6UUMxTUJmaUxMNTREaG96NjRWZlNrNG1pNHpYakduamZwM1hNTl9nLTk?oc=5",
@@ -3565,70 +3677,6 @@
         "SMGR"
       ],
       "sector": "manufacturing",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_f510e7e74701439a5d0740",
-      "title": "Danantara Suntik Adhi Karya (ADHI) Melalui Skema Bank Garansi Rp 1 Triliun - The Econopost",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObk50d3IybGVFb2dWNWRieTZ6eFNmTmg2WXpYVlBjT1VjNjdES0lEZVRhd0dmckxxUHNHaEJfT3h1ZlZpRmVFdXZubWVhY0F2eUw1WXl1eGR4V1M2dktvWjBnOUgyYjRZRFVsV1BaOUxJc3cyZE1Za1lGNHdBNHlfX19yNEVOM01DTWlCUWh5OWlRX2lNSEtYVlI0bGZ2QQ?oc=5",
-      "publisher": "The Econopost",
-      "published_at_utc": "2026-12-25T04:49:31Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADHI"
-      ],
-      "sector": "infrastructure",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_7eac47f5272172d725ca75",
-      "title": "ADHI Dapat Bekingan Penjaminan Rp1 Triliun Dari Danantara - Emitennews.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZGtzNHJiSVBPRDhVSDVRVE4xQzR0U0JfTl9QRnFMWjNtU011TzhJU0dBcDJOVjZjejk1b25YSVNkSGVGd3FjNjNUaUlJQjhMQi14RmNHUXdNQ09mMnU0Zks0RERmcms3SUZjTDJ2MDNXNW9iYndQNG5iYVhuTVBQejBPUkI0d1p1Q2dWeU9B?oc=5",
-      "publisher": "Emitennews.com",
-      "published_at_utc": "2026-12-25T03:37:00Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADHI"
-      ],
-      "sector": "infrastructure",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_9e6b503b2cbb61b174de95",
-      "title": "Danantara Turun Tangan, Adhi Karya Dapat Jaminan Rp1 Triliun - Ibukotakini",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNkUzbXAtTFBNSk1pUVFvVVR1ZWg2eDlZOVVPNlNNc2tkTWFjejR5ZWUtVzNJY0FVYXg2TWxDRW5NS2R4Ui1GR2swMFk0SG13dXNPeWF6TzFOMWJtZU0tSFVVOGs3dmJBeS04bXZfRk4tQlZNQlBfQmtRclRCNTJ4bXF3MTY4WlNnZnVfUjI0UTc2YXfSAZIBQVVfeXFMT2phQ2d4UHlrMjA3OHZCdzNrMHhLdERHREN3UjhJdjdfTFdzRTliZ3lZb3NYXzZQZU9qVjNZOUd5TVFBck5ndFlEeVpPV2pxakVxWGZ4NUR6elQtdHdZdTRld2hraFJFM1NobXpSbVRWU0JaSklvR05ldjlqV2NrUVN0cVhwVEJLaTNiemsxQjJzZUE?oc=5",
-      "publisher": "Ibukotakini",
-      "published_at_utc": "2026-12-25T02:34:11Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ADHI"
-      ],
-      "sector": "infrastructure",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_def4dd10efc7ccb8e5427a",
-      "title": "Harga Emas Antam (ANTM) Logam Mulia Jumat Naik Tipis, Emas Dunia (XAUUSD) Menghijau! - Sinar Harapan - Sinar Harapan",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOelh3YU51Vlp1b1Y4dm10UWVadThmY25pS1AwV1ZMbXF3NGFmOGFtdmxORnN6Tmtqa2piWk1JX3UwWm1HUzZVVjhReE1OeGlsUFRRcy15allVWVYtck5nRS1oVHVSQjdVOXR4cEk2M3N4eDJpaGVFN2prTkNLcUF3WnduT0VaZXNLWWpLWFZzdElDZjNLLURqdndtUlNFZWJJRDUweHdNZEdjYy0zWXhQRmF1YjNXUjd1VklYZE05b0dkSldp0gHKAUFVX3lxTE9SQzlKVkZLSjBQUlgxLUx5OGxTU0NRdDNsVUp3ZGh5dzktbFhIYWI1RmhRRld1R3BaeDljb3hQdVdFU3R1b1dwY2NSZE9yMGVNRTVic3Y3eTgtY1FWZDJ2UVVFY1R5UVBia1hMblFmTlVmUmM3alNyeVJib0VBSHdkNDlBNVhOTmtITzRFYi1kaTdCUWJyOFlXVUt3TWdQWGpYTHdCM2NVbG1OMmViTW9HVmE4VGZ4bkhST1V2THlXVVMyOUl4cWc4WUE?oc=5",
-      "publisher": "Sinar Harapan",
-      "published_at_utc": "2026-12-25T02:13:25Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ANTM"
-      ],
-      "sector": "minerals",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
