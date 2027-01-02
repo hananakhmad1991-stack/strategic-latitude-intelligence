@@ -1,6 +1,6 @@
 {
   "schema": "sli-issuer-news-v1",
-  "updated_at_utc": "2027-01-01T18:08:49.637348Z",
+  "updated_at_utc": "2027-01-02T00:07:20.531706Z",
   "status": "partial",
   "covered_tickers": [
     "MEDC",
@@ -36,7 +36,7 @@
     "INTP",
     "INKP"
   ],
-  "scanned_feeds": 31,
+  "scanned_feeds": 30,
   "requested_feeds": 32,
   "refresh_policy": "GitHub Actions attempts every 30 minutes; scheduler and RSS availability may delay updates.",
   "methodology": "Google News RSS title/pubDate/source links; publisher-attributed unverified headline, not issuer disclosure, real-time market data, or a verified claim.",
@@ -3202,6 +3202,22 @@
       "company_disclosure_verified": false
     },
     {
+      "id": "sli_issuer_e1b210e5ec0d0d0f98401a",
+      "title": "Investor Asing Borong Saham ADRO Senilai Rp1,3 Triliun - Berita Indonesia News",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IY0Z1bkdaN1BNa2ZCd0drNE9FTFVDeFpaakh5aDhhcTU5OW9kdkdJdTBrWlBLQjQ4OGFNLTdRUEVQeC0zMEp6UUMxTUJmaUxMNTREaG96NjRWZlNrNG1pNHpYakduamZwM1hNTl9nLTk?oc=5",
+      "publisher": "Berita Indonesia News",
+      "published_at_utc": "2026-12-27T01:15:03Z",
+      "date_type": "rss_pubdate",
+      "tickers": [
+        "ADRO"
+      ],
+      "sector": "coal",
+      "source": "public_google_news_rss",
+      "evidence_level": "publisher_attributed_headline_unverified",
+      "article_body_checked": false,
+      "company_disclosure_verified": false
+    },
+    {
       "id": "sli_issuer_e81ce8c628b20175884254",
       "title": "WIKA Lepas Seluruh Saham di Bandara Internasional Batam - cwibc.co.id",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xLVFOTDl4U2hUVG12M0NudmhyOXpoT3pnTVhJUnBTV2ZrZVN3bXhLQmR4MU1nOHVrRUZzR01QVTlEWWI4ZUFvVm81bU42QVU2UzNZYTh3WHRvNm4yUi00?oc=5",
@@ -3613,74 +3629,6 @@
         "ANTM"
       ],
       "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_606e6a3d5fdc7eb39988da",
-      "title": "Ekonomi China Mendorong Harga Nikel, Analis Rekomendasikan Beli Saham ANTM dan INCO - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41cTRyaXY3RXR3bW45dWxrOERVWGFEWlhPMjBTWmROU3dsOHk5ajhPSFBpNi0taEY4ZUdpazZhbktGX2s5c1V5VE51QXpNR0I5emxESUZRNm5YYmpLcEotMTd5Y1hDdw?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-12-24T22:46:14Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "ANTM",
-        "INCO"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_00e20523d21fd2ebd29e4f",
-      "title": "Beban Biaya Berpotensi Menyusut, Saham ANTM, INCO, AMMN, dan TINS Masih Prospektif - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GV1FqeGhERzREd2h5NDkzTXo1dU9xMVd5WVVSTGFKbnloZ3lSZk9neWJyN2N0eE0tVGdNTEgzQUJMUUJJWHR1emRJcU5NSVl5M3h0dWNXd3VxeVpSaTg1dGdLdmFLUQ?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-12-24T21:16:31Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "AMMN",
-        "ANTM",
-        "INCO"
-      ],
-      "sector": "minerals",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_e1dbbefc1a3ba4082cebf8",
-      "title": "Saham GOTO Kian Dekat Indeks Global, Untuk Hari Ini Investor Perlu Beli atau Jual? - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wYWlRVU9QWDc0Zkp2NmdveU5TMGlkNGMzUFlmajhpV05OZ3pwMXAyZF9iMDUyallsYV9DRFFDTGx1TTAtaVd6Wmp6cVlWZ1ljeTdqYzVMNXpSY0lOZUxpS0tnN2FOQQ?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-12-24T21:06:32Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "GOTO"
-      ],
-      "sector": "technology",
-      "source": "public_google_news_rss",
-      "evidence_level": "publisher_attributed_headline_unverified",
-      "article_body_checked": false,
-      "company_disclosure_verified": false
-    },
-    {
-      "id": "sli_issuer_66cc3957a9ccd7b422e797",
-      "title": "Cek Rekomendasi Teknikal Saham AADI, PWON, UNTR untuk Selasa (7/7) - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44Y0ZzTW5KNVpPaHUzbUl0cW8tVUFLa1k4Q1dFeFViQ2JVRGFDRTV3aTZXSEQzRGpQWmhoOHprNV9TU1lKZWVSUnRQMVRjZy01cUpYZFI2VUh2c1E0NkVPVWotRkNFQQ?oc=5",
-      "publisher": "TradingView",
-      "published_at_utc": "2026-12-24T21:06:12Z",
-      "date_type": "rss_pubdate",
-      "tickers": [
-        "AADI",
-        "UNTR"
-      ],
-      "sector": "manufacturing",
       "source": "public_google_news_rss",
       "evidence_level": "publisher_attributed_headline_unverified",
       "article_body_checked": false,
